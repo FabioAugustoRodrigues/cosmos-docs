@@ -21,4 +21,11 @@ The images were drawn in code to show palette, light and composition. They are n
 
 ## Files
 
-None yet. File names: `reference-<source>-<subject>.png` for images from other works, `mockup-<screen>.png` for our own drafts.
+| File | What it shows |
+| --- | --- |
+| [mockup-seiva-house-power.png](mockup-seiva-house-power.png) | Seiva's house with power, seen whole. Reference for the art of item 2.6 |
+| [mockup-seiva-house-blackout.png](mockup-seiva-house-blackout.png) | The same house during the blackout, lit only by the candle |
+
+The layout of the house was approved by the product owner on 2026-12-28. The drawings are temporary.
+
+File names: `reference-<source>-<subject>.png` for images from other works, `mockup-<screen>.png` for our own drafts.

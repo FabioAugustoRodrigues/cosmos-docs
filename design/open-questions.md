@@ -19,9 +19,6 @@ In the order they are needed.
 - **P-09: How is time measured in daily life?** The content checker needs a list of forbidden words, and the lines need an alternative.
   Proposal: until this is decided, no line uses weekdays, weeks, hours or minutes, and the checker blocks these words.
   Affects: [`scenes.md`](scenes.md) RN52. Blocks: nothing, with the proposal.
-- **P-20: How do rooms fit the height of the screen?** 360 pixels make 22.5 tiles of 16, so a room of a single screen does not end on a whole tile.
-  Proposal: every room is at least 40 × 23 tiles, and the camera hides the extra half tile.
-  Affects: [`art-and-sound.md`](art-and-sound.md) RF90, [`world.md`](world.md). Blocks: item 2.1.
 - **P-21: Which controls, devices and browsers?**
   Proposal: computer only in the MVP, with arrows or WASD to walk, one key to interact and one for the notebook; current versions of Chrome, Edge, Firefox and Safari.
   Affects: [`../project.md`](../project.md) RNF06. Blocks: item 2.2.

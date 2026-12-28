@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Visual and sound rules
-**Spec version:** 1.1
+**Spec version:** 1.2
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -20,7 +20,7 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 
 | # | Requirement | Phase |
 | --- | --- | --- |
-| RF90 | Pixel art with a base resolution of **640 × 360**, and tiles of **16 × 16** pixels. The screen grows only by whole numbers (3 times in Full HD), as large as the window allows, with a border around it. | 2 |
+| RF90 | Pixel art with a base resolution of **640 × 360**, and tiles of **16 × 16** pixels. The screen grows only by whole numbers (3 times in Full HD), as large as the window allows, with a border around it. Room size: [`world.md`](world.md), RN09. | 2 |
 | RF91 | Portraits of the main characters in the dialogue box. | 2 |
 | RF92 | Light filters applied by the game: film grain, vignette and crystal glow. | 2 |
 | RF93 | Interface with a thin metallic frame and a translucent ivory background, with the four-pointed star as cursor and marker. | 2 |
@@ -72,5 +72,4 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 - **P-17**: accents of the optional places.
 - **P-18**: exact pink of Jardim Alto, and its gardens without green.
 - **P-19**: look of the documentation center.
-- **P-20**: room size, given the height of the screen.
 - **P-23**: where the songs come from.

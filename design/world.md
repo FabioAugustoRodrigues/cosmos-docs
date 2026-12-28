@@ -2,9 +2,9 @@
 
 **Product:** Cosmos
 **Section:** World › Places, star map, travel and maps
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-28
-**Status:** Draft, with pending decisions (see *Pending*)
+**Status:** Confirmed
 
 ---
 
@@ -37,6 +37,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 | RN06 | Optional places are never needed to finish the game. |
 | RN07 | Every special point on a map refers to an ID that exists in the content. The content checker guards this ([`scenes.md`](scenes.md), RN55). |
 | RN08 | Every map is checked and adjusted in Tiled by a person before it enters the game, even when AI generated it. |
+| RN09 | Every room is at least 40 × 23 tiles. The screen is 22.5 tiles high, so in a room of exactly 23 it hides half a tile at the top, where there is usually a wall (product decision, 2026-12-28). |
 
 ## Places
 
@@ -99,4 +100,4 @@ If something must be cut, the first candidates are the one-room optional places,
 
 ## Pending
 
-- **P-20**: room size, given the height of the screen.
+None.

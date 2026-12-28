@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -63,6 +63,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | Check | Rule |
 | --- | --- |
 | Every ID is unique, and every ID that is referred to exists | RN07, RN51 |
+| Every room has the minimum size | RN09 |
 | Every translation moment has 3 or 4 options, all of them already seen | RN30, RN31 |
 | Every translation moment has a clue available before it | RN35 |
 | Every group has the right number of excerpts | RF20 |
