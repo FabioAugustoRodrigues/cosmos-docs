@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (the song). **Next item:** 2.3 (dialogue box). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (the song). **Next item:** 2.4 (scene engine). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | The song | Scene 1 playable | in progress | 3/9 |
+| 2 | The song | Scene 1 playable | in progress | 4/9 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -43,7 +43,7 @@ Goal: scene 1, in Seiva's house, playable from start to end.
 
 - [x] **2.1 [frontend] Room from Tiled on the screen**, with special points linked to the content (RF02, RF90, RN07 to RN09). *Depends on 1.5.* *Verify:* a test room, made in Tiled, appears in the game.
 - [x] **2.2 [frontend] Rember walks**, collides with walls and is followed by the camera (RF01, RF07, RNF06). *Depends on 2.1.* *Verify:* walk around the test room and pass through a door.
-- [ ] **2.3 [frontend] Dialogue box** with name, portrait, text letter by letter and the character's sound (RF51, RF91, RF93, RF95). *Depends on 1.5.* *Verify:* read a conversation between two characters.
+- [x] **2.3 [frontend] Dialogue box** with name, portrait, text letter by letter and the character's sound (RF51, RF91, RF93, RF95, RN58, RN59). *Depends on 1.5.* *Verify:* read a conversation between two characters.
 - [ ] **2.4 [frontend] Scene engine:** runs a scene step by step from the content, with conditions (RF50, RF53). *Depends on 2.2, 2.3.* *Verify:* a small test scene with lines, movement and a sound.
 - [ ] **2.5 [frontend] Interaction** with people and objects (RF52, RN54). *Depends on 2.4.* *Verify:* talk to a person and examine an object, in any order.
 - [ ] **2.6 [frontend] Art of scene 1:** Seiva's house, Rember, Seiva, their portraits and the light filters (RF92, RN90 to RN99, RN100 to RN108). *Depends on 2.1, 2.9.* *Verify:* the product owner approves the images inside the game.
