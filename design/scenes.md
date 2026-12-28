@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.3
+**Spec version:** 1.4
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -55,6 +55,8 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN110 | Each scene of the story happens only once in each game (product decision, 2026-12-28). |
 | RN111 | The script of a scene and its lines are in separate files, linked by ID, so that a translation changes only the lines (product decision, 2026-12-28). |
 | RN112 | During a scene, the player controls Rember only when the scene waits for them, and the doors do not work. Only the scene itself changes the place. |
+| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. The four-pointed star shows above it only then, so that the player explores to find things (product decision, 2026-12-28). |
+| RN114 | An interaction can be repeated and says the same, unless the content has something else for later (product decision, 2026-12-28). |
 
 ## Content
 
