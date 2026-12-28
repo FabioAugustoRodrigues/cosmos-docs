@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.2
+**Spec version:** 1.3
 **Date:** 2026-12-28
 **Status:** Confirmed
 
@@ -122,6 +122,8 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 | Warm plate | To cook | Second Flame plate on a bench of hardened dust | 2.5 wide | No fire: the column heats it |
 | Candle | Light during a blackout | Common people, wax | Less than 1 | The only gold in the house (RN91) |
 | Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
+| Rember's recorder | To record the songs | The Empire, reused and mended | Less than 1 | Small and analog, with two reels |
+| Rember's screen | Messages and calls | The Empire | Less than 1 | Held in the hand, with tube glass and ivory light, never gold |
 | Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
 
 Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, and the game differs from them: the blankets, mats and pots have the wavy pattern, the chest has its own shape, and Rember's bench is along the inner wall, so that nothing blocks the niches.
@@ -140,7 +142,7 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 | Clothes | A long worn coat, with a high collar against the dust | A thick cloak with the wavy pattern of Poeira Baixa |
 | Own mark | A side bag, with the notebook and the recorder | The cloak is the best kept cloth in the house |
 | Face | Attentive, tired | Calm, eyes almost closed |
-| Poses in the prologue | Standing, walking, carrying the candle | Sitting in her seat |
+| Poses in the prologue | Standing, walking, carrying the candle, sitting with the recorder, sitting with the screen | Sitting in her seat |
 | Never | Crystal, gold | Crystal, gold |
 
 ## Pending
