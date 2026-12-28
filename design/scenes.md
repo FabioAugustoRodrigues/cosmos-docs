@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.1
+**Spec version:** 1.2
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -19,7 +19,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | # | Requirement | Phase |
 | --- | --- | --- |
 | RF50 | **Scenes** run step by step from the content: lines, movement, sounds, waiting for the player to do something, change of place. | 2 |
-| RF51 | **Dialogue box:** speaker name, text that appears letter by letter with the character's sound, and a portrait for the main characters. | 2 |
+| RF51 | **Dialogue box:** speaker name, text that appears letter by letter with the character's sound, and a portrait for the main characters. It stays at the bottom of the screen, or at the top when it would cover Rember. | 2 |
 | RF52 | **Interaction:** the player talks to people and examines objects that are marked on the map. | 2 |
 | RF53 | **Conditions:** a scene, line or object can depend on what the player has already seen or done. | 2 |
 | RF54 | **Tutorials** happen inside the scenes, one new action at a time. | 2 |
@@ -50,6 +50,8 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN55 | An error found by the content checker stops the change on GitHub Actions. |
 | RN56 | The songs and the fossil names are the same in every language. |
 | RN57 | Sevrin and Jardim Alto do not appear in the prologue. |
+| RN58 | A line too long for the dialogue box continues in another box, without cutting words (product decision, 2026-12-28). |
+| RN59 | The text never goes on alone. While it appears, the key completes it. When it is complete, the four-pointed star shows, and the key goes to the next line. Rember does not walk during a conversation (product decision, 2026-12-28). |
 
 ## Content
 
