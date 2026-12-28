@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.2
+**Spec version:** 1.3
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -52,6 +52,9 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN57 | Sevrin and Jardim Alto do not appear in the prologue. |
 | RN58 | A line too long for the dialogue box continues in another box, without cutting words (product decision, 2026-12-28). |
 | RN59 | The text never goes on alone. While it appears, the key completes it. When it is complete, the four-pointed star shows, and the key goes to the next line. Rember does not walk during a conversation (product decision, 2026-12-28). |
+| RN110 | Each scene of the story happens only once in each game (product decision, 2026-12-28). |
+| RN111 | The script of a scene and its lines are in separate files, linked by ID, so that a translation changes only the lines (product decision, 2026-12-28). |
+| RN112 | During a scene, the player controls Rember only when the scene waits for them, and the doors do not work. Only the scene itself changes the place. |
 
 ## Content
 

@@ -80,7 +80,7 @@ It applies to both the frontend and the backend. The **core** holds the rules an
 
 - **The rules of the game live in the frontend core.** Phaser shows the result and reports what the player did; it decides nothing about the story.
 - **The backend does not run the rules of the game again.** It has its own core and only checks the format of what arrives.
-- **The frontend core has three ports:** read content, save progress and send events.
+- **The frontend core has four ports:** read content, save progress, send events and show the scenes.
 - **In the MVP**, progress is saved by the browser adapter and events go to an adapter that does nothing. Connecting the backend later means adding adapters, not changing rules.
 - **Content is data, not code.** Everything the player reads is in YAML files in `cosmos-frontend`, converted to JSON when the game is built ([`design/scenes.md`](design/scenes.md)).
 
@@ -127,14 +127,14 @@ Each system has its own range of `RF` and `RN`:
 | Journal | 20 to 29 |
 | Translation | 30 to 39 |
 | Items | 40 to 49 |
-| Scenes | 50 to 59 |
+| Scenes | 50 to 59, 110 to 119 |
 | Save and accounts | 60 to 69 |
 | Telemetry | 70 to 79 |
 | Collective memory | 80 to 89 |
 | Art and sound | 90 to 99 |
 | Visual guide | 100 to 109 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 110. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 120. A removed ID is never reused.
 
 ---
 
