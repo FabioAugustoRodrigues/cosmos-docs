@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Visual and sound rules
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -20,7 +20,7 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 
 | # | Requirement | Phase |
 | --- | --- | --- |
-| RF90 | Pixel art with a base resolution of **640 × 360**, scaled 3 times for Full HD, and tiles of **16 × 16** pixels. | 2 |
+| RF90 | Pixel art with a base resolution of **640 × 360**, and tiles of **16 × 16** pixels. The screen grows only by whole numbers (3 times in Full HD), as large as the window allows, with a border around it. | 2 |
 | RF91 | Portraits of the main characters in the dialogue box. | 2 |
 | RF92 | Light filters applied by the game: film grain, vignette and crystal glow. | 2 |
 | RF93 | Interface with a thin metallic frame and a translucent ivory background, with the four-pointed star as cursor and marker. | 2 |
