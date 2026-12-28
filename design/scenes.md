@@ -1,0 +1,85 @@
+# Specification: Scenes and content
+
+**Product:** Cosmos
+**Section:** Story › Scenes, dialogue, interaction and content files
+**Spec version:** 1.0
+**Date:** 2026-12-28
+**Status:** Draft, with pending decisions (see *Pending*)
+
+---
+
+## Context and goal
+
+How the story reaches the player: scenes, dialogue, people to talk to and objects to examine. It also covers the content files, because every text of the game lives in them.
+
+The lines are written and approved in Notion ([Prólogo](https://app.notion.com/p/4432052a266d814583cef67c0e2ccf53)) and copied only to the content files of `cosmos-frontend`, never to this repository.
+
+## Requirements
+
+| # | Requirement | Phase |
+| --- | --- | --- |
+| RF50 | **Scenes** run step by step from the content: lines, movement, sounds, waiting for the player to do something, change of place. | 2 |
+| RF51 | **Dialogue box:** speaker name, text that appears letter by letter with the character's sound, and a portrait for the main characters. | 2 |
+| RF52 | **Interaction:** the player talks to people and examines objects that are marked on the map. | 2 |
+| RF53 | **Conditions:** a scene, line or object can depend on what the player has already seen or done. | 2 |
+| RF54 | **Tutorials** happen inside the scenes, one new action at a time. | 2 |
+| RF55 | The prologue has the 6 scenes below, in this order. | 2 to 4 |
+| RF56 | **Content files:** written in YAML and converted to JSON when the game is built. | 1 |
+| RF57 | **Content checker:** reads all the content and reports errors on every change. | 1 |
+
+### Scenes of the prologue
+
+| # | Scene | ID | Place | Approx. time | What the player learns | Phase |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | The song | `scene_prologue_1_song` | Seiva's house, Poeira Baixa | 4 min | To walk, talk and examine | 2 |
+| 2 | The journey | `scene_prologue_2_journey` | The ship | 2 min | To open the map and fly | 3 |
+| 3 | The camp | `scene_prologue_3_camp` | Margem Fria | 5 min | Nothing new | 3 |
+| 4 | The capsule | `scene_prologue_4_capsule` | The old ship, Margem Fria | 4 min | To examine closely and open the notebook | 3 |
+| 5 | The translator | `scene_prologue_5_translator` | The ship | 2 min | Nothing new | 4 |
+| 6 | The documentation center | `scene_prologue_6_center` | Querna, then the ship | 6 min | To translate | 4 |
+
+## Rules
+
+| # | Rule |
+| --- | --- |
+| RN50 | No text the player sees is written in the code. It all comes from the content files. |
+| RN51 | Every piece of content has an ID in English with a prefix for its type, keeping proper names as they are, without accents: `item_teddy_bear`, `place_poeira_baixa`, `character_unica`. An ID never changes after it is used in a released version (product decision, 2026-12-28). |
+| RN52 | No line uses the names or the format of Earth's days, weeks and hours (pending: P-09). |
+| RN53 | The dialogue box only shows a name Rember already knows. Until then, it shows a description of the person (pending: P-08). |
+| RN54 | Optional conversations and objects never block the scene. The mandatory ones must happen before the scene moves on. |
+| RN55 | An error found by the content checker stops the change on GitHub Actions. |
+| RN56 | The songs and the fossil names are the same in every language. |
+| RN57 | Sevrin and Jardim Alto do not appear in the prologue. |
+
+## Content
+
+1. Types of content: scenes and lines, journal excerpts, symbols and words, items, places, characters, revelations, interface texts and collective memory statistics.
+2. The files are in `cosmos-frontend`. The exact format is documented there.
+3. The backend does not read these files. It stores only IDs, such as `item_teddy_bear`.
+4. Texts are separated by language (RNF05). At release there is only Portuguese.
+
+### What the checker verifies
+
+| Check | Rule |
+| --- | --- |
+| Every ID is unique, and every ID that is referred to exists | RN07, RN51 |
+| Every translation moment has 3 or 4 options, all of them already seen | RN30, RN31 |
+| Every translation moment has a clue available before it | RN35 |
+| Every group has the right number of excerpts | RF20 |
+| No line uses weekdays or other words from the forbidden list | RN52 |
+| The name Ada does not appear before the signature | RN24 |
+
+Each check enters the checker together with the type of content it reads.
+
+## Screens
+
+| Screen | Requirements |
+| --- | --- |
+| Room with people and objects to interact with | RF52 |
+| Dialogue box | RF51 |
+| Call, message and radio | RF50 |
+
+## Pending
+
+- **P-08**: which name the dialogue box shows for people Rember does not know.
+- **P-09**: how time is measured in daily life.
