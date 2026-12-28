@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (the song). **Next item:** 2.9 (visual guide), then 2.2 (Rember walks). Item 2.9 comes first because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (the song). **Next item:** 2.2 (Rember walks). Item 2.9 was done before it because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | The song | Scene 1 playable | in progress | 1/9 |
+| 2 | The song | Scene 1 playable | in progress | 2/9 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -49,7 +49,7 @@ Goal: scene 1, in Seiva's house, playable from start to end.
 - [ ] **2.6 [frontend] Art of scene 1:** Seiva's house, Rember, Seiva, their portraits and the light filters (RF92, RN90 to RN99, RN100 to RN108). *Depends on 2.1, 2.9.* *Verify:* the product owner approves the images inside the game.
 - [ ] **2.7 [frontend] Scene 1, the song**, with the approved lines and its tutorials (RF54, RF55, RN56). *Depends on 2.5, 2.6.* *Verify:* play from the blackout to Rember leaving.
 - [ ] **2.8 [frontend] Save in the browser** and continue (RF60, RF61, RN60, RN62 to RN64, RN66, RNF07; pending: P-11, P-24). *Depends on 2.4.* *Verify:* close the browser in the middle of the scene, open it again and continue.
-- [ ] **2.9 [docs] Visual guide:** general rules for shapes and objects, and the sheet of Poeira Baixa, here and in Notion (RF100, RF101, RN100 to RN108). *Depends on 2.1.* *Verify:* the product owner approves the guide and the Notion page.
+- [x] **2.9 [docs] Visual guide:** general rules for shapes and objects, and the sheet of Poeira Baixa, here and in Notion (RF100, RF101, RN100 to RN108). *Depends on 2.1.* *Verify:* the product owner approves the guide and the Notion page.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 
