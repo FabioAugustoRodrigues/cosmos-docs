@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.1
+**Spec version:** 1.2
 **Date:** 2026-12-28
 **Status:** Confirmed
 
@@ -117,13 +117,14 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 | Niches | To keep things | Carved in the wall | 1.5 × 2 each | They replace shelves and cupboards |
 | Sleeping hollow | To sleep | Hardened dust, blankets | 4 × 5.5 | A hollow in a raised block, with no bed frame |
 | Bench | Rember's work | Hardened dust | 1.5 deep | Grows out of the wall and has no legs |
+| Chest | To keep clothes away from the dust | Common people, hardened dust and stone | 3 × 2 | A trough with a point against the wind, closed by a heavy slab with rope handles |
 | Seiva's seat | Her place in the house | Hardened dust, blanket | 3 × 4 | A shell that holds the heat and the voice |
 | Warm plate | To cook | Second Flame plate on a bench of hardened dust | 2.5 wide | No fire: the column heats it |
 | Candle | Light during a blackout | Common people, wax | Less than 1 | The only gold in the house (RN91) |
 | Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
 | Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
 
-Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, so the art of item 2.6 changes three things: the plaid blanket gets the wavy pattern, the mats and pots too, and the chest stops looking like an Earth chest.
+Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, and the game differs from them: the blankets, mats and pots have the wavy pattern, the chest has its own shape, and Rember's bench is along the inner wall, so that nothing blocks the niches.
 
 ## People
 
