@@ -1,8 +1,8 @@
 # Specification: Visual guide
 
 **Product:** Cosmos
-**Section:** Presentation › Shapes, materials and objects
-**Spec version:** 1.0
+**Section:** Presentation › Shapes, materials, objects and people
+**Spec version:** 1.1
 **Date:** 2026-12-28
 **Status:** Confirmed
 
@@ -10,7 +10,7 @@
 
 ## Context and goal
 
-How to decide the shape of a house, a machine or an object **before drawing it**, so that nothing is drawn at random. The story takes place far from Earth, thousands of years from now: a room that looks like one of ours is a mistake.
+How to decide the shape of a house, a machine, an object or a person **before drawing it**, so that nothing is drawn at random. The story takes place far from Earth, thousands of years from now: a room that looks like one of ours is a mistake.
 
 Colors, accents, resolution and sound are in [`art-and-sound.md`](art-and-sound.md). The culture behind each place is in Notion ([Guia Visual](https://app.notion.com/p/4442052a266d8192a2ebc016cd6b5e9d)). This file is the source of truth for shapes, materials, sizes and what is forbidden.
 
@@ -20,6 +20,7 @@ Colors, accents, resolution and sound are in [`art-and-sound.md`](art-and-sound.
 | --- | --- | --- |
 | RF100 | **Place sheet:** each place has a sheet that answers the questions of *How to write a place sheet*. | 2 to 4 |
 | RF101 | **Item sheet:** each important object has a line in the item table of its place. Common objects, such as pots and stools, follow the place sheet. | 2 to 4 |
+| RF102 | **Character sheet:** each character who appears in the game has a sheet with the questions of *People*. | 2 to 4 |
 
 ## Rules
 
@@ -34,6 +35,7 @@ Colors, accents, resolution and sound are in [`art-and-sound.md`](art-and-sound.
 | RN106 | No drawing starts before the product owner approves the sheet of the place and, for an important object, its line in the item table. |
 | RN107 | Every drawing passes the *Checklist* before it is shown to the product owner. |
 | RN108 | The buildings of a place share the same typical shape. They differ in size, wear and use. |
+| RN109 | No character is drawn before the product owner approves the sheet of that character. The sprite, the poses and the portrait follow the same sheet (product decision, 2026-12-28). |
 
 ### Origins
 
@@ -72,7 +74,7 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 
 ## Checklist
 
-- [ ] The sheet was approved (RN106)
+- [ ] The sheet was approved (RN106, RN109)
 - [ ] I can say, in one sentence, why each thing has this shape (RN100)
 - [ ] Without the relics, nothing would look like a house or an object of today (RN101)
 - [ ] The origin of each object is clear (RN102, RN103)
@@ -122,6 +124,23 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 | Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
 
 Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, so the art of item 2.6 changes three things: the plaid blanket gets the wavy pattern, the mats and pots too, and the chest stops looking like an Earth chest.
+
+## People
+
+1. Each character is recognized by the silhouette alone, without the face.
+2. People are a little lighter than the background, so that they are found at once ([`art-and-sound.md`](art-and-sound.md), RN96).
+3. Whoever walks is drawn in four directions: down, up, left and right. On a diagonal, the character uses the closest one.
+4. What a character carries stays on the same side of the body in every direction.
+
+| | Rember | Seiva |
+| --- | --- | --- |
+| Silhouette | Tall and thin, shoulders a little bent from reading | Small and wide, wrapped in a cloak |
+| Hair | Short, silver gray | Light, tied up on top |
+| Clothes | A long worn coat, with a high collar against the dust | A thick cloak with the wavy pattern of Poeira Baixa |
+| Own mark | A side bag, with the notebook and the recorder | The cloak is the best kept cloth in the house |
+| Face | Attentive, tired | Calm, eyes almost closed |
+| Poses in the prologue | Standing, walking, carrying the candle | Sitting in her seat |
+| Never | Crystal, gold | Crystal, gold |
 
 ## Pending
 
