@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** World › Places, star map, travel and maps
-**Spec version:** 1.1
+**Spec version:** 1.2
 **Date:** 2026-12-28
 **Status:** Confirmed
 
@@ -24,6 +24,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 | RF04 | **Travel:** the ship takes Rember to the chosen place. The prologue teaches the player to open the map and fly the ship. | 3 |
 | RF05 | **Clues:** certain scenes and items make a new place appear on the star map. | 3 |
 | RF06 | **The ship** is the center of the open world: star map, notebook and calls with Única. | 3 (map), 4 (calls) |
+| RF07 | **Walking:** Rember walks in eight directions, at the same speed in all of them, and is stopped by walls, furniture and people. The camera follows and stops at the edges of the room. | 2 |
 
 ## Rules
 
@@ -94,7 +95,7 @@ If something must be cut, the first candidates are the one-room optional places,
 
 | Screen | Requirements |
 | --- | --- |
-| Room | RF01, RF02 |
+| Room | RF01, RF02, RF07 |
 | Star map | RF03, RF05 |
 | Ship cabin and flight | RF04, RF06 |
 

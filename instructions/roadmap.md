@@ -42,7 +42,7 @@ Goal: the documentation and the game project standing, with tests and automatic 
 Goal: scene 1, in Seiva's house, playable from start to end.
 
 - [x] **2.1 [frontend] Room from Tiled on the screen**, with special points linked to the content (RF02, RF90, RN07 to RN09). *Depends on 1.5.* *Verify:* a test room, made in Tiled, appears in the game.
-- [ ] **2.2 [frontend] Rember walks**, collides with walls and is followed by the camera (RF01; pending: P-21). *Depends on 2.1.* *Verify:* walk around the test room and pass through a door.
+- [ ] **2.2 [frontend] Rember walks**, collides with walls and is followed by the camera (RF01, RF07, RNF06). *Depends on 2.1.* *Verify:* walk around the test room and pass through a door.
 - [ ] **2.3 [frontend] Dialogue box** with name, portrait, text letter by letter and the character's sound (RF51, RF91, RF93, RF95). *Depends on 1.5.* *Verify:* read a conversation between two characters.
 - [ ] **2.4 [frontend] Scene engine:** runs a scene step by step from the content, with conditions (RF50, RF53). *Depends on 2.2, 2.3.* *Verify:* a small test scene with lines, movement and a sound.
 - [ ] **2.5 [frontend] Interaction** with people and objects (RF52, RN54). *Depends on 2.4.* *Verify:* talk to a person and examine an object, in any order.
