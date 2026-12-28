@@ -1,12 +1,12 @@
 # Roadmap
 
-**Now:** phase 1 (foundation). **Next item:** 1.1, written and waiting for the product owner's approval.
+**Now:** phase 1 (foundation). **Next item:** 1.2 (Phaser project). Item 1.1 was completed on 2026-12-28.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
-| 1 | Foundation | The project running and the checks green | in progress | 0/5 |
+| 1 | Foundation | The project running and the checks green | in progress | 1/5 |
 | 2 | The song | Scene 1 playable | to do | 0/8 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
@@ -29,7 +29,7 @@ Status: `to do`, `in progress`, `blocked`, `done`.
 
 Goal: the documentation and the game project standing, with tests and automatic checks.
 
-- [ ] **1.1 [docs] The `cosmos-docs` repository:** vision, specifications, open questions, roadmap, backlog and workflow. *Verify:* read and approved by the product owner.
+- [x] **1.1 [docs] The `cosmos-docs` repository:** vision, specifications, open questions, roadmap, backlog and workflow. *Verify:* read and approved by the product owner.
 - [ ] **1.2 [frontend] Phaser project with TypeScript**, with code checks and automated tests, plus `AGENTS.md`, `CLAUDE.md`, `README.md` and `docs/` (RNF06). *Verify:* one command opens the game in the browser with an empty screen of 640 × 360.
 - [ ] **1.3 [frontend] GitHub Actions:** code checks, tests and build on every change (RNF04). *Depends on 1.2.* *Verify:* the check is green on GitHub.
 - [ ] **1.4 [frontend] Empty core with its three ports:** read content, save progress and send events, each one with a test version, and a check that stops the core from importing Phaser (RNF01 to RNF03). *Depends on 1.2.* *Verify:* importing Phaser inside the core makes the check fail.
