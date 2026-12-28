@@ -1,0 +1,128 @@
+# Specification: Visual guide
+
+**Product:** Cosmos
+**Section:** Presentation › Shapes, materials and objects
+**Spec version:** 1.0
+**Date:** 2026-12-28
+**Status:** Confirmed
+
+---
+
+## Context and goal
+
+How to decide the shape of a house, a machine or an object **before drawing it**, so that nothing is drawn at random. The story takes place far from Earth, thousands of years from now: a room that looks like one of ours is a mistake.
+
+Colors, accents, resolution and sound are in [`art-and-sound.md`](art-and-sound.md). The culture behind each place is in Notion ([Guia Visual](https://app.notion.com/p/4442052a266d8192a2ebc016cd6b5e9d)). This file is the source of truth for shapes, materials, sizes and what is forbidden.
+
+## Requirements
+
+| # | Requirement | Phase |
+| --- | --- | --- |
+| RF100 | **Place sheet:** each place has a sheet that answers the questions of *How to write a place sheet*. | 2 to 4 |
+| RF101 | **Item sheet:** each important object has a line in the item table of its place. Common objects, such as pots and stools, follow the place sheet. | 2 to 4 |
+
+## Rules
+
+| # | Rule |
+| --- | --- |
+| RN100 | Every shape answers a need of the place: climate, energy, work or power. If nobody can say why it has that shape, it is redrawn. |
+| RN101 | No object copies the shape of an Earth object, but its use is clear at first sight. Exceptions: relics, remains of the Exodus, the places of the Solar System, and old analog technology (tube screens, dials, radio), which belongs to the art direction. |
+| RN102 | The origin of an object is clear at first sight. Each one follows a line of the table *Origins*. |
+| RN103 | Every machine of the Second Flame (*Segunda Chama*) has the same signs, in any place: a symmetrical shape with straight cuts, metal bands, and thin slits of white light in groups of three. The size and the shape change with the place. |
+| RN104 | Sizes follow the table *Sizes*, always compared to a person (product decision, 2026-12-28). |
+| RN105 | People decorate what they use every day, by hand, with the pattern of their place. A pattern belongs to a single place and never appears on a machine of the Second Flame. |
+| RN106 | No drawing starts before the product owner approves the sheet of the place and, for an important object, its line in the item table. |
+| RN107 | Every drawing passes the *Checklist* before it is shown to the product owner. |
+| RN108 | The buildings of a place share the same typical shape. They differ in size, wear and use. |
+
+### Origins
+
+| Origin | Shape | State |
+| --- | --- | --- |
+| Earth and the Exodus | Familiar to the player, strange to Rember | Broken, faded, incomplete |
+| Second Flame | Precise and symmetrical (RN103) | Old but firm. Working machines give light. Nobody understands them |
+| Common people, today | Made by hand, with local material | Worn, mended, a little irregular |
+| The Empire, today | Large, repeated, cold | Clean and whole ([`art-and-sound.md`](art-and-sound.md), RN94) |
+
+### Sizes
+
+One tile is 16 pixels.
+
+| What | Size |
+| --- | --- |
+| Adult, standing | 40 pixels high (2.5 tiles) and about 14 wide |
+| Free path between objects | At least 2 tiles wide |
+| Passage or door | At least 3 tiles wide |
+| Back wall of a common house | 4 tiles high |
+| Table or bench | Its top reaches the waist of a person |
+| Seat | Its top reaches the knee of a person |
+
+## How to write a place sheet
+
+Answer in this order. Each answer comes from the one before it.
+
+1. **Needs:** what do the climate, the energy and the work impose?
+2. **Materials:** what is there to build with?
+3. **Shape:** which shape solves the needs with these materials?
+4. **Light:** where does it come from, with and without power?
+5. **Pattern:** how do people decorate their things?
+6. **Never:** what must not appear here?
+
+A new fact about the world, such as a climate or a machine, goes to Notion before the sheet is approved.
+
+## Checklist
+
+- [ ] The sheet was approved (RN106)
+- [ ] I can say, in one sentence, why each thing has this shape (RN100)
+- [ ] Without the relics, nothing would look like a house or an object of today (RN101)
+- [ ] The origin of each object is clear (RN102, RN103)
+- [ ] A person next to each object has the right size (RN104)
+- [ ] The pattern of the place appears, and no other (RN105)
+- [ ] Colors and accent follow [`art-and-sound.md`](art-and-sound.md) (RN90 to RN96)
+- [ ] Nothing from the *Never* line is there
+
+## Sheets
+
+| Place | Sheet | Needed by item |
+| --- | --- | --- |
+| Poeira Baixa | Below | 2.6 |
+| Rember's ship | To be written | 3.1 |
+| Margem Fria | To be written | 3.4 |
+| Documentation center | To be written, after P-19 | 4.2 |
+| Places outside the prologue | After the MVP | |
+
+### Poeira Baixa
+
+| Question | Answer |
+| --- | --- |
+| Needs | Dust carried by a wind that always blows from the same side. Hot days, cold nights and frequent blackouts |
+| Materials | Hardened dust, stone, clay and cloth. Metal is rare and reused |
+| Shape | A prow: a thick, closed point against the wind, straight walls and corners cut on the diagonal. Few windows, deep, away from the wind. Walls so thick that niches are carved in them |
+| Light | A power column in the center of each house. In a blackout, only candles |
+| Pattern | Wavy lines, like the marks of the wind on dust, on blankets, mats and pots |
+| Never | Crystal, gold, luxury, plants, wood, square rooms, furniture on four thin legs |
+
+1. On every map, the wind comes from the **left**. All the houses point to that side.
+2. The tip of each column goes through the roof and shines outside. In a blackout, every tip of the village goes out together.
+3. The entrance is on a protected side, with a small hall and a grate on the floor to hold the dust.
+4. Outside, dust gathers against the point of the house.
+
+| Item | What it is for | Origin and material | Size, in tiles | What makes it different |
+| --- | --- | --- | --- | --- |
+| Power column | Gives light and heat, and feeds the kitchen through a line in the floor | Second Flame, metal | Base 5 wide, shaft 2 wide, up to the roof | Nobody knows how it works (RN103) |
+| Stone door | Closes the hall against the dust | Common people, stone | 2.5 across | A wheel that rolls to the side |
+| Window | To see the village | Common people, hardened dust | 5 × 3 | Deep, with eight sides and no curtain |
+| Niches | To keep things | Carved in the wall | 1.5 × 2 each | They replace shelves and cupboards |
+| Sleeping hollow | To sleep | Hardened dust, blankets | 4 × 5.5 | A hollow in a raised block, with no bed frame |
+| Bench | Rember's work | Hardened dust | 1.5 deep | Grows out of the wall and has no legs |
+| Seiva's seat | Her place in the house | Hardened dust, blanket | 3 × 4 | A shell that holds the heat and the voice |
+| Warm plate | To cook | Second Flame plate on a bench of hardened dust | 2.5 wide | No fire: the column heats it |
+| Candle | Light during a blackout | Common people, wax | Less than 1 | The only gold in the house (RN91) |
+| Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
+| Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
+
+Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, so the art of item 2.6 changes three things: the plaid blanket gets the wavy pattern, the mats and pots too, and the chest stops looking like an Earth chest.
+
+## Pending
+
+None.

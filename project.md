@@ -104,6 +104,7 @@ Each system has its own specification in `design/`.
 | Telemetry | Game events and dashboards | [`design/telemetry.md`](design/telemetry.md) | No |
 | Collective memory | Statistics of all players | [`design/collective-memory.md`](design/collective-memory.md) | No |
 | Art and sound | Visual and sound rules | [`design/art-and-sound.md`](design/art-and-sound.md) | Yes |
+| Visual guide | Shapes, materials and objects of each place | [`design/visual-guide.md`](design/visual-guide.md) | The prologue places |
 
 ### Rule identifiers
 
@@ -131,8 +132,9 @@ Each system has its own range of `RF` and `RN`:
 | Telemetry | 70 to 79 |
 | Collective memory | 80 to 89 |
 | Art and sound | 90 to 99 |
+| Visual guide | 100 to 109 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 100. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 110. A removed ID is never reused.
 
 ---
 
@@ -205,6 +207,7 @@ Names in Portuguese are proper names and are never translated.
 | **Archive** (*Arquivo*) | Where the memory of humanity was stored, on the far side of the Moon |
 | **Exodus** (*Êxodo*) | The flight from Earth |
 | **Return** (*Retorno*) | The planned date for giving the memory back to humanity |
+| **Second Flame** (*Segunda Chama*) | The era that built the energy machines nobody understands anymore |
 | **The Crisis** (*Crise dos Mundos*) | The energy crisis happening during the game |
 | **Memory Reform** (*Reforma da Memória*) | Sevrin's plan to close the archives |
 | **Room** | One screen or connected area of a place, made as one map |
@@ -239,4 +242,5 @@ Notion holds the creative side, in Portuguese: story, world, characters, dialogu
 | [Prólogo](https://app.notion.com/p/4432052a266d814583cef67c0e2ccf53) | The script of the 6 scenes, with the approved lines |
 | [Terra](https://app.notion.com/p/27b2052a266d80ea8cdbf1667c1b9ab1) | Earth, the Archive, Ada, the original language and how names work |
 | [Direção de Arte](https://app.notion.com/p/3bd2052a266d8027b2ebf6310005aa31) | Mood, materials, characters and environments |
+| [Guia Visual](https://app.notion.com/p/4442052a266d8192a2ebc016cd6b5e9d) | Why each place and its objects look the way they do |
 | [Pendências da Lore](https://app.notion.com/p/42f2052a266d81049bb7e1ac9b88c0ff) | Open points of the story |

@@ -56,3 +56,4 @@ Phases and next item: [`instructions/roadmap.md`](instructions/roadmap.md).
 | Telemetry | [`design/telemetry.md`](design/telemetry.md) |
 | Collective memory | [`design/collective-memory.md`](design/collective-memory.md) |
 | Art and sound | [`design/art-and-sound.md`](design/art-and-sound.md) |
+| Visual guide | [`design/visual-guide.md`](design/visual-guide.md) |

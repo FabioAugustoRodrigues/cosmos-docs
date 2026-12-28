@@ -10,7 +10,7 @@
 
 ## Context and goal
 
-The rules that every image and sound must follow to enter the game. Mood, materials, characters and environments are in Notion ([Direção de Arte](https://app.notion.com/p/3bd2052a266d8027b2ebf6310005aa31)). This file is the source of truth for what the game uses directly: sizes, colors, accents and behavior.
+The rules that every image and sound must follow to enter the game. Mood, materials, characters and environments are in Notion ([Direção de Arte](https://app.notion.com/p/3bd2052a266d8027b2ebf6310005aa31)). This file is the source of truth for what the game uses directly: resolution, colors, accents and behavior. Shapes, materials and objects are in [`visual-guide.md`](visual-guide.md).
 
 Visual references: [`../assets/README.md`](../assets/README.md).
 
