@@ -25,6 +25,7 @@ The images were drawn in code to show palette, light and composition. They are n
 | --- | --- |
 | [mockup-seiva-house-power.png](mockup-seiva-house-power.png) | Rember's house with power, seen whole. Reference for the art of item 2.6 |
 | [mockup-seiva-house-blackout.png](mockup-seiva-house-blackout.png) | The same house during the blackout, lit only by the candle |
+| [rember/](rember/) | Rember, approved on 2026-12-29: walking and carrying the candle in `rember_sheet.png`, and the four portraits |
 | [kipi/](kipi/) | Kípi, approved on 2026-12-29: every drawing in `kipi_sheet.png`, one pose in each row, and the four portraits |
 
 The layout of the house was approved by the product owner on 2026-12-28. The drawings are temporary.

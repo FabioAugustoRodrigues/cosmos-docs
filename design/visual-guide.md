@@ -161,13 +161,15 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 | What it is | A person | A small being of light between two shells that do not touch. Rember found her broken and mended her |
 | Origin | Common people | Second Flame: symmetric, with three lights, which are two eyes and a small mouth |
 | Silhouette | Tall and thin, shoulders a little bent from reading | Round, always floating, up to Rember's waist |
-| Hair | Short, light blond, only in the neutral tones | None |
+| Hair | Short and straight, combed to one side, with one lock out of place. Light blond, only in the neutral tones | None |
 | Clothes | A long worn coat, with a high collar against the dust | None: smooth light shells |
-| Own mark | A side bag, with the notebook inside | The dark patch on the lower shell, made by Rember |
-| Face | Attentive, with no dark circles under the eyes | Normal, happy, curious, shy, closed |
+| Own mark | A side bag, with the notebook inside, and a dark patch on the collar, the same as Kípi's | The dark patch on the lower shell, made by Rember |
+| Face | Kind: round, raised eyebrows, large eyes with a point of light, a small smile, no dark circles under the eyes. Normal, happy, surprised, worried | Normal, happy, curious, shy, closed |
 | Poses in the prologue | Standing, walking, carrying the candle | Floating to each side, scared, falling, closed, opening, peeking, happy, curious, shy, printing and holding the strip of paper |
 | Always moving | The walk | Floats, blinks and follows Rember with her eyes |
 | Never | Crystal, gold | Arms, legs, gold |
+
+Approved drawings of Rember: [`../assets/rember/`](../assets/rember/). The player must like him at first sight, so the first portrait of him in the game is the normal one, with the small smile. He must also react to what he hears: a sad or tense line never uses the smiling face. The patch shows, without words, that he and Kípi take care of each other (product decision, 2026-12-29).
 
 Approved drawings of Kípi: [`../assets/kipi/`](../assets/kipi/). She closes because she is afraid of the dark, not because she runs out of power. Her light is ivory and never goes out. She prints messages and copies on strips of paper (product decision, 2026-12-29).
 
