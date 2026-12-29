@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.6
+**Spec version:** 1.7
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -59,7 +59,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. When he is near something optional, the four-pointed star shows above it, so that the player explores to find things. What the scene waits for always has the star, even from far away (product decision, 2026-12-29). |
 | RN114 | An interaction can be repeated and says the same, unless the content has something else for later (product decision, 2026-12-28). |
 | RN120 | The goal light is ivory and gets weaker and stronger slowly. It becomes stronger when Rember steps on it. Optional people and objects never have it (product decision, 2026-12-29). |
-| RN121 | The light of the reward takes less than one second. The reward has no text and never makes the player wait. Each goal plays the next notes of Seiva's song ([`art-and-sound.md`](art-and-sound.md), RN97), so that the player learns the melody little by little (product decision, 2026-12-29). |
+| RN121 | The light of the reward takes less than one second and has no text. The conversation or action of the goal starts only when the light ends, so that the notes and the voices do not mix. Each goal plays the next notes of Seiva's song ([`art-and-sound.md`](art-and-sound.md), RN97), so that the player learns the melody little by little (product decision, 2026-12-29). |
 
 ## Content
 
