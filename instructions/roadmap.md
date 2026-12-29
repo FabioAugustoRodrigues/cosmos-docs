@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (in the dark). All its items are done, and it still needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (in the dark). Item 2.15 is in progress. The phase also needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 14/14 |
+| 2 | In the dark | Scene 1 playable | in progress | 14/15 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -55,6 +55,7 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.12 [frontend] Objectives and the game menu:** the sign of the current objective, the moment it is completed, the menu with completed objectives and discoveries, and the approved texts of scene 1 (RF140 to RF143, RN140 to RN147, RN149). *Depends on 2.8, 2.10.* *Verify:* play scene 1 and always see what to do, open the menu with Esc, then close the browser and find the same objectives when continuing.
 - [x] **2.13 [frontend] The colors of scene 1:** the village, the house, the people and the portraits in color, and a blackout that takes the color away (RN90 to RN93, RN136). *Depends on 2.11.* *Verify:* the product owner approves the colors inside the game.
 - [x] **2.14 [frontend] A calmer village:** fewer objects, Rember always in the middle of the screen, and a walk before the village (RF07, RF96). *Depends on 2.13.* *Verify:* start the game, walk to the village and always find Rember at once.
+- [ ] **2.15 [frontend] A village that calls the player:** glints on what was not seen yet and the reward for seeing it, the first secret, the way along the square, a first conversation that starts alone and an objective without a box, after a tester went straight home (RF145, RN113, RN126, RN127, RN150 to RN152). *Depends on 2.14.* *Verify:* someone new plays in silence and finds at least 4 of the 8 discoveries of the village.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 

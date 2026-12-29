@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.9
+**Spec version:** 1.10
 **Date:** 2026-12-29
 **Status:** Confirmed
 
@@ -167,16 +167,17 @@ Product decision, 2026-12-29.
 | Air | Dust that runs to the right, small whirls of dust now and then, and gusts that cross the street and shake the cloths. A cloth also shakes when someone passes close to it. The wind gets stronger on the way home. It covers the footprints |
 | Light | The tips of the columns beat slowly |
 | Machines | The columns, and the hot plate of the square, with steam from the pot |
-| People | Everyone is busy, and goes home little by little. The wheel of the door rolls to let them in. Now and then, a shadow passes behind a window |
+| People | Everyone is busy, and goes home little by little. Whoever stands without working turns to Rember when he passes. The wheel of the door rolls to let them in. Now and then, a shadow passes behind a window |
 | Sound | The wind, the cloths that flap and the clay flutes |
 | Change | The street starts full and is almost empty when Rember gets home, so that the blackout weighs more. In a blackout, every tip and every window goes out together. The wind and the cloths continue |
 
 1. In the prologue, the village has **24 windows, and 21 have light**. The 3 dark ones belong to a single house, whose column is also out, because Kípi counts them. The house of Rember has no window on the side the player sees, so it is not counted. Why that house went dark is not explained (P-33).
-2. Nobody is near the dark house, and dust covers part of its door. The silence there calls attention.
+2. Nobody is near the dark house, and dust covers part of its door. The silence there calls attention. It is the first secret of the game ([`objectives.md`](objectives.md), RN151).
 3. Whoever has something to say stays on the street until the player talks to them, so that no discovery is lost. The others go home as Rember passes.
 4. The guide rope goes from outside the village to the house of Rember, so it also shows the way to the player.
 5. The game starts **before the village**, in the empty dust. Rember and Kípi walk for some seconds, and the player finds the rope, the lights and the people little by little.
 6. **Few things, and large empty floors**, so that the eyes find Rember at once: 7 pots, 3 benches, 1 set of flutes, 1 windbreak and 1 clothes line. The cloths of the rope have a single color. The life comes from the people, the light and the wind, not from decoration (product decision, 2026-12-29).
+7. **The way home goes along the edge of the square**, between the people and the guide rope, so that the player passes close to almost everything there is to see. Only the dark house stays far, for those who leave the way (product decision, 2026-12-29).
 
 | Item | What it is for | Origin and material | Size, in tiles | What makes it different |
 | --- | --- | --- | --- | --- |

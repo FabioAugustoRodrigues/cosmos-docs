@@ -134,9 +134,9 @@ Each system has its own range of `RF` and `RN`:
 | Collective memory | 80 to 89 |
 | Art and sound | 90 to 99, 130 to 139 |
 | Visual guide | 100 to 109 |
-| Objectives | 140 to 149 |
+| Objectives | 140 to 159 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 150. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 160. A removed ID is never reused.
 
 ---
 

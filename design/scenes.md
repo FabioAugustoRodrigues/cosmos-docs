@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.10
+**Spec version:** 1.11
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -57,7 +57,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN110 | Each scene of the story happens only once in each game (product decision, 2026-12-28). |
 | RN111 | The script of a scene and its lines are in separate files, linked by ID, so that a translation changes only the lines (product decision, 2026-12-28). |
 | RN112 | During a scene, the player controls Rember only when the scene waits for them, and the doors do not work. Only the scene itself changes the place. |
-| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. When he is near something optional, the four-pointed star shows above it, so that the player explores to find things. What the scene waits for always has the star, even from far away, except when he has to search for it (RN122) (product decision, 2026-12-29). |
+| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. When he can reach something optional that he has not seen yet, the four-pointed star shows above it. From farther away, it is a glint (RN126). What the scene waits for always has the star, even from far away, except when he has to search for it (RN122) (product decision, 2026-12-29). |
 | RN114 | An interaction can be repeated and says the same, unless the content has something else for later (product decision, 2026-12-28). |
 | RN120 | The goal light is ivory and gets weaker and stronger slowly. It becomes stronger when Rember steps on it. Optional people and objects never have it (product decision, 2026-12-29). |
 | RN121 | The light of the reward takes less than one second. The only text that changes with it is the sign of the objective ([`objectives.md`](objectives.md), RF141). The conversation or action of the goal starts only when the light ends, so that the notes and the voices do not mix. Each goal plays the next notes of the main theme ([`art-and-sound.md`](art-and-sound.md), RN97), so that the player learns the melody little by little (product decision, 2026-12-29). |
@@ -65,6 +65,8 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN123 | Kípi never translates for the player. She comments, counts and keeps things (product decision, 2026-12-29). |
 | RN124 | The song does not appear in the prologue and nobody mentions it (product decision, 2026-12-29). |
 | RN125 | A conversation can start when Rember passes by a place, once in each game, without stopping the objective. It is part of the story, so it does not count as a discovery (product decision, 2026-12-29). |
+| RN126 | Everything optional and not seen yet shines from afar: a star with a soft light above the person or object, with a stronger flash from time to time, each one at its own moment. All of them show, at any distance, except in a room without any light, where only what the scene waits for is marked, so that the dark keeps its weight. A glint disappears after the player sees what it marks, and comes back only when there is something new to see. It has no text, and never marks what has to be searched for (RN122) or a secret (RN151) (product decision, 2026-12-29). |
+| RN127 | The first conversation of the game starts alone, soon after the player learns to walk, so that everyone finds out that people are worth talking to. It is short, and the way is free when it ends (product decision, 2026-12-29). |
 
 ## Content
 
