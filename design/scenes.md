@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.5
+**Spec version:** 1.6
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -26,6 +26,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RF55 | The prologue has the 6 scenes below, in this order. | 2 to 4 |
 | RF56 | **Content files:** written in YAML and converted to JSON when the game is built. | 1 |
 | RF57 | **Content checker:** reads all the content and reports errors on every change. | 1 |
+| RF58 | **Goal light and reward:** a light on the floor shows where the player does what the scene waits for, and doing it brings a short reward of light and sound. | 2 |
 
 ### Scenes of the prologue
 
@@ -55,8 +56,10 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN110 | Each scene of the story happens only once in each game (product decision, 2026-12-28). |
 | RN111 | The script of a scene and its lines are in separate files, linked by ID, so that a translation changes only the lines (product decision, 2026-12-28). |
 | RN112 | During a scene, the player controls Rember only when the scene waits for them, and the doors do not work. Only the scene itself changes the place. |
-| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. The four-pointed star shows above it only then, so that the player explores to find things (product decision, 2026-12-28). |
+| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. When he is near something optional, the four-pointed star shows above it, so that the player explores to find things. What the scene waits for always has the star, even from far away (product decision, 2026-12-29). |
 | RN114 | An interaction can be repeated and says the same, unless the content has something else for later (product decision, 2026-12-28). |
+| RN120 | The goal light is ivory and gets weaker and stronger slowly. It becomes stronger when Rember steps on it. Optional people and objects never have it (product decision, 2026-12-29). |
+| RN121 | The light of the reward takes less than one second. The reward has no text and never makes the player wait. Each goal plays the next notes of Seiva's song ([`art-and-sound.md`](art-and-sound.md), RN97), so that the player learns the melody little by little (product decision, 2026-12-29). |
 
 ## Content
 

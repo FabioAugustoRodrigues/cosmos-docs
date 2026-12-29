@@ -134,7 +134,7 @@ Each system has its own range of `RF` and `RN`:
 | Art and sound | 90 to 99 |
 | Visual guide | 100 to 109 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 120. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 130. A removed ID is never reused.
 
 ---
 
