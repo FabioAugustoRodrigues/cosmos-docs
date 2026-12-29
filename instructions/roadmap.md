@@ -57,12 +57,12 @@ Goal: scene 1, in Seiva's house, playable from start to end.
 
 Goal: Rember travels to Margem Fria and finds the journal.
 
-- [ ] **3.1 [frontend] Ship cabin and star map**, showing only the known places, after the sheet of the ship is approved (RF03, RF05, RF06, RN01, RN106). *Depends on 2.4.* *Verify:* open the map and see only Poeira Baixa and Margem Fria.
+- [ ] **3.1 [frontend] Ship cabin and star map**, showing only the known places, after the sheet of the ship is approved (RF03, RF05, RF06, RF96, RN01, RN106, RN131). *Depends on 2.4.* *Verify:* open the map and see only Poeira Baixa and Margem Fria.
 - [ ] **3.2 [frontend] Travel between places** (RF04). *Depends on 3.1.* *Verify:* choose Margem Fria, fly and land.
 - [ ] **3.3 [frontend] Scene 2, the journey**, with its art and approved lines (RF55). *Depends on 3.2.* *Verify:* play from takeoff to landing, with Seiva's recording.
-- [ ] **3.4 [frontend] Scene 3, the camp**, with its map, characters and approved lines, after the sheet of Margem Fria is approved (RF55, RN53, RN54, RN106; pending: P-08). *Depends on 3.3.* *Verify:* talk to the whole team, to the head of the excavation and to Próxi, and enter the old ship.
+- [ ] **3.4 [frontend] Scene 3, the camp**, with its map, characters and approved lines, after the sheet of Margem Fria is approved (RF55, RF96, RN53, RN54, RN106, RN131; pending: P-08). *Depends on 3.3.* *Verify:* talk to the whole team, to the head of the excavation and to Próxi, and enter the old ship.
 - [ ] **3.5 [frontend] Notebook with the *Diário* tab** and the 16 excerpts (RF20 to RF22, RF30, RF31, RN20, RN21, RN24, RN26; pending: P-05). *Depends on 2.4.* *Verify:* open the notebook and see the 16 closed excerpts, some with stains.
-- [ ] **3.6 [frontend] Scene 4, the capsule**, with its map and approved lines (RF55). *Depends on 3.4, 3.5.* *Verify:* examine the old ship, find the capsule and open the notebook for the first time.
+- [ ] **3.6 [frontend] Scene 4, the capsule**, with its map and approved lines (RF55, RF96, RN131). *Depends on 3.4, 3.5.* *Verify:* examine the old ship, find the capsule and open the notebook for the first time.
 
 **Ready when:** scenes 1 to 4 can be played in a row, and the save works in all of them.
 
@@ -71,7 +71,7 @@ Goal: Rember travels to Margem Fria and finds the journal.
 Goal: the player opens the first excerpt with their own hands, and the prologue is complete.
 
 - [ ] **4.1 [frontend] Scene 5, the translator:** the call with Única on the ship's screen (RF06, RF55). *Depends on 3.6.* *Verify:* play the call and see Querna appear on the map.
-- [ ] **4.2 [frontend] Map and art of the documentation center**, with the clerk and Míro, after its sheet is approved (RN91, RN94, RN106; pending: P-19). *Depends on 2.1.* *Verify:* walk through the center, and the product owner approves the images.
+- [ ] **4.2 [frontend] Map and art of the documentation center**, with the clerk and Míro, after its sheet is approved (RF96, RN91, RN94, RN106, RN131; pending: P-19). *Depends on 2.1.* *Verify:* walk through the center, and the product owner approves the images.
 - [ ] **4.3 [frontend] *Palavras* tab** of the notebook (RF32, RN36; pending: P-10). *Depends on 3.5.* *Verify:* a learned word appears with its meaning and origin.
 - [ ] **4.4 [frontend] Translation moment** (RF34, RF35, RN30 to RN35). *Depends on 4.3.* *Verify:* choose a wrong option and hear Rember's comment, then choose the right one and see the excerpt open.
 - [ ] **4.5 [frontend] Scene 6, the documentation center**, up to the title COSMOS (RF10, RF55, RN02, RN04, RN05, RN25, RN53, RN57; pending: P-08, P-27). *Depends on 4.1, 4.2, 4.4.* *Verify:* play until the three destinations appear on the map, followed by the title.

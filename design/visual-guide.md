@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.5
+**Spec version:** 1.6
 **Date:** 2026-12-29
 **Status:** Confirmed
 
@@ -12,7 +12,7 @@
 
 How to decide the shape of a house, a machine, an object or a person **before drawing it**, so that nothing is drawn at random. The story takes place far from Earth, thousands of years from now: a room that looks like one of ours is a mistake.
 
-Colors, accents, resolution and sound are in [`art-and-sound.md`](art-and-sound.md). The culture behind each place is in Notion ([Guia Visual](https://app.notion.com/p/4442052a266d8192a2ebc016cd6b5e9d)). This file is the source of truth for shapes, materials, sizes and what is forbidden.
+Colors, accents, resolution, sound and the rules of what moves are in [`art-and-sound.md`](art-and-sound.md). The culture behind each place is in Notion ([Guia Visual](https://app.notion.com/p/4442052a266d8192a2ebc016cd6b5e9d)). This file is the source of truth for shapes, materials, sizes and what is forbidden.
 
 ## Requirements
 
@@ -68,9 +68,28 @@ Answer in this order. Each answer comes from the one before it.
 3. **Shape:** which shape solves the needs with these materials?
 4. **Light:** where does it come from, with and without power?
 5. **Pattern:** how do people decorate their things?
-6. **Never:** what must not appear here?
+6. **Life:** what moves here, and what makes it move? Fill in the table of *Life of a place*.
+7. **Never:** what must not appear here?
 
 A new fact about the world, such as a climate or a machine, goes to Notion before the sheet is approved.
+
+## Life of a place
+
+No room is completely still ([`art-and-sound.md`](art-and-sound.md), RF96, RN130 to RN134). Seiva's house is the model. The sheet of each place answers these questions:
+
+| Part | Question | In Seiva's house |
+| --- | --- | --- |
+| Air | What floats, falls or blows, inside and outside? | Dust in the light. Outside, dust that runs with the wind and goes around the house |
+| Light | How does the light breathe? What does it do to the shadows? | The column beats like a heart. The flame moves, and the shadows move with it |
+| Machines | What shows that they are working? | A light runs to the kitchen, and the needle of the radio trembles |
+| People | What do they do while nobody talks to them? | Seiva breathes, blinks and follows Rember with her eyes |
+| Sound | What is always heard, and what is missed when it stops? | The hum of the column and the wind |
+| Change | What stops, and in which order, when the room changes? | In a blackout, the slits die one by one from the top, the hum stops, and only the wind is left |
+
+1. Each answer comes from the needs, the materials and the light of the place, so two places never have the same life.
+2. When a part does not exist in a place, the sheet says why. A dead place can be almost still, but only as a choice, and what is left there matters more.
+
+How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 
 ## Checklist
 
@@ -81,6 +100,9 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 - [ ] A person next to each object has the right size (RN104)
 - [ ] The pattern of the place appears, and no other (RN105)
 - [ ] Colors and accent follow [`art-and-sound.md`](art-and-sound.md) (RN90 to RN96)
+- [ ] Everything in the *Life* table of the sheet moves, and stops with its cause (RN130, RN131)
+- [ ] Watching the room for half a minute without touching anything, it looks alive, and nothing distracts from the goal (RF96, RN132)
+- [ ] Nothing that should move is painted still (RN134)
 - [ ] Nothing from the *Never* line is there
 
 ## Sheets
@@ -102,6 +124,7 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 | Shape | A prow: a thick, closed point against the wind, straight walls and corners cut on the diagonal. Few windows, deep, away from the wind. Walls so thick that niches are carved in them |
 | Light | A power column in the center of each house. In a blackout, only candles |
 | Pattern | Wavy lines, like the marks of the wind on dust, on blankets, mats and pots |
+| Life | The column *In Seiva's house* of [*Life of a place*](#life-of-a-place) |
 | Never | Crystal, gold, luxury, plants, wood, square rooms, furniture on four thin legs |
 
 1. On every map, the wind comes from the **left**. All the houses point to that side.

@@ -127,14 +127,14 @@ Each system has its own range of `RF` and `RN`:
 | Journal | 20 to 29 |
 | Translation | 30 to 39 |
 | Items | 40 to 49 |
-| Scenes | 50 to 59, 110 to 119 |
+| Scenes | 50 to 59, 110 to 129 |
 | Save and accounts | 60 to 69 |
 | Telemetry | 70 to 79 |
 | Collective memory | 80 to 89 |
-| Art and sound | 90 to 99 |
+| Art and sound | 90 to 99, 130 to 139 |
 | Visual guide | 100 to 109 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 130. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 140. A removed ID is never reused.
 
 ---
 
