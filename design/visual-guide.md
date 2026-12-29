@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.3
+**Spec version:** 1.4
 **Date:** 2026-12-28
 **Status:** Confirmed
 
@@ -138,10 +138,10 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 | | Rember | Seiva |
 | --- | --- | --- |
 | Silhouette | Tall and thin, shoulders a little bent from reading | Small and wide, wrapped in a cloak |
-| Hair | Short, silver gray | Light, tied up on top |
+| Hair | Short, light blond, only in the neutral tones, darker than Seiva's | Light, tied up on top |
 | Clothes | A long worn coat, with a high collar against the dust | A thick cloak with the wavy pattern of Poeira Baixa |
 | Own mark | A side bag, with the notebook and the recorder | The cloak is the best kept cloth in the house |
-| Face | Attentive, tired | Calm, eyes almost closed |
+| Face | Attentive, with no dark circles under the eyes | Calm, eyes open and kind |
 | Poses in the prologue | Standing, walking, carrying the candle, sitting with the recorder, sitting with the screen | Sitting in her seat |
 | Never | Crystal, gold | Crystal, gold |
 
