@@ -11,10 +11,10 @@ The board is private: only its owner can open it.
 | Reference | What it shows |
 | --- | --- |
 | [Visual reference board](https://claude.ai/artifact/GWLBvxnEtxmgBBPGzieoNE) | The board with the five images below |
-| Palette and golden rule | The palette and one accent for each place |
+| Palette and golden rule | The first palette, almost gray. Replaced by the main color of each place (RN90, RN91) |
 | Scene: Seiva's house | The first version of scene 1 during the blackout. Kípi replaced Seiva on 2026-12-29 |
 | Earth, option 1 | Vivid colors. **Not chosen** |
-| Earth, option 2 | Two accents and natural light. **Chosen** (RN92) |
+| Earth, option 2 | Two accents and natural light. **Chosen**, and later made much more colorful (RN92) |
 | Earth, option 3 | A single accent. **Not chosen** |
 
 The images were drawn in code to show palette, light and composition. They are not final art.

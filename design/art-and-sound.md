@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Visual and sound rules
-**Spec version:** 1.6
+**Spec version:** 1.7
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -14,7 +14,7 @@ The rules that every image and sound must follow to enter the game. Mood, materi
 
 Visual references: [`../assets/README.md`](../assets/README.md).
 
-**Golden rule:** an almost monochromatic scene, a single accent of color and particles of light.
+**Golden rule:** each world has one main color, a dark sky and warm light close to people. Only Earth has every color at once.
 
 ## Requirements
 
@@ -32,10 +32,10 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 
 | # | Rule |
 | --- | --- |
-| RN90 | At least 70% of the screen uses the neutral colors, and each scene has at most one accent. The brightness comes from the light, not from the color. |
-| RN91 | Each place uses the accent of the table below. |
-| RN92 | Green appears nowhere in the galaxy except on Earth. Earth is the only place with two accents and natural sunlight. |
-| RN93 | No pure black, no pure or saturated colors. |
+| RN90 | Each place has one main color, which covers most of the screen. Other colors appear only in small things made by people, such as clay, cloths and clothes. The light of a flame is the warmest of its scene (product decision, 2026-12-29). |
+| RN91 | Each place uses the main color of the table below, and no other place repeats it. |
+| RN92 | Green appears nowhere in the galaxy except on Earth, not even where warm light falls on the blue dust. Earth is the only place with many vivid colors at once, a blue sky and natural sunlight, so that arriving there has a strong impact (product decision, 2026-12-29). |
+| RN93 | No pure black and no pure colors. Outside Earth, colors are a little faded, as if covered by dust. |
 | RN94 | Luxury (crystals, gold, elaborate clothes) appears only where there is power: Querna, Jardim Alto, Sevrin and Míro. The periphery uses the same palette, poor and dusty. |
 | RN95 | Warm light always stays close to the living. |
 | RN96 | The scene must be readable without color: characters and important objects are a little lighter than the background. |
@@ -48,30 +48,58 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 | RN133 | A change in the room, such as a blackout, is first seen and heard. Only then does someone talk about it. |
 | RN134 | What should move is never painted still, such as a flame or the lines of the wind. |
 | RN135 | People with power (Querna, Jardim Alto, Sevrin and Míro) have a neutral, distant face. Common people, Rember and Kípi have a lively face that reacts (product decision, 2026-12-29). |
+| RN136 | Without light, there is no color. In a blackout, the room turns gray, and a flame gives the color back only around itself (product decision, 2026-12-29). |
 
 ## Palette
 
-| Group | Colors |
-| --- | --- |
-| Neutrals | `#1A1A1A` smoke black, `#303030` graphite, `#606060` silver gray, `#909090` light silver, `#D9D2C4` ivory |
-| Warm accents | `#786048` old gold, `#604830` bronze, `#8A4B2E` Martian terracotta, `#B5361F` LED red (only in embers and lights) |
-| Cold accents | `#486078` dust blue, `#487890` electric teal, `#606078` gray lavender |
-| Earth only | `#5E6B4A` moss green |
+Neutrals, in every place and in the interface: `#1A1A1A` smoke black, `#303030` graphite, `#606060` silver gray, `#909090` light silver, `#D9D2C4` ivory.
 
-## Accent by place
+### Poeira Baixa
 
-| Place | Accent |
+Each material has its own color, which goes from dark to light with the shadow and the light.
+
+| Material | Dark | Middle | Light |
+| --- | --- | --- | --- |
+| Dust on the ground, cyan that leans to blue | `#123244` | `#246A82` | `#9CC8CA` |
+| Houses, the same hue but grayer | `#1E2C3E` | `#425C70` | `#B8CAC8` |
+| Clay: pots and flutes | `#42221E` | `#884630` | `#E6B68A` |
+| Cloth and wool: rust | `#401C22` | `#863A32` | `#E4A67C` |
+| Cloth and wool: ochre | `#422C1A` | `#8C622C` | `#E8C88C` |
+| Cloth and wool: plum | `#322238` | `#6A4A6C` | `#D0B6C4` |
+| Cloth and paper: cream | `#3E3030` | `#867062` | `#E6D4B6` |
+
+| Light | Color |
 | --- | --- |
-| Poeira Baixa | Old gold, only in the candlelight |
-| Margem Fria | Dust blue |
+| Windows and power column | Warm: `#F4CA86`, `#E8A25E` |
+| Tips of the columns, outside | White, a little cold: `#E8FAF8` |
+| Candle | `#FFE0A0` in the flame, `#A8662C` around it |
+| Kípi | Ivory |
+
+### Accents still to be adjusted
+
+| Color | Used by |
+| --- | --- |
+| `#786048` old gold, `#604830` bronze | Querna |
+| `#8A4B2E` Martian terracotta | Mars |
+| `#B5361F` LED red (only in embers and lights) | Fornalha Fria |
+| `#486078` dust blue, `#487890` electric teal | Margem Fria, Rember's ship, the Moon (P-34) |
+| `#606078` gray lavender | Campo das Quilhas |
+| `#5E6B4A` moss green | Earth only. The final palette of Earth is chosen with its sheet |
+
+## Main color by place
+
+| Place | Main color |
+| --- | --- |
+| Poeira Baixa | Cyan that leans to blue, on the ground. Clay, cloths and windows are warm |
+| Margem Fria | Blue, different from Poeira Baixa (pending: P-34) |
 | Documentation center and Querna | Ivory and gold (look of the center pending: P-19) |
-| Rember's ship | Electric teal |
-| Fornalha Fria | LED red, weak. It also marks surveillance |
+| Rember's ship | Pending (P-34) |
+| Fornalha Fria | Rust and embers. The LED red also marks surveillance |
 | Campo das Quilhas | Gray lavender |
 | Optional places | Pending (P-17) |
 | Mars | Martian terracotta |
-| Earth | Moss green and dust blue, with natural light |
-| The Moon and the Archive | Electric teal |
+| Earth | Every color at once: green, blue sky, flowers and sunlight |
+| The Moon and the Archive | Electric teal (P-34) |
 | Jardim Alto | Dusty pink (exact color pending: P-18) |
 
 ## Pending
@@ -79,4 +107,5 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 - **P-17**: accents of the optional places.
 - **P-18**: exact pink of Jardim Alto, and its gardens without green.
 - **P-19**: look of the documentation center.
+- **P-34**: colors of the places that were blue before Poeira Baixa.
 - **P-23**: where the songs come from.

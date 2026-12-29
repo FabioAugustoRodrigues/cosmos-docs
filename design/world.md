@@ -24,7 +24,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 | RF04 | **Travel:** the ship takes Rember to the chosen place. The prologue teaches the player to open the map and fly the ship. | 3 |
 | RF05 | **Clues:** certain scenes and items make a new place appear on the star map. | 3 |
 | RF06 | **The ship** is the center of the open world: star map, notebook and calls with Única. | 3 (map), 4 (calls) |
-| RF07 | **Walking:** Rember walks in eight directions, at the same speed in all of them, and is stopped by walls, furniture and people. The camera follows and stops at the edges of the room. | 2 |
+| RF07 | **Walking:** Rember walks in eight directions, at the same speed in all of them, and is stopped by walls, furniture and people. The camera keeps Rember in the middle of the screen, also at the edges of the room (product decision, 2026-12-29). | 2 |
 
 ## Rules
 
@@ -38,7 +38,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 | RN06 | Optional places are never needed to finish the game. |
 | RN07 | Every special point on a map refers to an ID that exists in the content. The content checker guards this ([`scenes.md`](scenes.md), RN55). |
 | RN08 | Every map is checked and adjusted in Tiled by a person before it enters the game, even when AI generated it. |
-| RN09 | Every room is at least 40 × 23 tiles. The screen is 22.5 tiles high, so in a room of exactly 23 it hides half a tile at the top, where there is usually a wall (product decision, 2026-12-28). |
+| RN09 | Every room is at least 40 × 23 tiles (product decision, 2026-12-28). What is around it can be seen, so the drawing continues outside, or the room ends in the dark. |
 
 ## Places
 

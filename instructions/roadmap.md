@@ -7,7 +7,7 @@ This roadmap covers **only the MVP**, the playable prologue. There are no phases
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 12/12 |
+| 2 | In the dark | Scene 1 playable | in progress | 14/14 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -53,6 +53,8 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.10 [frontend] Kípi and the new scene 1, inside the house:** the companion, the carried candle, the search and the message (RF55, RF59, RN122 to RN124). *Depends on 2.7.* *Verify:* play from the radio to the slit that shines in the empty house.
 - [x] **2.11 [frontend] The village outside:** the start of scene 1, where the player learns to walk and the people go home before the dust rises, after the sheet of the village is approved (RF55, RF59, RF96, RN106, RN131). *Depends on 2.10.* *Verify:* walk home with Kípi, enter the house and go on with the scene.
 - [x] **2.12 [frontend] Objectives and the game menu:** the sign of the current objective, the moment it is completed, the menu with completed objectives and discoveries, and the approved texts of scene 1 (RF140 to RF143, RN140 to RN147, RN149). *Depends on 2.8, 2.10.* *Verify:* play scene 1 and always see what to do, open the menu with Esc, then close the browser and find the same objectives when continuing.
+- [x] **2.13 [frontend] The colors of scene 1:** the village, the house, the people and the portraits in color, and a blackout that takes the color away (RN90 to RN93, RN136). *Depends on 2.11.* *Verify:* the product owner approves the colors inside the game.
+- [x] **2.14 [frontend] A calmer village:** fewer objects, Rember always in the middle of the screen, and a walk before the village (RF07, RF96). *Depends on 2.13.* *Verify:* start the game, walk to the village and always find Rember at once.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 
@@ -60,10 +62,10 @@ Goal: scene 1, in Rember's house, playable from start to end.
 
 Goal: Rember travels to Margem Fria and finds the journal.
 
-- [ ] **3.1 [frontend] Ship cabin and star map**, showing only the known places, also as a tab of the menu, after the sheet of the ship is approved (RF03, RF05, RF06, RF96, RF144, RN01, RN106, RN131, RN148). *Depends on 2.4, 2.12.* *Verify:* open the map and see only Poeira Baixa and Margem Fria.
+- [ ] **3.1 [frontend] Ship cabin and star map**, showing only the known places, also as a tab of the menu, after the sheet of the ship is approved (RF03, RF05, RF06, RF96, RF144, RN01, RN106, RN131, RN148; pending: P-34). *Depends on 2.4, 2.12.* *Verify:* open the map and see only Poeira Baixa and Margem Fria.
 - [ ] **3.2 [frontend] Travel between places** (RF04). *Depends on 3.1.* *Verify:* choose Margem Fria, fly and land.
 - [ ] **3.3 [frontend] Scene 2, the journey**, with its art and approved lines (RF55). *Depends on 3.2.* *Verify:* play from takeoff to landing.
-- [ ] **3.4 [frontend] Scene 3, the camp**, with its map, characters and approved lines, after the sheet of Margem Fria is approved (RF55, RF96, RN53, RN54, RN106, RN131; pending: P-08). *Depends on 3.3.* *Verify:* talk to the whole team, to the head of the excavation and to Próxi, and enter the old ship.
+- [ ] **3.4 [frontend] Scene 3, the camp**, with its map, characters and approved lines, after the sheet of Margem Fria is approved (RF55, RF96, RN53, RN54, RN106, RN131; pending: P-08, P-34). *Depends on 3.3.* *Verify:* talk to the whole team, to the head of the excavation and to Próxi, and enter the old ship.
 - [ ] **3.5 [frontend] Notebook with the *Diário* tab** and the 16 excerpts (RF20 to RF22, RF30, RF31, RN20, RN21, RN24, RN26; pending: P-05). *Depends on 2.4.* *Verify:* open the notebook and see the 16 closed excerpts, some with stains.
 - [ ] **3.6 [frontend] Scene 4, the capsule**, with its map and approved lines (RF55, RF96, RN131). *Depends on 3.4, 3.5.* *Verify:* examine the old ship, find the capsule and open the notebook for the first time.
 

@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.8
+**Spec version:** 1.9
 **Date:** 2026-12-29
 **Status:** Confirmed
 
@@ -66,10 +66,11 @@ Answer in this order. Each answer comes from the one before it.
 1. **Needs:** what do the climate, the energy and the work impose?
 2. **Materials:** what is there to build with?
 3. **Shape:** which shape solves the needs with these materials?
-4. **Light:** where does it come from, with and without power?
-5. **Pattern:** how do people decorate their things?
-6. **Life:** what moves here, and what makes it move? Fill in the table of *Life of a place*.
-7. **Never:** what must not appear here?
+4. **Color:** which main color does the place have, and what has another one?
+5. **Light:** where does it come from, with and without power?
+6. **Pattern:** how do people decorate their things?
+7. **Life:** what moves here, and what makes it move? Fill in the table of *Life of a place*.
+8. **Never:** what must not appear here?
 
 A new fact about the world, such as a climate or a machine, goes to Notion before the sheet is approved.
 
@@ -82,7 +83,7 @@ No room is completely still ([`art-and-sound.md`](art-and-sound.md), RF96, RN130
 | Air | What floats, falls or blows, inside and outside? | Dust in the light. Outside, dust that runs with the wind and goes around the house |
 | Light | How does the light breathe? What does it do to the shadows? | The column beats like a heart. The flame moves, and the shadows move with it |
 | Machines | What shows that they are working? | A light runs to the kitchen, and the needle of the radio trembles |
-| People | What do they do while nobody talks to them? | Kípi floats, blinks and follows Rember with her eyes |
+| People | What do they do while nobody talks to them? | Kípi floats, blinks and follows Rember with her eyes. When something new is near, she looks at it |
 | Sound | What is always heard, and what is missed when it stops? | The hum of the column and the wind |
 | Change | What stops, and in which order, when the room changes? | In a blackout, the slits die one by one from the top, the hum stops, and only the wind and Kípi's light are left |
 
@@ -99,10 +100,11 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 - [ ] The origin of each object is clear (RN102, RN103)
 - [ ] A person next to each object has the right size (RN104)
 - [ ] The pattern of the place appears, and no other (RN105)
-- [ ] Colors and accent follow [`art-and-sound.md`](art-and-sound.md) (RN90 to RN96)
+- [ ] Colors follow [`art-and-sound.md`](art-and-sound.md) (RN90 to RN96)
 - [ ] Everything in the *Life* table of the sheet moves, and stops with its cause (RN130, RN131)
 - [ ] Watching the room for half a minute without touching anything, it looks alive, and nothing distracts from the goal (RF96, RN132)
 - [ ] Nothing that should move is painted still (RN134)
+- [ ] The eyes find Rember at once. Each loose object has a reason to be there, and none only fills a space
 - [ ] Nothing from the *Never* line is there
 
 ## Sheets
@@ -121,6 +123,7 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 | --- | --- |
 | Needs | Dust carried by a wind that always blows from the same side. Hot days, cold nights and frequent blackouts |
 | Materials | Hardened dust, stone, clay and cloth. Metal is rare and reused |
+| Color | The dust of the ground is cyan that leans to blue, and the houses, made of it, are grayer. Clay, cloths, windows and people are warm (RN90) |
 | Shape | A prow: a thick, closed point against the wind, straight walls and corners cut on the diagonal. Few windows, deep, away from the wind. Walls so thick that niches are carved in them |
 | Light | A power column in the center of each house. In a blackout, only candles |
 | Pattern | Wavy lines, like the marks of the wind on dust, on blankets, mats and pots |
@@ -143,7 +146,7 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 | Chest | To keep clothes away from the dust | Common people, hardened dust and stone | 3 × 2 | A trough with a point against the wind, closed by a heavy slab with rope handles |
 | Shell seat | To rest near the column | Hardened dust, blanket | 3 × 4 | A shell that holds the heat |
 | Warm plate | To cook | Second Flame plate on a bench of hardened dust | 2.5 wide | No fire: the column heats it |
-| Candle | Light during a blackout | Common people, wax | Less than 1 | The only gold in the house (RN91) |
+| Candle | Light during a blackout | Common people, wax | Less than 1 | The warmest light of the house. In a blackout, the only thing that gives color back (RN90, RN136) |
 | Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
 | Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
 
@@ -155,13 +158,13 @@ Product decision, 2026-12-29.
 | --- | --- |
 | Needs | The dust is rising, and everyone has little time to put their things away and go home. Whoever is outside needs to find the way. Energy is short, so neighbors cook together |
 | Shape | Prow houses of different sizes, mended, some joined by covers of cloth, all pointing to the wind. Streets of flat stones lead to a square. Dust gathers at the point of each house |
-| Light | The square is the lightest place. The rest comes from the houses: the tips of the columns, with three slits, and the windows, in ivory. No gold, which belongs to the candle (RN91). Kípi lights the floor around her |
+| Light | The square is the lightest place. The rest comes from the houses: the tips of the columns, with three slits, and the windows, in a warm light that falls on the blue dust. Kípi lights the floor around her |
 | Life | See the table below |
-| Never | Gold, plants, street lamps, signs, square houses, people standing with nothing to do |
+| Never | Green, gold objects, plants, street lamps, signs, square houses, people standing with nothing to do |
 
 | Part | In the village |
 | --- | --- |
-| Air | Dust that runs to the right, and gusts that cross the street and shake the cloths. The wind gets stronger on the way home. It covers the footprints |
+| Air | Dust that runs to the right, small whirls of dust now and then, and gusts that cross the street and shake the cloths. A cloth also shakes when someone passes close to it. The wind gets stronger on the way home. It covers the footprints |
 | Light | The tips of the columns beat slowly |
 | Machines | The columns, and the hot plate of the square, with steam from the pot |
 | People | Everyone is busy, and goes home little by little. The wheel of the door rolls to let them in. Now and then, a shadow passes behind a window |
@@ -171,7 +174,9 @@ Product decision, 2026-12-29.
 1. In the prologue, the village has **24 windows, and 21 have light**. The 3 dark ones belong to a single house, whose column is also out, because Kípi counts them. The house of Rember has no window on the side the player sees, so it is not counted. Why that house went dark is not explained (P-33).
 2. Nobody is near the dark house, and dust covers part of its door. The silence there calls attention.
 3. Whoever has something to say stays on the street until the player talks to them, so that no discovery is lost. The others go home as Rember passes.
-4. The guide rope goes from the edge of the village to the house of Rember, so it also shows the way to the player.
+4. The guide rope goes from outside the village to the house of Rember, so it also shows the way to the player.
+5. The game starts **before the village**, in the empty dust. Rember and Kípi walk for some seconds, and the player finds the rope, the lights and the people little by little.
+6. **Few things, and large empty floors**, so that the eyes find Rember at once: 7 pots, 3 benches, 1 set of flutes, 1 windbreak and 1 clothes line. The cloths of the rope have a single color. The life comes from the people, the light and the wind, not from decoration (product decision, 2026-12-29).
 
 | Item | What it is for | Origin and material | Size, in tiles | What makes it different |
 | --- | --- | --- | --- | --- |
@@ -180,13 +185,12 @@ Product decision, 2026-12-29.
 | Clay flutes | Sound with the wind, and warn that the dust is coming | Common people, clay | 3 × 3 | Open mouths cut on the diagonal, turned to the wind |
 | Windbreak | Keeps the dust away from the pots | Common people, hardened dust | 3 × 4 | A curved wall, open to the right |
 | Clothes line | To dry the cloths of the house | Common people, rope and cloth | 6 × 3 | The cloths have lines and lean to the right |
-| Sled | To carry things over the dust | Common people, stone and reused metal | 5 × 2 | No wheels: it slides |
 | Window, from outside | To give light to the home | Common people, hardened dust | 2 × 1 | Eight sides, in a row, away from the point |
 | Tip of the column | The end of the power column | Second Flame, metal | 1.5 × 2 | Three slits (RN103) |
 
 #### Drawings
 
-Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, and the game differs from them: the blankets, mats and pots have the wavy pattern, the chest has its own shape, and Rember's bench is along the inner wall, so that nothing blocks the niches.
+Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide and before the colors, and the game differs from them: the blankets, mats and pots have the wavy pattern, the chest has its own shape, and Rember's bench is along the inner wall, so that nothing blocks the niches.
 
 ## People
 
@@ -201,17 +205,17 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 | What it is | A person | A small being of light between two shells that do not touch. Rember found her broken and mended her |
 | Origin | Common people | Second Flame: symmetric, with three lights, which are two eyes and a small mouth |
 | Silhouette | Tall and thin, shoulders a little bent from reading | Round, always floating, up to Rember's waist |
-| Hair | Short and straight, combed to one side, with one lock out of place. Light blond, only in the neutral tones | None |
-| Clothes | A long worn coat, with a high collar against the dust | None: smooth light shells |
-| Own mark | A side bag, with the notebook inside, and a dark patch on the collar, the same as Kípi's | The dark patch on the lower shell, made by Rember |
+| Hair | Short and straight, combed to one side, with one lock out of place. Light blond | None |
+| Clothes | A long worn coat, brown, with a high collar against the dust | None: smooth light shells |
+| Own mark | A side bag, with the notebook inside, and a rust patch on the collar, the same as Kípi's | The rust patch on the lower shell, made by Rember |
 | Face | Kind: round, raised eyebrows, large eyes with a point of light, a small smile, no dark circles under the eyes. Normal, happy, surprised, worried | Normal, happy, curious, shy, closed |
 | Poses in the prologue | Standing, walking, carrying the candle | Floating to each side, scared, falling, closed, opening, peeking, happy, curious, shy, printing and holding the strip of paper |
-| Always moving | The walk | Floats, blinks and follows Rember with her eyes |
+| Always moving | The walk | Floats, blinks and follows Rember with her eyes. Close to something he has not seen yet, she looks at it, and so awakens curiosity without a sign on the screen |
 | Never | Crystal, gold | Arms, legs, gold |
 
 ### The people of Poeira Baixa
 
-They have the same scale and outline as Rember, long coats with the wavy pattern on the hem, scarves or hoods against the dust, and lively faces. The dialogue box shows what they do, not their names. They know Kípi and talk to her as to a neighbor, but nobody outside the house of Rember knows that her light does not go out (product decision, 2026-12-29).
+They have the same scale and outline as Rember, long coats in plum, rust, ochre, blue or cream, with the wavy pattern on the hem, scarves or hoods against the dust, and lively faces. The dialogue box shows what they do, not their names. They know Kípi and talk to her as to a neighbor, but nobody outside the house of Rember knows that her light does not go out (product decision, 2026-12-29).
 
 | Who | Own mark | What they do |
 | --- | --- | --- |

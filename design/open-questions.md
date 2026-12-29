@@ -40,6 +40,9 @@ In the order they are needed.
 - **P-25: How does the closed test work?** Who takes part, how access is restricted and how we record what the players say.
   Proposal: 5 to 10 people, a link with a password, watching some of them play and a short form at the end.
   Affects: [`../instructions/roadmap.md`](../instructions/roadmap.md). Blocks: items 5.4 and 5.5.
+- **P-34: Which colors do the other blue places use?** The dust of Poeira Baixa is now cyan that leans to blue. Margem Fria (dust blue), Rember's ship and the Moon (electric teal) are too close to it.
+  Proposal: a pale, icy blue, almost white, for Margem Fria, and another color for the ship, chosen with its sheet.
+  Affects: [`art-and-sound.md`](art-and-sound.md) RN91. Blocks: 3.1 (the ship) and 3.4 (Margem Fria).
 
 ## Story and progression, after the MVP
 
@@ -94,7 +97,7 @@ In the order they are needed.
 
 ## Art, after the MVP
 
-- **P-17: Which accent does each optional place use?** Pedra do Eremita, Posto da Fila, Feira dos Cascos and Lua da Unificação are not in the table.
+- **P-17: Which main color does each optional place use?** Pedra do Eremita, Posto da Fila, Feira dos Cascos and Lua da Unificação are not in the table.
   Affects: [`art-and-sound.md`](art-and-sound.md) RN91. Blocks: the optional places.
 - **P-18: What is the exact pink of Jardim Alto, and what color are its plants?** Its gardens are lush, but green is reserved for Earth.
   Proposal: pink flowers with silver and ivory leaves.
