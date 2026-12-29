@@ -74,7 +74,7 @@ Goal: the player opens the first excerpt with their own hands, and the prologue 
 - [ ] **4.2 [frontend] Map and art of the documentation center**, with the clerk and Míro, after its sheet is approved (RN91, RN94, RN106; pending: P-19). *Depends on 2.1.* *Verify:* walk through the center, and the product owner approves the images.
 - [ ] **4.3 [frontend] *Palavras* tab** of the notebook (RF32, RN36; pending: P-10). *Depends on 3.5.* *Verify:* a learned word appears with its meaning and origin.
 - [ ] **4.4 [frontend] Translation moment** (RF34, RF35, RN30 to RN35). *Depends on 4.3.* *Verify:* choose a wrong option and hear Rember's comment, then choose the right one and see the excerpt open.
-- [ ] **4.5 [frontend] Scene 6, the documentation center**, up to the title COSMOS (RF10, RF55, RN02, RN04, RN05, RN25, RN53, RN57; pending: P-08). *Depends on 4.1, 4.2, 4.4.* *Verify:* play until the three destinations appear on the map, followed by the title.
+- [ ] **4.5 [frontend] Scene 6, the documentation center**, up to the title COSMOS (RF10, RF55, RN02, RN04, RN05, RN25, RN53, RN57; pending: P-08, P-27). *Depends on 4.1, 4.2, 4.4.* *Verify:* play until the three destinations appear on the map, followed by the title.
 
 **Ready when:** the prologue can be played from start to end without errors, in 20 to 25 minutes.
 

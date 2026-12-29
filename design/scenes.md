@@ -2,8 +2,8 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.4
-**Date:** 2026-12-28
+**Spec version:** 1.5
+**Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
 ---
@@ -91,3 +91,4 @@ Each check enters the checker together with the type of content it reads.
 
 - **P-08**: which name the dialogue box shows for people Rember does not know.
 - **P-09**: how time is measured in daily life.
+- **P-27**: how Rember shows the images of the sheets in scene 6.

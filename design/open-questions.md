@@ -8,7 +8,7 @@ When a question is answered:
 2. Delete the question from this file.
 3. Commit with the origin in the message, for example: `docs(design): apply answer to P-11 (product decision, 2027-01-10)`.
 
-IDs are never reused. A new question takes the next free number: **P-27**. The goal is an empty file.
+IDs are never reused. A new question takes the next free number: **P-28**. The goal is an empty file.
 
 Open points of the story alone (names, eras, geography) are in Notion: [Pendências da Lore](https://app.notion.com/p/42f2052a266d81049bb7e1ac9b88c0ff).
 
@@ -28,6 +28,9 @@ In the order they are needed.
 - **P-19: What does the documentation center look like?** Direção de Arte describes a control room made of old TVs. The prologue script describes an old and solemn building, almost empty.
   Proposal: a solemn building in ivory and gold, with a few old TVs at the counter.
   Affects: [`art-and-sound.md`](art-and-sound.md). Blocks: item 4.2.
+- **P-27: How does Rember show the images of the sheets in the documentation center?** In the script of scene 6, the clerk looks at a screen, but Rember no longer has one: the message machine only prints.
+  Proposal: he shows printed copies of the sheets, on paper.
+  Affects: [`scenes.md`](scenes.md), scene 6. Blocks: item 4.5.
 - **P-10: Does the *Coisas* tab appear in the MVP?** The prologue has no relic to collect, but Rember copies the documents of the center, and found documents belong in this tab.
   Proposal: leave the tab out of the MVP.
   Affects: [`translation.md`](translation.md) RF33. Blocks: item 4.3.
