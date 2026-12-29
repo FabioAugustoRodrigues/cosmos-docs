@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** World › Places, star map, travel and maps
-**Spec version:** 1.4
+**Spec version:** 1.5
 **Date:** 2026-12-29
 **Status:** Confirmed
 
@@ -46,7 +46,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 
 | Place | ID | Rooms | Appears on the map |
 | --- | --- | --- | --- |
-| Poeira Baixa (Rember's house only) | `place_poeira_baixa` | 1 | Known from the start |
+| Poeira Baixa (the village outside, `poeira_baixa_village`, and Rember's house, `rember_house`) | `place_poeira_baixa` | 2 | Known from the start |
 | Rember's ship | `place_rember_ship` | 1 | Not on the map: it is where the map is |
 | Margem Fria | `place_margem_fria` | 2 to 3 | Work message, scene 1 |
 | Documentation center, in Querna | `place_documentation_center` | To be defined in item 4.2 | Call with Única, scene 5 |

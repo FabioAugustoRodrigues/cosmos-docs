@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.9
+**Spec version:** 1.10
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -33,7 +33,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 
 | # | Scene | ID | Place | Approx. time | What the player learns | Phase |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | In the dark | `scene_prologue_1_dark` | Rember's house, Poeira Baixa | 4 min | To walk, talk and examine | 2 |
+| 1 | In the dark | `scene_prologue_1_village`, then `scene_prologue_1_dark` | The village and Rember's house, Poeira Baixa | 4 min | To walk, talk and examine | 2 |
 | 2 | The journey | `scene_prologue_2_journey` | The ship | 2 min | To open the map and fly | 3 |
 | 3 | The camp | `scene_prologue_3_camp` | Margem Fria | 5 min | Nothing new | 3 |
 | 4 | The capsule | `scene_prologue_4_capsule` | The old ship, Margem Fria | 4 min | To examine closely and open the notebook | 3 |
@@ -64,6 +64,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN122 | What the player has to search for has no mark from far away. It makes a sound from time to time, louder when Rember is closer. If the search takes too long, the goal light and the star show, so that nobody gets stuck. |
 | RN123 | Kípi never translates for the player. She comments, counts and keeps things (product decision, 2026-12-29). |
 | RN124 | The song does not appear in the prologue and nobody mentions it (product decision, 2026-12-29). |
+| RN125 | A conversation can start when Rember passes by a place, once in each game, without stopping the objective. It is part of the story, so it does not count as a discovery (product decision, 2026-12-29). |
 
 ## Content
 

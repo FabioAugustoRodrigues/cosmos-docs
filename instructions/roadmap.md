@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (in the dark). It still needs item 2.11 and its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 2.11, and then 3.1. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (in the dark). All its items are done, and it still needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 11/12 |
+| 2 | In the dark | Scene 1 playable | in progress | 12/12 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -51,7 +51,7 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.8 [frontend] Save in the browser** and continue (RF60, RF61, RN60, RN62 to RN64, RN66 to RN69, RNF07, RNF08). *Depends on 2.4.* *Verify:* close the browser in the middle of the scene, open it again and continue.
 - [x] **2.9 [docs] Visual guide:** general rules for shapes and objects, and the sheet of Poeira Baixa, here and in Notion (RF100, RF101, RN100 to RN108). *Depends on 2.1.* *Verify:* the product owner approves the guide and the Notion page.
 - [x] **2.10 [frontend] Kípi and the new scene 1, inside the house:** the companion, the carried candle, the search and the message (RF55, RF59, RN122 to RN124). *Depends on 2.7.* *Verify:* play from the radio to the slit that shines in the empty house.
-- [ ] **2.11 [frontend] The village outside:** the start of scene 1, where the player learns to walk, after the sheet of the village is approved (RF55, RF59, RF96, RN106, RN131). *Depends on 2.10.* *Verify:* walk home with Kípi, enter the house and go on with the scene.
+- [x] **2.11 [frontend] The village outside:** the start of scene 1, where the player learns to walk and the people go home before the dust rises, after the sheet of the village is approved (RF55, RF59, RF96, RN106, RN131). *Depends on 2.10.* *Verify:* walk home with Kípi, enter the house and go on with the scene.
 - [x] **2.12 [frontend] Objectives and the game menu:** the sign of the current objective, the moment it is completed, the menu with completed objectives and discoveries, and the approved texts of scene 1 (RF140 to RF143, RN140 to RN147, RN149). *Depends on 2.8, 2.10.* *Verify:* play scene 1 and always see what to do, open the menu with Esc, then close the browser and find the same objectives when continuing.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.

@@ -8,7 +8,7 @@ When a question is answered:
 2. Delete the question from this file.
 3. Commit with the origin in the message, for example: `docs(design): apply answer to P-11 (product decision, 2027-01-10)`.
 
-IDs are never reused. A new question takes the next free number: **P-33**. The goal is an empty file.
+IDs are never reused. A new question takes the next free number: **P-34**. The goal is an empty file.
 
 Open points of the story alone (names, eras, geography) are in Notion: [Pendências da Lore](https://app.notion.com/p/42f2052a266d81049bb7e1ac9b88c0ff).
 
@@ -53,6 +53,8 @@ In the order they are needed.
   Affects: [`visual-guide.md`](visual-guide.md). Blocks: nothing in the MVP.
 - **P-32: Why does one slit of the column shine after Rember and Kípi leave?** Only the player sees it, at the end of scene 1.
   Affects: [`scenes.md`](scenes.md), scene 1. Blocks: nothing in the MVP.
+- **P-33: Why did a whole house of Poeira Baixa go dark?** Four people lived there. Kípi counts its three windows every night, and nobody says what happened.
+  Affects: [`visual-guide.md`](visual-guide.md), scene 1. Blocks: nothing in the MVP.
 
 - **P-01: What finishes a destination?** Revelations count finished destinations, so this must be exact.
   Proposal: solving its translation moment, which opens the four excerpts.

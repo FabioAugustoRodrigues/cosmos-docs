@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.7
+**Spec version:** 1.8
 **Date:** 2026-12-29
 **Status:** Confirmed
 
@@ -147,6 +147,45 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 | Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
 | Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
 
+#### The village outside
+
+Product decision, 2026-12-29.
+
+| Question | Answer |
+| --- | --- |
+| Needs | The dust is rising, and everyone has little time to put their things away and go home. Whoever is outside needs to find the way. Energy is short, so neighbors cook together |
+| Shape | Prow houses of different sizes, mended, some joined by covers of cloth, all pointing to the wind. Streets of flat stones lead to a square. Dust gathers at the point of each house |
+| Light | The square is the lightest place. The rest comes from the houses: the tips of the columns, with three slits, and the windows, in ivory. No gold, which belongs to the candle (RN91). Kípi lights the floor around her |
+| Life | See the table below |
+| Never | Gold, plants, street lamps, signs, square houses, people standing with nothing to do |
+
+| Part | In the village |
+| --- | --- |
+| Air | Dust that runs to the right, and gusts that cross the street and shake the cloths. The wind gets stronger on the way home. It covers the footprints |
+| Light | The tips of the columns beat slowly |
+| Machines | The columns, and the hot plate of the square, with steam from the pot |
+| People | Everyone is busy, and goes home little by little. The wheel of the door rolls to let them in. Now and then, a shadow passes behind a window |
+| Sound | The wind, the cloths that flap and the clay flutes |
+| Change | The street starts full and is almost empty when Rember gets home, so that the blackout weighs more. In a blackout, every tip and every window goes out together. The wind and the cloths continue |
+
+1. In the prologue, the village has **24 windows, and 21 have light**. The 3 dark ones belong to a single house, whose column is also out, because Kípi counts them. The house of Rember has no window on the side the player sees, so it is not counted. Why that house went dark is not explained (P-33).
+2. Nobody is near the dark house, and dust covers part of its door. The silence there calls attention.
+3. Whoever has something to say stays on the street until the player talks to them, so that no discovery is lost. The others go home as Rember passes.
+4. The guide rope goes from the edge of the village to the house of Rember, so it also shows the way to the player.
+
+| Item | What it is for | Origin and material | Size, in tiles | What makes it different |
+| --- | --- | --- | --- | --- |
+| Guide rope | To find the way home by hand when the dust rises | Common people, rope and strips of cloth on posts of hardened dust | Posts less than 2 high | The cloths have the wavy pattern, and flap to the right |
+| Hot plate | Neighbors cook on a single plate, to spend less energy | Second Flame plate on hardened dust | 6.5 × 4 | Three slits of light, and benches around it. It is the heart of the village |
+| Clay flutes | Sound with the wind, and warn that the dust is coming | Common people, clay | 3 × 3 | Open mouths cut on the diagonal, turned to the wind |
+| Windbreak | Keeps the dust away from the pots | Common people, hardened dust | 3 × 4 | A curved wall, open to the right |
+| Clothes line | To dry the cloths of the house | Common people, rope and cloth | 6 × 3 | The cloths have lines and lean to the right |
+| Sled | To carry things over the dust | Common people, stone and reused metal | 5 × 2 | No wheels: it slides |
+| Window, from outside | To give light to the home | Common people, hardened dust | 2 × 1 | Eight sides, in a row, away from the point |
+| Tip of the column | The end of the power column | Second Flame, metal | 1.5 × 2 | Three slits (RN103) |
+
+#### Drawings
+
 Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, and the game differs from them: the blankets, mats and pots have the wavy pattern, the chest has its own shape, and Rember's bench is along the inner wall, so that nothing blocks the niches.
 
 ## People
@@ -155,6 +194,7 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 2. People are a little lighter than the background, so that they are found at once ([`art-and-sound.md`](art-and-sound.md), RN96).
 3. Whoever walks is drawn in four directions: down, up, left and right. On a diagonal, the character uses the closest one.
 4. What a character carries stays on the same side of the body in every direction.
+5. The face shows who has power: distant in those who have it, lively in common people ([`art-and-sound.md`](art-and-sound.md), RN135).
 
 | | Rember | Kípi |
 | --- | --- | --- |
@@ -168,6 +208,20 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 | Poses in the prologue | Standing, walking, carrying the candle | Floating to each side, scared, falling, closed, opening, peeking, happy, curious, shy, printing and holding the strip of paper |
 | Always moving | The walk | Floats, blinks and follows Rember with her eyes |
 | Never | Crystal, gold | Arms, legs, gold |
+
+### The people of Poeira Baixa
+
+They have the same scale and outline as Rember, long coats with the wavy pattern on the hem, scarves or hoods against the dust, and lively faces. The dialogue box shows what they do, not their names. They know Kípi and talk to her as to a neighbor, but nobody outside the house of Rember knows that her light does not go out (product decision, 2026-12-29).
+
+| Who | Own mark | What they do |
+| --- | --- | --- |
+| Cook (*Cozinheira*) | Hair in a bun, light apron | Stirs the big pot of the square |
+| The two with the pot (*Carregadora*, *Carregador*) | Always together, with a pot as big as them | Carry it home |
+| Woman of the cloths (*Moradora*) | Long dark hair, light shawl | Takes the cloths before the wind does |
+| Child (*Menina*) | A tuft of hair, eyes closed | Runs with a hand on the guide rope |
+| Old man (*Senhor*) | White beard, patched coat | Sweeps the dust from the door, and it comes back |
+| Man on the roof (*Morador*) | Hood, patched coat | Cleans the tip of the column |
+| Six neighbors who do not speak | Hoods, shawls, a bundle on the back | Eat in the square, and go home |
 
 Approved drawings of Rember: [`../assets/rember/`](../assets/rember/). The player must like him at first sight, so the first portrait of him in the game is the normal one, with the small smile. He must also react to what he hears: a sad or tense line never uses the smiling face. The patch shows, without words, that he and Kípi take care of each other (product decision, 2026-12-29).
 

@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Visual and sound rules
-**Spec version:** 1.5
+**Spec version:** 1.6
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -47,6 +47,7 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 | RN132 | Movement is slow and quiet, and never competes with the goal light, the star or the dialogue. Nothing blinks or repeats in a rhythm that calls attention, unless the story wants the player to look at it. |
 | RN133 | A change in the room, such as a blackout, is first seen and heard. Only then does someone talk about it. |
 | RN134 | What should move is never painted still, such as a flame or the lines of the wind. |
+| RN135 | People with power (Querna, Jardim Alto, Sevrin and Míro) have a neutral, distant face. Common people, Rember and Kípi have a lively face that reacts (product decision, 2026-12-29). |
 
 ## Palette
 
