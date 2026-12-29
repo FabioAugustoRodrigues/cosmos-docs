@@ -8,7 +8,7 @@ When a question is answered:
 2. Delete the question from this file.
 3. Commit with the origin in the message, for example: `docs(design): apply answer to P-11 (product decision, 2027-01-10)`.
 
-IDs are never reused. A new question takes the next free number: **P-28**. The goal is an empty file.
+IDs are never reused. A new question takes the next free number: **P-33**. The goal is an empty file.
 
 Open points of the story alone (names, eras, geography) are in Notion: [Pendências da Lore](https://app.notion.com/p/42f2052a266d81049bb7e1ac9b88c0ff).
 
@@ -28,13 +28,10 @@ In the order they are needed.
 - **P-19: What does the documentation center look like?** Direção de Arte describes a control room made of old TVs. The prologue script describes an old and solemn building, almost empty.
   Proposal: a solemn building in ivory and gold, with a few old TVs at the counter.
   Affects: [`art-and-sound.md`](art-and-sound.md). Blocks: item 4.2.
-- **P-27: How does Rember show the images of the sheets in the documentation center?** In the script of scene 6, the clerk looks at a screen, but Rember no longer has one: the message machine only prints.
-  Proposal: he shows printed copies of the sheets, on paper.
-  Affects: [`scenes.md`](scenes.md), scene 6. Blocks: item 4.5.
 - **P-10: Does the *Coisas* tab appear in the MVP?** The prologue has no relic to collect, but Rember copies the documents of the center, and found documents belong in this tab.
   Proposal: leave the tab out of the MVP.
   Affects: [`translation.md`](translation.md) RF33. Blocks: item 4.3.
-- **P-23: Where do the songs come from?** Includes Seiva's song, which is sung.
+- **P-23: Where do the songs come from?** Includes the main theme.
   Options: AI generation, free libraries, a hired composer.
   Affects: [`art-and-sound.md`](art-and-sound.md) RF94, RN97. Blocks: item 5.2.
 - **P-22: Which server (VPS), and how is the game published?** Includes the web server and, after the MVP, the database backups.
@@ -45,6 +42,17 @@ In the order they are needed.
   Affects: [`../instructions/roadmap.md`](../instructions/roadmap.md). Blocks: items 5.4 and 5.5.
 
 ## Story and progression, after the MVP
+
+- **P-28: Who sings the song, and when?** Seiva left the prologue (product decision, 2026-12-29), and the song waits for the return to Poeira Baixa. People starting to sing together was refused, because it is a cliché.
+  Affects: [`progression.md`](progression.md) RF16, [`translation.md`](translation.md), [`items.md`](items.md) RN45. Blocks: Poeira Baixa.
+- **P-29: Who prefers not to know the truth?** It was Seiva, in the scene that ends Poeira Baixa. The clue about the hermit was also hers.
+  Affects: [`progression.md`](progression.md) RN13, [`world.md`](world.md). Blocks: Poeira Baixa.
+- **P-30: Who made Kípi, and is she the only one?** She comes from the Second Flame, and Rember found her broken and mended her.
+  Affects: [`visual-guide.md`](visual-guide.md). Blocks: nothing in the MVP.
+- **P-31: Why does the light of Kípi not go out in a blackout?** Everything else from the Second Flame does.
+  Affects: [`visual-guide.md`](visual-guide.md). Blocks: nothing in the MVP.
+- **P-32: Why does one slit of the column shine after Rember and Kípi leave?** Only the player sees it, at the end of scene 1.
+  Affects: [`scenes.md`](scenes.md), scene 1. Blocks: nothing in the MVP.
 
 - **P-01: What finishes a destination?** Revelations count finished destinations, so this must be exact.
   Proposal: solving its translation moment, which opens the four excerpts.
@@ -58,7 +66,7 @@ In the order they are needed.
 - **P-04: Where does Próxi say the word from the notebook, and which word?** It depends on which two destinations were finished.
   Proposal: in a call or visit to the ship, using a word from the last finished destination.
   Affects: [`progression.md`](progression.md) RN12. Blocks: the open world.
-- **P-06: What is the complete list of items?** The target is 20 to 30, and only the 10 relics are defined. It must also say whether Seiva's chess piece can be collected or only examined.
+- **P-06: What is the complete list of items?** The target is 20 to 30, and only the 10 relics are defined. It must also say whether the chess piece of Rember's house can be collected or only examined.
   Affects: [`items.md`](items.md). Blocks: the open world.
 - **P-07: What does a word learned early in an optional place do?** The hermit's notes give one or two words ahead of time, but optional places give no translation key.
   Proposal: the word appears in the *Palavras* tab and helps the player recognize the right option, but opens nothing.

@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Mechanics › Translation moments and the notebook
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -20,7 +20,7 @@ Everything happens in Rember's notebook, which is also the inventory. The excerp
 | --- | --- | --- |
 | RF30 | **Notebook:** opened by the player from scene 4 of the prologue on. It has three tabs: *Diário*, *Palavras* and *Coisas*. | 3 |
 | RF31 | ***Diário* tab:** the 16 excerpts, closed or open ([`journal.md`](journal.md), RF21). | 3 |
-| RF32 | ***Palavras* tab:** each discovered symbol, with its meaning and where Rember learned it, such as "da cantiga de Seiva". | 4 |
+| RF32 | ***Palavras* tab:** each discovered symbol, with its meaning and where Rember learned it, such as the name of a place or of a document. | 4 |
 | RF33 | ***Coisas* tab:** relics, notes and documents that were found ([`items.md`](items.md), RF42). | Later (pending: P-10) |
 | RF34 | **Translation moment:** a symbol is highlighted in the excerpt, with options to choose from. The right one opens the excerpt. | 4 |
 | RF35 | The game has the 6 translation moments below. | 4 (first), Later (the rest) |
@@ -30,7 +30,7 @@ Everything happens in Rember's notebook, which is also the inventory. The excerp
 | # | Place | What the player links | Opens |
 | --- | --- | --- | --- |
 | 1 | Prologue, documentation center (tutorial) | A symbol to a word noted in the margin of the old documents | The key phrase |
-| 2 | Poeira Baixa | A symbol to a word of one of Seiva's songs, such as "mar" | An excerpt about the home |
+| 2 | Poeira Baixa | A symbol to a word of one of the songs, such as "mar" (under review: P-28) | An excerpt about the home |
 | 3 | Fornalha Fria | A symbol to a technical word of the liturgy painted on the machines, such as "começar" | An excerpt of the technical side |
 | 4 | Campo das Quilhas | The drawing of the sky, compared with the star map, to "estrela" | An excerpt about the night sky |
 | 5 | Earth | The symbol of "o outro lado", after seeing that the Moon always shows the same face | The way to the Archive |

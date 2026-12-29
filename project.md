@@ -172,7 +172,7 @@ A new system, or a system that runs out of numbers, takes the next free block of
 
 ## 6. Phases
 
-The MVP is built in 5 phases, and each one ends with something that can be seen working: foundation, the song, the capsule, the first translation, the MVP online.
+The MVP is built in 5 phases, and each one ends with something that can be seen working: foundation, in the dark, the capsule, the first translation, the MVP online.
 
 Items and progress: [`instructions/roadmap.md`](instructions/roadmap.md).
 
@@ -185,7 +185,8 @@ Names in Portuguese are proper names and are never translated.
 | Term | Meaning |
 | --- | --- |
 | **Rember** | The protagonist, an archaeologist from Poeira Baixa |
-| **Seiva** | Rember's grandmother. She sings the songs of Poeira Baixa without knowing what they mean |
+| **Kípi** | Rember's companion, a small being of light between two shells. She is afraid of the dark |
+| **Seiva** | Rember's grandmother. Not in the prologue. The rest of her story is under review (P-28, P-29) |
 | **Única** | The translator, a former colleague of Rember |
 | **Próxi** | The agent of the Empire who watches Rember |
 | **Míro** | The heir of Sevrin |

@@ -12,7 +12,7 @@ The board is private: only its owner can open it.
 | --- | --- |
 | [Visual reference board](https://claude.ai/artifact/GWLBvxnEtxmgBBPGzieoNE) | The board with the five images below |
 | Palette and golden rule | The palette and one accent for each place |
-| Scene: Seiva's house | Scene 1 during the blackout, with the dialogue box and Seiva's portrait |
+| Scene: Seiva's house | The first version of scene 1 during the blackout. Kípi replaced Seiva on 2026-12-29 |
 | Earth, option 1 | Vivid colors. **Not chosen** |
 | Earth, option 2 | Two accents and natural light. **Chosen** (RN92) |
 | Earth, option 3 | A single accent. **Not chosen** |
@@ -23,8 +23,9 @@ The images were drawn in code to show palette, light and composition. They are n
 
 | File | What it shows |
 | --- | --- |
-| [mockup-seiva-house-power.png](mockup-seiva-house-power.png) | Seiva's house with power, seen whole. Reference for the art of item 2.6 |
+| [mockup-seiva-house-power.png](mockup-seiva-house-power.png) | Rember's house with power, seen whole. Reference for the art of item 2.6 |
 | [mockup-seiva-house-blackout.png](mockup-seiva-house-blackout.png) | The same house during the blackout, lit only by the candle |
+| [kipi/](kipi/) | Kípi, approved on 2026-12-29: every drawing in `kipi_sheet.png`, one pose in each row, and the four portraits |
 
 The layout of the house was approved by the product owner on 2026-12-28. The drawings are temporary.
 

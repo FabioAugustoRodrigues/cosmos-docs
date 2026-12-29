@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (the song). All its items are done, and it still needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1. Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (in the dark). It still needs item 2.11 and its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 2.11, and then 3.1. Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | The song | Scene 1 playable | in progress | 9/9 |
+| 2 | In the dark | Scene 1 playable | in progress | 10/11 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -37,19 +37,21 @@ Goal: the documentation and the game project standing, with tests and automatic 
 
 **Ready when:** the game opens with one command, the checks are green and a text from a YAML file appears on the screen.
 
-## Phase 2: The song
+## Phase 2: In the dark
 
-Goal: scene 1, in Seiva's house, playable from start to end.
+Goal: scene 1, in Rember's house, playable from start to end.
 
 - [x] **2.1 [frontend] Room from Tiled on the screen**, with special points linked to the content (RF02, RF90, RN07 to RN09). *Depends on 1.5.* *Verify:* a test room, made in Tiled, appears in the game.
 - [x] **2.2 [frontend] Rember walks**, collides with walls and is followed by the camera (RF01, RF07, RNF06). *Depends on 2.1.* *Verify:* walk around the test room and pass through a door.
 - [x] **2.3 [frontend] Dialogue box** with name, portrait, text letter by letter and the character's sound (RF51, RF91, RF93, RF95, RN58, RN59). *Depends on 1.5.* *Verify:* read a conversation between two characters.
 - [x] **2.4 [frontend] Scene engine:** runs a scene step by step from the content, with conditions (RF50, RF53, RN110 to RN112). *Depends on 2.2, 2.3.* *Verify:* a small test scene with lines, movement and a sound.
 - [x] **2.5 [frontend] Interaction** with people and objects (RF52, RN54, RN113, RN114). *Depends on 2.4.* *Verify:* talk to a person and examine an object, in any order.
-- [x] **2.6 [frontend] Art of scene 1:** Seiva's house, Rember, Seiva, their portraits and the light filters (RF92, RF102, RN90 to RN99, RN100 to RN109). *Depends on 2.1, 2.9.* *Verify:* the product owner approves the images inside the game.
+- [x] **2.6 [frontend] Art of scene 1:** the house, Rember, Seiva (replaced by Kípi in 2.10), their portraits and the light filters (RF92, RF102, RN90 to RN99, RN100 to RN109). *Depends on 2.1, 2.9.* *Verify:* the product owner approves the images inside the game.
 - [x] **2.7 [frontend] Scene 1, the song**, with the approved lines and its tutorials (RF54, RF55, RN56). *Depends on 2.5, 2.6.* *Verify:* play from the blackout to Rember leaving.
 - [x] **2.8 [frontend] Save in the browser** and continue (RF60, RF61, RN60, RN62 to RN64, RN66 to RN69, RNF07, RNF08). *Depends on 2.4.* *Verify:* close the browser in the middle of the scene, open it again and continue.
 - [x] **2.9 [docs] Visual guide:** general rules for shapes and objects, and the sheet of Poeira Baixa, here and in Notion (RF100, RF101, RN100 to RN108). *Depends on 2.1.* *Verify:* the product owner approves the guide and the Notion page.
+- [x] **2.10 [frontend] Kípi and the new scene 1, inside the house:** the companion, the carried candle, the search and the message (RF55, RF59, RN122 to RN124). *Depends on 2.7.* *Verify:* play from the radio to the slit that shines in the empty house.
+- [ ] **2.11 [frontend] The village outside:** the start of scene 1, where the player learns to walk, after the sheet of the village is approved (RF55, RF59, RF96, RN106, RN131). *Depends on 2.10.* *Verify:* walk home with Kípi, enter the house and go on with the scene.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 
@@ -59,7 +61,7 @@ Goal: Rember travels to Margem Fria and finds the journal.
 
 - [ ] **3.1 [frontend] Ship cabin and star map**, showing only the known places, after the sheet of the ship is approved (RF03, RF05, RF06, RF96, RN01, RN106, RN131). *Depends on 2.4.* *Verify:* open the map and see only Poeira Baixa and Margem Fria.
 - [ ] **3.2 [frontend] Travel between places** (RF04). *Depends on 3.1.* *Verify:* choose Margem Fria, fly and land.
-- [ ] **3.3 [frontend] Scene 2, the journey**, with its art and approved lines (RF55). *Depends on 3.2.* *Verify:* play from takeoff to landing, with Seiva's recording.
+- [ ] **3.3 [frontend] Scene 2, the journey**, with its art and approved lines (RF55). *Depends on 3.2.* *Verify:* play from takeoff to landing.
 - [ ] **3.4 [frontend] Scene 3, the camp**, with its map, characters and approved lines, after the sheet of Margem Fria is approved (RF55, RF96, RN53, RN54, RN106, RN131; pending: P-08). *Depends on 3.3.* *Verify:* talk to the whole team, to the head of the excavation and to Próxi, and enter the old ship.
 - [ ] **3.5 [frontend] Notebook with the *Diário* tab** and the 16 excerpts (RF20 to RF22, RF30, RF31, RN20, RN21, RN24, RN26; pending: P-05). *Depends on 2.4.* *Verify:* open the notebook and see the 16 closed excerpts, some with stains.
 - [ ] **3.6 [frontend] Scene 4, the capsule**, with its map and approved lines (RF55, RF96, RN131). *Depends on 3.4, 3.5.* *Verify:* examine the old ship, find the capsule and open the notebook for the first time.
@@ -74,7 +76,7 @@ Goal: the player opens the first excerpt with their own hands, and the prologue 
 - [ ] **4.2 [frontend] Map and art of the documentation center**, with the clerk and Míro, after its sheet is approved (RF96, RN91, RN94, RN106, RN131; pending: P-19). *Depends on 2.1.* *Verify:* walk through the center, and the product owner approves the images.
 - [ ] **4.3 [frontend] *Palavras* tab** of the notebook (RF32, RN36; pending: P-10). *Depends on 3.5.* *Verify:* a learned word appears with its meaning and origin.
 - [ ] **4.4 [frontend] Translation moment** (RF34, RF35, RN30 to RN35). *Depends on 4.3.* *Verify:* choose a wrong option and hear Rember's comment, then choose the right one and see the excerpt open.
-- [ ] **4.5 [frontend] Scene 6, the documentation center**, up to the title COSMOS (RF10, RF55, RN02, RN04, RN05, RN25, RN53, RN57; pending: P-08, P-27). *Depends on 4.1, 4.2, 4.4.* *Verify:* play until the three destinations appear on the map, followed by the title.
+- [ ] **4.5 [frontend] Scene 6, the documentation center**, up to the title COSMOS (RF10, RF55, RN02, RN04, RN05, RN25, RN53, RN57; pending: P-08). *Depends on 4.1, 4.2, 4.4.* *Verify:* play until the three destinations appear on the map, followed by the title.
 
 **Ready when:** the prologue can be played from start to end without errors, in 20 to 25 minutes.
 
@@ -83,7 +85,7 @@ Goal: the player opens the first excerpt with their own hands, and the prologue 
 Goal: other people play the prologue, and we learn from them.
 
 - [ ] **5.1 [frontend] Main menu and settings:** continue, new game and volume (RF61). *Depends on 2.8.* *Verify:* start, leave and continue from the menu.
-- [ ] **5.2 [frontend] Music and sounds** of the prologue (RF94, RN97; pending: P-23). *Verify:* each place has its song, and Seiva's song returns at the approved moments.
+- [ ] **5.2 [frontend] Music and sounds** of the prologue (RF94, RN97; pending: P-23). *Verify:* each place has its song, and the main theme returns at the approved moments.
 - [ ] **5.3 [frontend] The prologue played from start to end**, with the fixes it needs and a closing screen after the title (RNF08). *Depends on 4.5, 5.1, 5.2.* *Verify:* the product owner plays everything and approves it.
 - [ ] **5.4 [frontend] Closed test version published** (pending: P-22, P-25). *Depends on 5.3.* *Verify:* open the game on another computer, through the link.
 - [ ] **5.5 [docs] Test with players**, with what we learned recorded and turned into decisions, fixes or backlog items (pending: P-25). *Depends on 5.4.* *Verify:* a summary of the test approved by the product owner.

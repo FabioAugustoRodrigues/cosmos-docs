@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.7
+**Spec version:** 1.8
 **Date:** 2026-12-29
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -27,12 +27,13 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RF56 | **Content files:** written in YAML and converted to JSON when the game is built. | 1 |
 | RF57 | **Content checker:** reads all the content and reports errors on every change. | 1 |
 | RF58 | **Goal light and reward:** a light on the floor shows where the player does what the scene waits for, and doing it brings a short reward of light and sound. | 2 |
+| RF59 | **Companion and carried light:** Kípi goes with Rember a little behind him, and the light of the candle goes with whoever carries it, while the rest of the room is dark. | 2 |
 
 ### Scenes of the prologue
 
 | # | Scene | ID | Place | Approx. time | What the player learns | Phase |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | The song | `scene_prologue_1_song` | Seiva's house, Poeira Baixa | 4 min | To walk, talk and examine | 2 |
+| 1 | In the dark | `scene_prologue_1_dark` | Rember's house, Poeira Baixa | 4 min | To walk, talk and examine | 2 |
 | 2 | The journey | `scene_prologue_2_journey` | The ship | 2 min | To open the map and fly | 3 |
 | 3 | The camp | `scene_prologue_3_camp` | Margem Fria | 5 min | Nothing new | 3 |
 | 4 | The capsule | `scene_prologue_4_capsule` | The old ship, Margem Fria | 4 min | To examine closely and open the notebook | 3 |
@@ -56,10 +57,13 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN110 | Each scene of the story happens only once in each game (product decision, 2026-12-28). |
 | RN111 | The script of a scene and its lines are in separate files, linked by ID, so that a translation changes only the lines (product decision, 2026-12-28). |
 | RN112 | During a scene, the player controls Rember only when the scene waits for them, and the doors do not work. Only the scene itself changes the place. |
-| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. When he is near something optional, the four-pointed star shows above it, so that the player explores to find things. What the scene waits for always has the star, even from far away (product decision, 2026-12-29). |
+| RN113 | Rember interacts with the closest person or object in front of him, only when he is near it. When he is near something optional, the four-pointed star shows above it, so that the player explores to find things. What the scene waits for always has the star, even from far away, except when he has to search for it (RN122) (product decision, 2026-12-29). |
 | RN114 | An interaction can be repeated and says the same, unless the content has something else for later (product decision, 2026-12-28). |
 | RN120 | The goal light is ivory and gets weaker and stronger slowly. It becomes stronger when Rember steps on it. Optional people and objects never have it (product decision, 2026-12-29). |
-| RN121 | The light of the reward takes less than one second and has no text. The conversation or action of the goal starts only when the light ends, so that the notes and the voices do not mix. Each goal plays the next notes of Seiva's song ([`art-and-sound.md`](art-and-sound.md), RN97), so that the player learns the melody little by little (product decision, 2026-12-29). |
+| RN121 | The light of the reward takes less than one second and has no text. The conversation or action of the goal starts only when the light ends, so that the notes and the voices do not mix. Each goal plays the next notes of the main theme ([`art-and-sound.md`](art-and-sound.md), RN97), so that the player learns the melody little by little (product decision, 2026-12-29). |
+| RN122 | What the player has to search for has no mark from far away. It makes a sound from time to time, louder when Rember is closer. If the search takes too long, the goal light and the star show, so that nobody gets stuck. |
+| RN123 | Kípi never translates for the player. She comments, counts and keeps things (product decision, 2026-12-29). |
+| RN124 | The song does not appear in the prologue and nobody mentions it (product decision, 2026-12-29). |
 
 ## Content
 
@@ -94,4 +98,3 @@ Each check enters the checker together with the type of content it reads.
 
 - **P-08**: which name the dialogue box shows for people Rember does not know.
 - **P-09**: how time is measured in daily life.
-- **P-27**: how Rember shows the images of the sheets in scene 6.

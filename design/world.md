@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** World › Places, star map, travel and maps
-**Spec version:** 1.2
+**Spec version:** 1.3
 **Date:** 2026-12-28
 **Status:** Confirmed
 
@@ -46,7 +46,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 
 | Place | ID | Rooms | Appears on the map |
 | --- | --- | --- | --- |
-| Poeira Baixa (Seiva's house only) | `place_poeira_baixa` | 1 | Known from the start |
+| Poeira Baixa (Rember's house only) | `place_poeira_baixa` | 1 | Known from the start |
 | Rember's ship | `place_rember_ship` | 1 | Not on the map: it is where the map is |
 | Margem Fria | `place_margem_fria` | 2 to 3 | Work message, scene 1 |
 | Documentation center, in Querna | `place_documentation_center` | To be defined in item 4.2 | Call with Única, scene 5 |
@@ -67,7 +67,7 @@ They give no translation key. They give relics, lore and extra arguments for the
 
 | Place | ID | Type | Rooms | Clue |
 | --- | --- | --- | --- | --- |
-| Pedra do Eremita | `place_pedra_do_eremita` | Asteroid | 1 to 2 | Seiva mentions a strange man who came to ask about the songs |
+| Pedra do Eremita | `place_pedra_do_eremita` | Asteroid | 1 to 2 | Someone mentions a strange man who came to ask about the songs (under review: P-29) |
 | Posto da Fila | `place_posto_da_fila` | Space station | 1 | After the first trip of the open world, the ship warns that energy is low |
 | Feira dos Cascos | `place_feira_dos_cascos` | Small planet | 1 | A rumor heard in Posto da Fila |
 | Lua da Unificação | `place_lua_da_unificacao` | Moon | 1 | An Empire document found in Fornalha Fria |

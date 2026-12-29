@@ -21,7 +21,7 @@ Read [`project.md`](project.md) first and follow [`instructions/workflow.md`](in
 
 - Everything in the project is in **English**: file names, documents, code, comments and commits.
 - Only the **game content** is in Portuguese: dialogue, journal excerpts, item descriptions and every interface text the player sees.
-- Proper names of the game stay as they are in Notion: Poeira Baixa, Fornalha Fria, Seiva, Rember.
+- Proper names of the game stay as they are in Notion: Poeira Baixa, Fornalha Fria, Kípi, Rember.
 - Names follow two layers. Things of the present have descriptive names in Portuguese (Poeira Baixa). Things that are ancient, sacred or belong to power have fossil names, a worn technical word from Earth (Querna, Rut, Sevrin). Never invent a name without approval.
 - Conversation with the product owner is in Portuguese.
 

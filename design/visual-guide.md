@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.6
+**Spec version:** 1.7
 **Date:** 2026-12-29
 **Status:** Confirmed
 
@@ -75,16 +75,16 @@ A new fact about the world, such as a climate or a machine, goes to Notion befor
 
 ## Life of a place
 
-No room is completely still ([`art-and-sound.md`](art-and-sound.md), RF96, RN130 to RN134). Seiva's house is the model. The sheet of each place answers these questions:
+No room is completely still ([`art-and-sound.md`](art-and-sound.md), RF96, RN130 to RN134). Rember's house is the model. The sheet of each place answers these questions:
 
-| Part | Question | In Seiva's house |
+| Part | Question | In Rember's house |
 | --- | --- | --- |
 | Air | What floats, falls or blows, inside and outside? | Dust in the light. Outside, dust that runs with the wind and goes around the house |
 | Light | How does the light breathe? What does it do to the shadows? | The column beats like a heart. The flame moves, and the shadows move with it |
 | Machines | What shows that they are working? | A light runs to the kitchen, and the needle of the radio trembles |
-| People | What do they do while nobody talks to them? | Seiva breathes, blinks and follows Rember with her eyes |
+| People | What do they do while nobody talks to them? | Kípi floats, blinks and follows Rember with her eyes |
 | Sound | What is always heard, and what is missed when it stops? | The hum of the column and the wind |
-| Change | What stops, and in which order, when the room changes? | In a blackout, the slits die one by one from the top, the hum stops, and only the wind is left |
+| Change | What stops, and in which order, when the room changes? | In a blackout, the slits die one by one from the top, the hum stops, and only the wind and Kípi's light are left |
 
 1. Each answer comes from the needs, the materials and the light of the place, so two places never have the same life.
 2. When a part does not exist in a place, the sheet says why. A dead place can be almost still, but only as a choice, and what is left there matters more.
@@ -124,7 +124,7 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 | Shape | A prow: a thick, closed point against the wind, straight walls and corners cut on the diagonal. Few windows, deep, away from the wind. Walls so thick that niches are carved in them |
 | Light | A power column in the center of each house. In a blackout, only candles |
 | Pattern | Wavy lines, like the marks of the wind on dust, on blankets, mats and pots |
-| Life | The column *In Seiva's house* of [*Life of a place*](#life-of-a-place) |
+| Life | The column *In Rember's house* of [*Life of a place*](#life-of-a-place) |
 | Never | Crystal, gold, luxury, plants, wood, square rooms, furniture on four thin legs |
 
 1. On every map, the wind comes from the **left**. All the houses point to that side.
@@ -141,12 +141,10 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 | Sleeping hollow | To sleep | Hardened dust, blankets | 4 × 5.5 | A hollow in a raised block, with no bed frame |
 | Bench | Rember's work | Hardened dust | 1.5 deep | Grows out of the wall and has no legs |
 | Chest | To keep clothes away from the dust | Common people, hardened dust and stone | 3 × 2 | A trough with a point against the wind, closed by a heavy slab with rope handles |
-| Seiva's seat | Her place in the house | Hardened dust, blanket | 3 × 4 | A shell that holds the heat and the voice |
+| Shell seat | To rest near the column | Hardened dust, blanket | 3 × 4 | A shell that holds the heat |
 | Warm plate | To cook | Second Flame plate on a bench of hardened dust | 2.5 wide | No fire: the column heats it |
 | Candle | Light during a blackout | Common people, wax | Less than 1 | The only gold in the house (RN91) |
 | Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
-| Rember's recorder | To record the songs | The Empire, reused and mended | Less than 1 | Small and analog, with two reels |
-| Message machine | To call Rember to work | The Empire, worn | Less than 1 | A metal box on his bag, with a round lamp, a small crank and a slot that prints the message on a strip of paper. Ivory light, never gold. It has no screen and only receives, so that it never looks like a phone (product decision, 2026-12-29) |
 | Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
 
 Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.png) and [`mockup-seiva-house-blackout.png`](../assets/mockup-seiva-house-blackout.png). They were drawn before this guide, and the game differs from them: the blankets, mats and pots have the wavy pattern, the chest has its own shape, and Rember's bench is along the inner wall, so that nothing blocks the niches.
@@ -158,15 +156,20 @@ Reference: [`mockup-seiva-house-power.png`](../assets/mockup-seiva-house-power.p
 3. Whoever walks is drawn in four directions: down, up, left and right. On a diagonal, the character uses the closest one.
 4. What a character carries stays on the same side of the body in every direction.
 
-| | Rember | Seiva |
+| | Rember | Kípi |
 | --- | --- | --- |
-| Silhouette | Tall and thin, shoulders a little bent from reading | Small and wide, wrapped in a cloak |
-| Hair | Short, light blond, only in the neutral tones, darker than Seiva's | Light, tied up on top |
-| Clothes | A long worn coat, with a high collar against the dust | A thick cloak with the wavy pattern of Poeira Baixa |
-| Own mark | A side bag, with the notebook and the recorder inside and the message machine outside | The cloak is the best kept cloth in the house |
-| Face | Attentive, with no dark circles under the eyes | Calm, eyes open and kind |
-| Poses in the prologue | Standing, walking, carrying the candle, sitting with the recorder, hearing the message machine, sitting with the strip of paper | Sitting in her seat |
-| Never | Crystal, gold | Crystal, gold |
+| What it is | A person | A small being of light between two shells that do not touch. Rember found her broken and mended her |
+| Origin | Common people | Second Flame: symmetric, with three lights, which are two eyes and a small mouth |
+| Silhouette | Tall and thin, shoulders a little bent from reading | Round, always floating, up to Rember's waist |
+| Hair | Short, light blond, only in the neutral tones | None |
+| Clothes | A long worn coat, with a high collar against the dust | None: smooth light shells |
+| Own mark | A side bag, with the notebook inside | The dark patch on the lower shell, made by Rember |
+| Face | Attentive, with no dark circles under the eyes | Normal, happy, curious, shy, closed |
+| Poses in the prologue | Standing, walking, carrying the candle | Floating to each side, scared, falling, closed, opening, peeking, happy, curious, shy, printing and holding the strip of paper |
+| Always moving | The walk | Floats, blinks and follows Rember with her eyes |
+| Never | Crystal, gold | Arms, legs, gold |
+
+Approved drawings of Kípi: [`../assets/kipi/`](../assets/kipi/). She closes because she is afraid of the dark, not because she runs out of power. Her light is ivory and never goes out. She prints messages and copies on strips of paper (product decision, 2026-12-29).
 
 ## Pending
 

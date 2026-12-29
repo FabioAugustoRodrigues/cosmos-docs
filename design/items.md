@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Mechanics › Items and relics
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -10,7 +10,7 @@
 
 ## Context and goal
 
-Items give **knowledge, not power**. They help to translate, open places and conversations, and become arguments in the confrontation. Some have an emotional cost: showing a relic to Seiva can hurt her.
+Items give **knowledge, not power**. They help to translate, open places and conversations, and become arguments in the confrontation. Some have an emotional cost: showing a relic to someone can hurt them.
 
 Part of the fun is irony: Rember does not know Earth, but the player does. A vinyl record is, for him, a circular object with spiral grooves.
 
@@ -40,8 +40,8 @@ The approved descriptions are in Notion ([Estrutura da História](https://app.no
 
 | # | Relic | ID | Where | What it changes |
 | --- | --- | --- | --- | --- |
-| 1 | Chess piece, a knight | `item_chess_knight` | Poeira Baixa, kept by Seiva | Nothing defined |
-| 2 | Music box | `item_music_box` | Feira dos Cascos | Plays the melody of one of Seiva's songs. Showing it to her hurts |
+| 1 | Chess piece, a knight | `item_chess_knight` | Poeira Baixa, in Rember's house | Nothing defined |
+| 2 | Music box | `item_music_box` | Feira dos Cascos | Plays the melody of the song. Showing it to someone hurts (under review: P-28) |
 | 3 | Vinyl record | `item_vinyl_record` | Feira dos Cascos | Nothing defined |
 | 4 | Toy globe | `item_toy_globe` | Pedra do Eremita | On Earth, Rember recognizes the continents |
 | 5 | Stopped wristwatch | `item_stopped_watch` | Campo das Quilhas | Nothing defined |
@@ -60,7 +60,7 @@ The approved descriptions are in Notion ([Estrutura da História](https://app.no
 | RN42 | Descriptions are written from Rember's point of view. They never name the object as the player knows it and never mention Earth. |
 | RN43 | No relic shows writing in the original language before Rember learns the alphabet. The only relic with text is the plaque on Mars. |
 | RN44 | In Feira dos Cascos, relics are given for free: the sellers think they are useless. |
-| RN45 | An item can have a cost: showing the music box to Seiva hurts her, because it proves the song came from somewhere else. |
+| RN45 | An item can have a cost: showing the music box hurts someone, because it proves the song came from somewhere else (under review: P-28). |
 | RN46 | Relics that change on Earth (toy globe, seed, Pale Blue Dot) only change for players who collected them. |
 
 1. Target: 20 to 30 optional items, counting the relics. The complete list is pending (P-06).

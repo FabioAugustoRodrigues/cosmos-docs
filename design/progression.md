@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Destinations, revelations, confrontation and endings
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-28
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -24,7 +24,7 @@ The scenes themselves are in Notion ([Estrutura da História](https://app.notion
 | RF13 | Before the final part, the game warns the player that there is no way back. | Later |
 | RF14 | **Confrontation** with Sevrin: a conversation in which the player answers with what they gathered (translated excerpts, words, items, what they saw on Earth). | Later |
 | RF15 | **Three endings**, chosen by the player: publish everything, publish a part, give in. In the second, the player chooses what to publish: only the language, only the letter or only the location. | Later |
-| RF16 | **Epilogue:** in endings 1 and 2, in Poeira Baixa, with Seiva and Única. In ending 3, Rember alone with the language. | Later |
+| RF16 | **Epilogue:** in endings 1 and 2, in Poeira Baixa, with Seiva and Única. In ending 3, Rember alone with the language (under review: P-28). | Later |
 
 ## Rules
 
@@ -33,7 +33,7 @@ The scenes themselves are in Notion ([Estrutura da História](https://app.notion
 | RN10 | A destination is finished when its translation moment is solved and its four excerpts are open (pending: P-01). |
 | RN11 | A revelation depends only on the number of finished destinations. Any order must work, and the tests cover every order. |
 | RN12 | The revelations follow the table below. |
-| RN13 | The scene in which Seiva chooses not to know happens when Poeira Baixa is finished, whatever the order. |
+| RN13 | The scene in which Seiva chooses not to know happens when Poeira Baixa is finished, whatever the order (under review: P-29). |
 | RN14 | The final part starts when the player decides to leave for it, after the third revelation and after the warning. Until then, the open world stays available (pending: P-02). |
 | RN15 | Giving in is always available in the confrontation, even to the most curious player, and is never presented as a punishment. |
 | RN16 | More curiosity gives more arguments in the confrontation. What the arguments change is pending (P-03). |
