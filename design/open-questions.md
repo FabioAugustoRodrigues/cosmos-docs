@@ -19,15 +19,9 @@ In the order they are needed.
 - **P-09: How is time measured in daily life?** The content checker needs a list of forbidden words, and the lines need an alternative.
   Proposal: until this is decided, no line uses weekdays, weeks, hours or minutes, and the checker blocks these words.
   Affects: [`scenes.md`](scenes.md) RN52. Blocks: nothing, with the proposal.
-- **P-24: Are the old quality targets still valid?** An old Notion page asked for maps that load in less than 2 seconds and a save that never corrupts data.
-  Proposal: keep both.
-  Affects: [`../project.md`](../project.md) RNF07, RNF08. Blocks: nothing, with the proposal.
 - **P-08: Which name does the dialogue box show for people Rember does not know?** Míro leaves the documentation center without saying his name, but the script labels his lines "MÍRO". The same question applies to the head of the excavation, who has no name yet.
   Proposal: a description in Portuguese, such as "JOVEM" for Míro and "CHEFE" for the head of the excavation.
   Affects: [`scenes.md`](scenes.md) RN53. Blocks: items 3.4 and 4.5.
-- **P-11: When does the game save, and how many saves does each player have?**
-  Proposal: it saves by itself when entering a room and at the end of each scene, with a single save.
-  Affects: [`save-and-accounts.md`](save-and-accounts.md) RN63, RN66. Blocks: item 2.8.
 - **P-05: Which excerpts are damaged?** The notebook shows stains since scene 4. If a damaged excerpt belonged to another group, Campo das Quilhas would become a requirement for it, and the free order would break.
   Proposal: only excerpts of the Campo das Quilhas group.
   Affects: [`journal.md`](journal.md) RN26. Blocks: item 3.5.

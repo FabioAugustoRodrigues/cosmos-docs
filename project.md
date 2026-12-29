@@ -148,8 +148,8 @@ A new system, or a system that runs out of numbers, takes the next free block of
 | RNF04 | **Automatic checks:** every change runs the tests, the content checker and the build on GitHub Actions. If one fails, the change is not published. | 1 |
 | RNF05 | **Language:** released in Portuguese and ready for translation. Every text the player sees is in content files separated by language, never in the code. | 1 |
 | RNF06 | **Platform:** runs in the browser, with nothing to install. The MVP is for computers only, in the current versions of Chrome, Edge, Firefox and Safari. Keys: arrows or WASD to walk, Space to interact and to advance the dialogue, and one key to open the notebook (product decision, 2026-12-28). | 1 |
-| RNF07 | **Safe progress:** a failure while saving never destroys the previous save (pending: P-24). | 2 |
-| RNF08 | **Loading:** a room loads in less than 2 seconds (pending: P-24). | 2 |
+| RNF07 | **Safe progress:** a failure while saving never destroys the previous save. | 2 |
+| RNF08 | **Loading:** a room loads in less than 2 seconds. | 2 |
 | RNF09 | **Privacy:** telemetry carries no personal data ([`design/telemetry.md`](design/telemetry.md)). | Later |
 | RNF10 | **Simple environment:** one command starts the API and the database, in separate containers. | Later |
 | RNF11 | **Backup:** the database has backup copies (pending: P-22). | Later |
