@@ -100,6 +100,7 @@ Each system has its own specification in `design/`.
 | Translation | Linking symbols to words, the notebook | [`design/translation.md`](design/translation.md) | The first moment |
 | Items | Item types and relics | [`design/items.md`](design/items.md) | No |
 | Scenes | Scenes, dialogue, interaction, content files | [`design/scenes.md`](design/scenes.md) | Yes |
+| Objectives | What to do now, what was done, discoveries, the game menu | [`design/objectives.md`](design/objectives.md) | Yes |
 | Save and accounts | Saved progress and login | [`design/save-and-accounts.md`](design/save-and-accounts.md) | Browser save |
 | Telemetry | Game events and dashboards | [`design/telemetry.md`](design/telemetry.md) | No |
 | Collective memory | Statistics of all players | [`design/collective-memory.md`](design/collective-memory.md) | No |
@@ -133,8 +134,9 @@ Each system has its own range of `RF` and `RN`:
 | Collective memory | 80 to 89 |
 | Art and sound | 90 to 99, 130 to 139 |
 | Visual guide | 100 to 109 |
+| Objectives | 140 to 149 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 140. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 150. A removed ID is never reused.
 
 ---
 
@@ -147,7 +149,7 @@ A new system, or a system that runs out of numbers, takes the next free block of
 | RNF03 | **Tested rules:** every rule built has an automated test with its ID in the name. Rules about art and sound, which a test cannot judge, are checked by the product owner. | 1 |
 | RNF04 | **Automatic checks:** every change runs the tests, the content checker and the build on GitHub Actions. If one fails, the change is not published. | 1 |
 | RNF05 | **Language:** released in Portuguese and ready for translation. Every text the player sees is in content files separated by language, never in the code. | 1 |
-| RNF06 | **Platform:** runs in the browser, with nothing to install. The MVP is for computers only, in the current versions of Chrome, Edge, Firefox and Safari. Keys: arrows or WASD to walk, Space to interact and to advance the dialogue, and one key to open the notebook (product decision, 2026-12-28). | 1 |
+| RNF06 | **Platform:** runs in the browser, with nothing to install. The MVP is for computers only, in the current versions of Chrome, Edge, Firefox and Safari. Keys: arrows or WASD to walk, Space to interact and to advance the dialogue, Esc to open the menu, and one key to open the notebook (product decisions, 2026-12-28 and 2026-12-29). | 1 |
 | RNF07 | **Safe progress:** a failure while saving never destroys the previous save. | 2 |
 | RNF08 | **Loading:** a room loads in less than 2 seconds. | 2 |
 | RNF09 | **Privacy:** telemetry carries no personal data ([`design/telemetry.md`](design/telemetry.md)). | Later |

@@ -52,6 +52,7 @@ Phases and next item: [`instructions/roadmap.md`](instructions/roadmap.md).
 | Translation and notebook | [`design/translation.md`](design/translation.md) |
 | Items | [`design/items.md`](design/items.md) |
 | Scenes and content | [`design/scenes.md`](design/scenes.md) |
+| Objectives and the game menu | [`design/objectives.md`](design/objectives.md) |
 | Save and accounts | [`design/save-and-accounts.md`](design/save-and-accounts.md) |
 | Telemetry | [`design/telemetry.md`](design/telemetry.md) |
 | Collective memory | [`design/collective-memory.md`](design/collective-memory.md) |
