@@ -158,12 +158,12 @@ The **office** is around the window and the bench: the library, the work table, 
 
 #### The village outside
 
-Product decision, 2026-12-29.
+Product decision, 2026-12-29. The ground, the houses, the sky and the ruin changed on 2026-12-30, because equal houses in rows looked too basic.
 
 | Question | Answer |
 | --- | --- |
 | Needs | The dust is rising, and everyone has little time to put their things away and go home. Whoever is outside needs to find the way. Energy is short, so neighbors cook together |
-| Shape | Prow houses of different sizes, mended, some joined by covers of cloth, all pointing to the wind. Streets of flat stones lead to a square. Dust gathers at the point of each house |
+| Shape | A village on **two levels**, with walls of stone and stairs between them, and a square in a hollow below both. Prow houses of the same family, each one different: small, tall, long, or one on top of another, all pointing to the wind. Beyond the edge of the ground there is only the sky |
 | Light | The square is the lightest place. The rest comes from the houses: the tips of the columns, with three slits, and the windows, in a warm light that falls on the blue dust. Kípi lights the floor around her |
 | Life | See the table below |
 | Never | Green, gold objects, plants, street lamps, signs, square houses, people standing with nothing to do |
@@ -184,7 +184,10 @@ Product decision, 2026-12-29.
 5. The game starts **before the village**, in the empty dust. Rember and Kípi walk for some seconds, and the player finds the rope, the lights and the people little by little.
 6. **Few things, and large empty floors**, so that the eyes find Rember at once: 7 pots, 3 benches, 1 set of flutes, 1 windbreak and 1 clothes line. The cloths of the rope have a single color. The life comes from the people, the light and the wind, not from decoration (product decision, 2026-12-29).
 7. In the blackout, Rember crosses the village alone with the candle, back to where the game started. Nobody is on the street, no window has light, and there is color only around the flame. Nobody speaks (product decision, 2026-12-30).
-8. **The way home goes along the edge of the square**, between the people and the guide rope, so that the player passes close to almost everything there is to see. Only the dark house stays far, for those who leave the way (product decision, 2026-12-29).
+8. **The way home goes along the edge of the square**, between the people and the guide rope, so that the player passes close to almost everything there is to see (product decision, 2026-12-29). It then goes up the stairs to the house of Rember. The dark house is a few steps away from the way, and only its silence calls.
+9. **Nothing looks placed on the ground.** The wind piles dust on the point of each house, the walls are dirty near the floor, the roofs have dust on the side of the wind, and the shadow touches the base. What is ancient goes into the ground (product decision, 2026-12-30).
+10. **The sky:** on the way home, the dust in the air hides almost all the stars. In the blackout, all of them show, and the sky keeps its color while the ground loses its own, because the stars do not depend on the power (RN136). The player sees it at the start of the way, when Kípi counts the windows and at the end of the dark crossing (product decision, 2026-12-30).
+11. **The ruin:** a giant broken ring of the Second Flame, half inside the ground, behind the houses. A piece of it lies near the start of the way. It has three slits, without light. Nobody speaks about it and it has no glint: people are used to it. What it was is not decided (P-36).
 
 | Item | What it is for | Origin and material | Size, in tiles | What makes it different |
 | --- | --- | --- | --- | --- |
@@ -194,6 +197,7 @@ Product decision, 2026-12-29.
 | Windbreak | Keeps the dust away from the pots | Common people, hardened dust | 3 × 4 | A curved wall, open to the right |
 | Clothes line | To dry the cloths of the house | Common people, rope and cloth | 6 × 3 | The cloths have lines and lean to the right |
 | Window, from outside | To give light to the home | Common people, hardened dust | 2 × 1 | Eight sides, in a row, away from the point |
+| Ruin | Unknown (P-36) | Second Flame, metal, worn and with dust on top | 33 × 17, more than any house | The only round shape of the village, and the only one that nobody uses |
 | Tip of the column | The end of the power column | Second Flame, metal | 1.5 × 2 | Three slits (RN103) |
 
 #### Drawings
@@ -241,4 +245,4 @@ Approved drawings of Kípi: [`../assets/kipi/`](../assets/kipi/). She closes bec
 
 ## Pending
 
-None.
+- **P-36**: what the ruin of Poeira Baixa was.
