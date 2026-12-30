@@ -32,7 +32,7 @@ In the order they are needed.
   Proposal: leave the tab out of the MVP.
   Affects: [`translation.md`](translation.md) RF33. Blocks: item 4.3.
 - **P-23: Where do the songs come from?** Includes the main theme.
-  Options: AI generation, free libraries, a hired composer.
+  Options: AI generation, free libraries, a hired composer. Until this is decided, the music is temporary and made with code, like the current sounds (product decision, 2026-12-30).
   Affects: [`art-and-sound.md`](art-and-sound.md) RF94, RN97. Blocks: item 5.2.
 - **P-22: Which server (VPS), and how is the game published?** Includes the web server and, after the MVP, the database backups.
   Proposal: choose when phase 4 ends. The MVP only needs to serve files, so a small server is enough.

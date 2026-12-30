@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (in the dark). Item 2.15 is in progress. The phase also needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (in the dark). Item 2.15 is in progress. The music of Poeira Baixa moved from 5.2 to 2.17, because it helps the first impression (product decision, 2026-12-30). The phase also needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 15/16 |
+| 2 | In the dark | Scene 1 playable | in progress | 16/17 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -57,6 +57,7 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.14 [frontend] A calmer village:** fewer objects, Rember always in the middle of the screen, and a walk before the village (RF07, RF96). *Depends on 2.13.* *Verify:* start the game, walk to the village and always find Rember at once.
 - [ ] **2.15 [frontend] A village that calls the player:** glints on what was not seen yet and the reward for seeing it, the first secret, the way along the square, a first conversation that starts alone and an objective without a box, after a tester went straight home (RF145, RN113, RN126, RN127, RN150 to RN152). *Depends on 2.14.* *Verify:* someone new plays in silence and finds at least 4 of the 8 discoveries of the village.
 - [x] **2.16 [frontend] Rember's office:** the library, the work table, the mended pot and the labels, with the knight as the only thing he cannot name (RF52, RN101, RN106). *Depends on 2.15.* *Verify:* look at each thing alone and with Kípi, and the product owner approves the office inside the game.
+- [x] **2.17 [frontend] Music of Poeira Baixa**, in a temporary version, in the village and in the house, and its silence in the blackout (RF94, RN97, RN98, RN130). *Depends on 2.10, 2.11.* *Verify:* the product owner hears a sample and approves it, then plays scene 1 from start to end and approves when the music comes in and goes out.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 
@@ -90,7 +91,7 @@ Goal: the player opens the first excerpt with their own hands, and the prologue 
 Goal: other people play the prologue, and we learn from them.
 
 - [ ] **5.1 [frontend] Main menu and settings:** continue, new game and volume (RF61). *Depends on 2.8.* *Verify:* start, leave and continue from the menu.
-- [ ] **5.2 [frontend] Music and sounds** of the prologue (RF94, RN97; pending: P-23). *Verify:* each place has its song, and the main theme returns at the approved moments.
+- [ ] **5.2 [frontend] Final music and sounds** of the prologue, with the music of the other places (RF94, RN97; pending: P-23). *Depends on 2.17.* *Verify:* each place has its song, and the main theme returns at the approved moments.
 - [ ] **5.3 [frontend] The prologue played from start to end**, with the fixes it needs and a closing screen after the title (RNF08). *Depends on 4.5, 5.1, 5.2.* *Verify:* the product owner plays everything and approves it.
 - [ ] **5.4 [frontend] Closed test version published** (pending: P-22, P-25). *Depends on 5.3.* *Verify:* open the game on another computer, through the link.
 - [ ] **5.5 [docs] Test with players**, with what we learned recorded and turned into decisions, fixes or backlog items (pending: P-25). *Depends on 5.4.* *Verify:* a summary of the test approved by the product owner.

@@ -2,8 +2,8 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Visual and sound rules
-**Spec version:** 1.7
-**Date:** 2026-12-29
+**Spec version:** 1.8
+**Date:** 2026-12-30
 **Status:** Draft, with pending decisions (see *Pending*)
 
 ---
@@ -24,7 +24,7 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 | RF91 | Portraits of the main characters in the dialogue box. | 2 |
 | RF92 | Light filters applied by the game: film grain, vignette and crystal glow. | 2 |
 | RF93 | Interface with a thin metallic frame and a translucent ivory background, with the four-pointed star as cursor and marker. | 2 |
-| RF94 | One song for each place. | 5 (prologue places) |
+| RF94 | One song for each place. | 2 (Poeira Baixa), 5 (other prologue places) |
 | RF95 | Each character has a short sound, played with each letter of their lines. | 2 |
 | RF96 | **Living rooms:** no room is completely still. Light, flame, shadows, dust, wind and machines move by themselves, and people breathe, blink and follow Rember with their eyes. | 2 |
 
@@ -49,6 +49,22 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 | RN134 | What should move is never painted still, such as a flame or the lines of the wind. |
 | RN135 | People with power (Querna, Jardim Alto, Sevrin and Míro) have a neutral, distant face. Common people, Rember and Kípi have a lively face that reacts (product decision, 2026-12-29). |
 | RN136 | Without light, there is no color. In a blackout, the room turns gray, and a flame gives the color back only around itself (product decision, 2026-12-29). |
+| RN137 | The music of a place is slow, with few notes and some silence before it repeats, so that the place is also heard. It comes in and goes out little by little as Rember walks, gets weaker while someone speaks, and uses the notes of the glints and goals, so that each discovery sounds like part of it (product decision, 2026-12-30). |
+| RN138 | Each place has its own instruments, and hides a small part of the main theme in its music. Nobody talks about it (product decision, 2026-12-30). |
+
+### Music of Poeira Baixa
+
+Product decision, 2026-12-30. A clay flute and a plucked string.
+
+| Moment | What is heard |
+| --- | --- |
+| Empty dust, before the village | The wind, and a far note of the flute now and then |
+| Village | The string. The flute, with the melody, comes in close to the square |
+| Close to the house | First the flute goes out, and then the string, like the people of the street |
+| Inside the house | Only the string, low. It goes with the power column |
+| Blackout and search for Kípi | No music, only what RN130 leaves |
+| Kípi opens her eyes | The first notes of the main theme, very soft |
+| Empty house | Silence, and a single note when the slit shines |
 
 ## Palette
 
