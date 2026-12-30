@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › How the game answers the player
-**Spec version:** 1.0
+**Spec version:** 1.1
 **Date:** 2026-12-30
 **Status:** Confirmed
 
@@ -43,6 +43,7 @@ Product decision, 2026-12-30.
 | Touches a pot | It shakes and knocks. The smaller, the higher |
 | Comes close to the guide rope or to the flutes | The rope moves, and the flutes give a note |
 | Comes close to a cloth or to a creature of the dust | The cloth shakes, and the creature hides |
+| Gets a new objective | Its name appears large with two notes, and its star flies to the corner |
 | Opens the menu or changes the tab | A short movement and short notes |
 
 ## Checklist
