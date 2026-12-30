@@ -183,7 +183,8 @@ Product decision, 2026-12-29.
 4. The guide rope goes from outside the village to the house of Rember, so it also shows the way to the player.
 5. The game starts **before the village**, in the empty dust. Rember and Kípi walk for some seconds, and the player finds the rope, the lights and the people little by little.
 6. **Few things, and large empty floors**, so that the eyes find Rember at once: 7 pots, 3 benches, 1 set of flutes, 1 windbreak and 1 clothes line. The cloths of the rope have a single color. The life comes from the people, the light and the wind, not from decoration (product decision, 2026-12-29).
-7. **The way home goes along the edge of the square**, between the people and the guide rope, so that the player passes close to almost everything there is to see. Only the dark house stays far, for those who leave the way (product decision, 2026-12-29).
+7. In the blackout, Rember crosses the village alone with the candle, back to where the game started. Nobody is on the street, no window has light, and there is color only around the flame. Nobody speaks (product decision, 2026-12-30).
+8. **The way home goes along the edge of the square**, between the people and the guide rope, so that the player passes close to almost everything there is to see. Only the dark house stays far, for those who leave the way (product decision, 2026-12-29).
 
 | Item | What it is for | Origin and material | Size, in tiles | What makes it different |
 | --- | --- | --- | --- | --- |

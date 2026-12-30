@@ -187,7 +187,7 @@ Names in Portuguese are proper names and are never translated.
 | Term | Meaning |
 | --- | --- |
 | **Rember** | The protagonist, an archaeologist from Poeira Baixa |
-| **Kípi** | Rember's companion, a small being of light between two shells. She is afraid of the dark |
+| **Kípi** | Rember's companion, a small being of light between two shells. She is afraid of the dark. She stays at home when he travels |
 | **Seiva** | Rember's grandmother. Not in the prologue. The rest of her story is under review (P-28, P-29) |
 | **Única** | The translator, a former colleague of Rember |
 | **Próxi** | The agent of the Empire who watches Rember |

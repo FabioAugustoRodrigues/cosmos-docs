@@ -40,7 +40,7 @@ The approved descriptions are in Notion ([Estrutura da História](https://app.no
 
 | # | Relic | ID | Where | What it changes |
 | --- | --- | --- | --- | --- |
-| 1 | Chess piece, a knight | `item_chess_knight` | Poeira Baixa, in Rember's house | The mystery that belongs to Rember: he does not know what it is, and finds out much later (pending: P-35) |
+| 1 | Chess piece, a knight | `item_chess_knight` | Poeira Baixa, in Rember's house | The mystery that belongs to Rember: he does not know what it is, and finds out only on Earth (RN47) |
 | 2 | Music box | `item_music_box` | Feira dos Cascos | Plays the melody of the song. Showing it to someone hurts (under review: P-28) |
 | 3 | Vinyl record | `item_vinyl_record` | Feira dos Cascos | Nothing defined |
 | 4 | Toy globe | `item_toy_globe` | Pedra do Eremita | On Earth, Rember recognizes the continents |
@@ -62,6 +62,7 @@ The approved descriptions are in Notion ([Estrutura da História](https://app.no
 | RN44 | In Feira dos Cascos, relics are given for free: the sellers think they are useless. |
 | RN45 | An item can have a cost: showing the music box hurts someone, because it proves the song came from somewhere else (under review: P-28). |
 | RN46 | Relics that change on Earth (toy globe, seed, Pale Blue Dot) only change for players who collected them. |
+| RN47 | Rember finds out what the chess knight is only on Earth: a piece of a game that needs two people. Only then can its label be written (product decision, 2026-12-30). The first clue is in RN129 of [`scenes.md`](scenes.md). |
 
 1. Target: 20 to 30 optional items, counting the relics. The complete list is pending (P-06).
 

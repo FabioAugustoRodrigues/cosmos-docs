@@ -54,7 +54,7 @@ In the order they are needed.
   Affects: [`visual-guide.md`](visual-guide.md). Blocks: nothing in the MVP.
 - **P-31: Why does the light of Kípi not go out in a blackout?** Everything else from the Second Flame does.
   Affects: [`visual-guide.md`](visual-guide.md). Blocks: nothing in the MVP.
-- **P-32: Why does one slit of the column shine after Rember and Kípi leave?** Only the player sees it, at the end of scene 1.
+- **P-32: Why does one slit of the column shine after Rember leaves?** It shines behind Kípi, and only the player sees it, at the end of scene 1.
   Affects: [`scenes.md`](scenes.md), scene 1. Blocks: nothing in the MVP.
 - **P-33: Why did a whole house of Poeira Baixa go dark?** Four people lived there. Kípi counts its three windows every night, and nobody says what happened.
   Affects: [`visual-guide.md`](visual-guide.md), scene 1. Blocks: nothing in the MVP.
@@ -71,9 +71,6 @@ In the order they are needed.
 - **P-04: Where does Próxi say the word from the notebook, and which word?** It depends on which two destinations were finished.
   Proposal: in a call or visit to the ship, using a word from the last finished destination.
   Affects: [`progression.md`](progression.md) RN12. Blocks: the open world.
-- **P-35: When does Rember find out what the chess knight is, and how?** It is the only thing in his office with a blank label, and it comes from Earth.
-  Proposal: the prologue gives only a first clue, and the answer comes long after it.
-  Affects: [`items.md`](items.md) RF44. Blocks: the first clue, in scenes 2 to 6.
 - **P-06: What is the complete list of items?** The target is 20 to 30, and only the 10 relics are defined. It must also say whether the chess piece of Rember's house can be collected or only examined.
   Affects: [`items.md`](items.md). Blocks: the open world.
 - **P-07: What does a word learned early in an optional place do?** The hermit's notes give one or two words ahead of time, but optional places give no translation key.

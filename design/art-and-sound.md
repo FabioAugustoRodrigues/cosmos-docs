@@ -64,7 +64,8 @@ Product decision, 2026-12-30. A clay flute and a plucked string.
 | Inside the house | Only the string, low. It goes with the power column |
 | Blackout and search for Kípi | No music, only what RN130 leaves |
 | Kípi opens her eyes | The first notes of the main theme, very soft |
-| Empty house | Silence, and a single note when the slit shines |
+| Kípi alone in the house | Silence, and a single note when the slit shines |
+| The dark village | No music. Only the wind, the cloths and the clay flutes, which the wind plays |
 
 ## Palette
 

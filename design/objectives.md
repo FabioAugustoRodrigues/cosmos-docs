@@ -41,7 +41,7 @@ Curiosity is still what moves the game: an objective gives a direction and never
 | RN149 | The progress keeps completed objectives and discoveries by ID (RN64), so that they are there when the player continues. |
 | RN150 | The sign of the objective never competes with the scene: a hollow diamond and small letters, with no frame. It is clear when the objective is new, and gets weaker after 5 seconds. It never disappears while there is something to do (product decision, 2026-12-29). |
 | RN151 | Some discoveries are **secrets**. A secret has no glint and does not count in the total. The star shows only when Rember can already interact with it. Its sparks have the rust color and it has its own sound. The menu shows *Segredos* only after the first one is found, and never says how many there are or whether there are more (product decision, 2026-12-29). |
-| RN152 | The world gives the sign of a secret: something is dark, silent or out of place. Kípi looks at it when she is near, but this is only an extra help, because she will not always be with Rember (product decision, 2026-12-29). |
+| RN152 | The world gives the sign of a secret: something is dark, silent or out of place. Kípi looks at it when she is near, but this is only an extra help, because she stays in Poeira Baixa (RN128 of [`scenes.md`](scenes.md)) (product decision, 2026-12-29). |
 
 ## Screens
 
