@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.13
+**Spec version:** 1.14
 **Date:** 2026-12-30
 **Status:** Confirmed
 
@@ -164,7 +164,7 @@ Product decision, 2026-12-29. The ground, the houses and the sky changed on 2026
 | Question | Answer |
 | --- | --- |
 | Needs | The dust is rising, and everyone has little time to put their things away and go home. Whoever is outside needs to find the way. Energy is short, so neighbors cook together |
-| Shape | One open and large floor, with **distance between things**. Prow houses of the same family, each one different: small, tall, long, or one on top of another, all pointing to the wind. They stand in small groups at different heights, never in a row. The square is a circle of flat stones in the open. Only a low wall with a few steps marks the house of Rember. Beyond the edge of the ground there are far dunes and the sky |
+| Shape | One open and large floor, with **distance between things**. Prow houses of the same family, each one different: small, tall, long, or one on top of another, all pointing to the wind. They stand in small groups at different heights, never in a row. The square is a circle of flat stones in the open. A low wall with a few steps, a patched cloth on a mast and a lamp by the door mark the house of Rember, so that a new player knows it at once (product decision, 2026-12-30). Beyond the edge of the ground there are far dunes and the sky |
 | Light | The square is the lightest place. The rest comes from the houses: the tips of the columns, with three slits, and the windows, in a warm light that falls on the blue dust. Kípi lights the floor around her |
 | Life | See the table below |
 | Never | Green, gold objects, plants, street lamps, signs, square houses, people standing with nothing to do |
@@ -180,7 +180,7 @@ Product decision, 2026-12-29. The ground, the houses and the sky changed on 2026
 | Sound | The wind, the cloths that flap and the clay flutes |
 | Change | The street starts full and is almost empty when Rember gets home, so that the blackout weighs more. In a blackout, every tip and every window goes out together. The wind and the cloths continue |
 
-1. In the prologue, the village has **24 windows, and 21 have light**. The 3 dark ones belong to a single house, whose column is also out, because Kípi counts them. The house of Rember has no window on the side the player sees, so it is not counted. Why that house went dark is not explained (P-33).
+1. In the prologue, the village has **24 windows, and 21 have light**. The 3 dark ones belong to a single house, whose column is also out, because Kípi counts them. The house of Rember has no window on the side the player sees, so it is not counted, and its lamp is not a window. Why that house went dark is not explained (P-33).
 2. Nobody is near the dark house, and dust covers part of its door. The silence there calls attention. It is the first secret of the game ([`objectives.md`](objectives.md), RN151).
 3. Whoever has something to say stays on the street until the player talks to them, so that no discovery is lost. The others go home as Rember passes.
 4. The guide rope goes from outside the village to the house of Rember, so it also shows the way to the player.
@@ -206,6 +206,8 @@ Product decision, 2026-12-29. The ground, the houses and the sky changed on 2026
 | Old house | It was a home. The dune covered it | The same as the other houses | 9 × 6 out of the ground | No light, and its door is almost all under the dust |
 | Window, from outside | To give light to the home | Common people, hardened dust | 2 × 1 | Eight sides, in a row, away from the point |
 | Ruin | Unknown (P-36) | Second Flame, metal, worn | 7.5 × 5 on the screen, because it is far | The only round shape of the horizon, and the only one that nobody uses |
+| Patched cloth of the house of Rember | To find his house from far away | Common people, a large old cloth on a mast of hardened dust | Cloth 4 × 2, mast 6 high | Rust, with the wavy pattern and a **light patch** sewn by hand, like the patch of Rember and Kípi. No other house has one. It is next to the steps and not on the roof, because the roof is outside the screen for whoever comes along the way |
+| Clay lamp | Light on the door of Rember | Common people, clay, fed by the column | 1 × 1 | Eight sides, with wavy cuts that let a warm light out. The only one of the village. It goes out with the power |
 | Tip of the column | The end of the power column | Second Flame, metal | 1.5 × 2 | Three slits (RN103) |
 
 #### The map of the village

@@ -7,7 +7,7 @@ This roadmap covers **only the MVP**, the playable prologue. There are no phases
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 22/23 |
+| 2 | In the dark | Scene 1 playable | in progress | 23/25 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -64,6 +64,8 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.21 [frontend] How the game answers the player**, in three steps that the product owner plays one by one: walking; talking and examining; the things of the world and the menu (RF07, RN132, RN139). *Depends on 2.20.* *Verify:* the product owner plays after each step and approves how it feels and sounds.
 - [x] **2.22 [frontend] An objective that is clear:** its name appears large and then goes to the corner, and a star at the edge of the screen shows the way when it is new or when the player is lost (RF140, RF146, RN150, RN153, RN154). *Depends on 2.12, 2.21.* *Verify:* start the game and know at once what to do and to which side to go, then stay far from the goal and see the star come back.
 - [x] **2.23 [frontend] Map of the village**, as a tab of the menu and with the key M: Rember draws each area as he walks, and the star shows the goal, after its sheet is approved (RF144, RF146, RN106, RN122, RN148). *Depends on 2.22.* *Verify:* walk through the village, open the map and see only the places visited, where Rember is and where the goal is.
+- [x] **2.24 [frontend] A house that is easy to find**, after a tester read "Ir para casa" and did not know where to go: Kípi says where the house is, the house has its own mark, the star at the edge gets weaker but stays, and the map starts with the house drawn. The sheet and the lines are approved first (RF144, RF146, RN106, RN154, RN155). *Depends on 2.23.* *Verify:* someone new walks home without asking which house it is.
+- [ ] **2.25 [frontend] Going in and out of the house**, after the same test: after the radio the player is free, with the power on, and the blackout waits for a new objective. After the goodbye the door still opens. The lines are approved first (RF55, RN112, RN128). *Depends on 2.24.* *Verify:* after the radio, look around the house, go out and come back, then start the blackout. After the goodbye, go in, talk to Kípi and leave again.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 

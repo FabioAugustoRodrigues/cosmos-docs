@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Story › Scenes, dialogue, interaction and content files
-**Spec version:** 1.12
+**Spec version:** 1.13
 **Date:** 2026-12-30
 **Status:** Draft, with pending decisions (see *Pending*)
 
@@ -66,7 +66,7 @@ The lines are written and approved in Notion ([Prólogo](https://app.notion.com/
 | RN124 | The song does not appear in the prologue and nobody mentions it (product decision, 2026-12-29). |
 | RN125 | A conversation can start when Rember passes by a place, once in each game, without stopping the objective. It is part of the story, so it does not count as a discovery (product decision, 2026-12-29). |
 | RN126 | Everything optional and not seen yet shines from afar: a star with a soft light above the person or object, with a stronger flash from time to time, each one at its own moment. All of them show, at any distance, except in a room without any light, where only what the scene waits for is marked, so that the dark keeps its weight. A glint disappears after the player sees what it marks, and comes back only when there is something new to see. It has no text, and never marks what has to be searched for (RN122) or a secret (RN151) (product decision, 2026-12-29). |
-| RN127 | The first conversation of the game starts alone, soon after the player learns to walk, so that everyone finds out that people are worth talking to. It is short, and the way is free when it ends (product decision, 2026-12-29). |
+| RN127 | Before the player walks, Kípi says in one short conversation which house is theirs, so that the first objective is clear (product decision, 2026-12-30). The first conversation with other people starts alone, soon after the player learns to walk, so that everyone finds out that people are worth talking to. It is short, and the way is free when it ends (product decision, 2026-12-29). |
 | RN128 | For now, Kípi is only in Poeira Baixa. When Rember leaves for work, she stays to take care of the house, and he travels alone. She sends him a few short messages, on strips of paper, that he only reads in the ship (product decision, 2026-12-30). |
 | RN129 | The first clue about the chess knight is in scene 4: next to a seat of the old ship, a grid of small squares scratched by hand, and a pawn held in the ice, with the same base as the knight. It is optional, Rember does not take the pawn, and what he says depends on whether the player looked at the knight at home (RF53) (product decision, 2026-12-30). |
 
