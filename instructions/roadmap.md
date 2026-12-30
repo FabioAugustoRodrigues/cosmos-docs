@@ -1,13 +1,13 @@
 # Roadmap
 
-**Now:** phase 2 (in the dark). Item 2.15 is in progress: its silent test is done with the new village of 2.19 (product decision, 2026-12-30). The music of Poeira Baixa moved from 5.2 to 2.17, because it helps the first impression (product decision, 2026-12-30). The phase also needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
+**Now:** phase 2 (in the dark). Item 2.15 is in progress: its silent test is done with the new village of 2.20 (product decision, 2026-12-30). The music of Poeira Baixa moved from 5.2 to 2.17, because it helps the first impression (product decision, 2026-12-30). The phase also needs its final check: someone who has never seen the game plays scene 1 without help. **Next item:** 3.1, after this check. Item 2.12 was done before 2.11 so that the village is already built with objectives (product decision, 2026-12-29). Scene 1 changed after it was done: Kípi took the place of Seiva, and the song left the prologue (product decision, 2026-12-29). Item 2.9 was done before 2.2 because the size of people and doors affects walking and collision (product decision, 2026-12-28). Phase 1 was completed on 2026-12-28: the game opens with one command, the checks are green and a text from a YAML file appears on the screen. RN56 moved from 1.5 to 2.7, where the first song enters the game.
 
 This roadmap covers **only the MVP**, the playable prologue. There are no phases beyond it on purpose: the closed test decides how the rest is planned ([`../project.md`](../project.md#the-mvp)). Product decision, 2026-12-28: the backend is not part of the MVP.
 
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 17/18 |
+| 2 | In the dark | Scene 1 playable | in progress | 18/19 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -60,6 +60,7 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.17 [frontend] Music of Poeira Baixa**, in a temporary version, in the village and in the house, and its silence in the blackout (RF94, RN97, RN98, RN130). *Depends on 2.10, 2.11.* *Verify:* the product owner hears a sample and approves it, then plays scene 1 from start to end and approves when the music comes in and goes out.
 - [x] **2.18 [frontend] Kípi stays at home:** the new end of scene 1, with the goodbye at the door, the slit that shines behind her and the way through the dark village, alone with the candle (RF55, RN128, RN136). *Depends on 2.10, 2.11.* *Verify:* leave the house alone, see the slit shine without Kípi seeing it, and cross the village to where the game started.
 - [x] **2.19 [frontend] A village with levels, a sky and a ruin:** two levels with walls and stairs, houses that are all different and belong to the ground, the sky beyond the edge, and the ring of the Second Flame (RF96, RN106, RN131, RN136; pending: P-36). *Depends on 2.18.* *Verify:* walk home, see the sky and the ruin when Kípi counts the windows, find the 8 discoveries, and cross the dark village under the stars.
+- [x] **2.20 [frontend] A friendlier village, with distance and life:** one open floor with space between things, far dunes on the horizon with the ruin out of reach, the old house under a dune, cloths against the wind, the yard where pots dry, and the little creatures of the dust (RF96, RN106, RN131, RN136; pending: P-36, P-37). *Depends on 2.19.* *Verify:* walk home without anything in the way, see the creatures hide and come back, find the 8 discoveries, and cross the dark village to where the game started.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 

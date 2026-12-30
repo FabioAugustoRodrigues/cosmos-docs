@@ -158,12 +158,12 @@ The **office** is around the window and the bench: the library, the work table, 
 
 #### The village outside
 
-Product decision, 2026-12-29. The ground, the houses, the sky and the ruin changed on 2026-12-30, because equal houses in rows looked too basic.
+Product decision, 2026-12-29. The ground, the houses and the sky changed on 2026-12-30, because equal houses in rows looked too basic. They changed again on the same day, because everything was too close together and the empty blue ground around it had no life.
 
 | Question | Answer |
 | --- | --- |
 | Needs | The dust is rising, and everyone has little time to put their things away and go home. Whoever is outside needs to find the way. Energy is short, so neighbors cook together |
-| Shape | A village on **two levels**, with walls of stone and stairs between them, and a square in a hollow below both. Prow houses of the same family, each one different: small, tall, long, or one on top of another, all pointing to the wind. Beyond the edge of the ground there is only the sky |
+| Shape | One open and large floor, with **distance between things**. Prow houses of the same family, each one different: small, tall, long, or one on top of another, all pointing to the wind. They stand in small groups at different heights, never in a row. The square is a circle of flat stones in the open. Only a low wall with a few steps marks the house of Rember. Beyond the edge of the ground there are far dunes and the sky |
 | Light | The square is the lightest place. The rest comes from the houses: the tips of the columns, with three slits, and the windows, in a warm light that falls on the blue dust. Kípi lights the floor around her |
 | Life | See the table below |
 | Never | Green, gold objects, plants, street lamps, signs, square houses, people standing with nothing to do |
@@ -174,6 +174,7 @@ Product decision, 2026-12-29. The ground, the houses, the sky and the ruin chang
 | Light | The tips of the columns beat slowly |
 | Machines | The columns, and the hot plate of the square, with steam from the pot |
 | People | Everyone is busy, and goes home little by little. Whoever stands without working turns to Rember when he passes. The wheel of the door rolls to let them in. Now and then, a shadow passes behind a window |
+| Creatures | The little ones of the dust look at whoever passes, and hide when someone is close |
 | Sound | The wind, the cloths that flap and the clay flutes |
 | Change | The street starts full and is almost empty when Rember gets home, so that the blackout weighs more. In a blackout, every tip and every window goes out together. The wind and the cloths continue |
 
@@ -181,13 +182,15 @@ Product decision, 2026-12-29. The ground, the houses, the sky and the ruin chang
 2. Nobody is near the dark house, and dust covers part of its door. The silence there calls attention. It is the first secret of the game ([`objectives.md`](objectives.md), RN151).
 3. Whoever has something to say stays on the street until the player talks to them, so that no discovery is lost. The others go home as Rember passes.
 4. The guide rope goes from outside the village to the house of Rember, so it also shows the way to the player.
-5. The game starts **before the village**, in the empty dust. Rember and Kípi walk for some seconds, and the player finds the rope, the lights and the people little by little.
-6. **Few things, and large empty floors**, so that the eyes find Rember at once: 7 pots, 3 benches, 1 set of flutes, 1 windbreak and 1 clothes line. The cloths of the rope have a single color. The life comes from the people, the light and the wind, not from decoration (product decision, 2026-12-29).
+5. The game starts **before the village**, in the open dust. Rember and Kípi walk for some seconds, and the player finds the little creatures, the old house, the rope, the lights and the people little by little. The whole way home takes about 30 seconds without stopping.
+6. **Few things, and large floors**, so that the eyes find Rember at once: 11 pots, 8 of them in the yard where they dry, 3 benches, 1 set of flutes, 1 windbreak, 1 clothes line and 4 lines of cloth against the wind. The cloths of the rope have a single color. The floor between things is large, but never the same for a whole screen: a dune, a stone, a line of cloth or a creature is always in view (product decision, 2026-12-30).
 7. In the blackout, Rember crosses the village alone with the candle, back to where the game started. Nobody is on the street, no window has light, and there is color only around the flame. Nobody speaks (product decision, 2026-12-30).
-8. **The way home goes along the edge of the square**, between the people and the guide rope, so that the player passes close to almost everything there is to see (product decision, 2026-12-29). It then goes up the stairs to the house of Rember. The dark house is a few steps away from the way, and only its silence calls.
+8. **The way home goes between the houses and the square**, along the guide rope, so that the player passes close to almost everything there is to see. It bends, and so the next thing appears little by little. The dark house stands apart, a few steps away from the way, and only its silence calls (product decision, 2026-12-30).
 9. **Nothing looks placed on the ground.** The wind piles dust on the point of each house, the walls are dirty near the floor, the roofs have dust on the side of the wind, and the shadow touches the base. What is ancient goes into the ground (product decision, 2026-12-30).
-10. **The sky:** on the way home, the dust in the air hides almost all the stars. In the blackout, all of them show, and the sky keeps its color while the ground loses its own, because the stars do not depend on the power (RN136). The player sees it at the start of the way, when Kípi counts the windows and at the end of the dark crossing (product decision, 2026-12-30).
-11. **The ruin:** a giant broken ring of the Second Flame, half inside the ground, behind the houses. A piece of it lies near the start of the way. It has three slits, without light. Nobody speaks about it and it has no glint: people are used to it. What it was is not decided (P-36).
+10. **The horizon:** beyond the edge there are three lines of far dunes and then the sky, so that the world is larger than the village. On the way home, the dust in the air hides almost all the stars. In the blackout, all of them show, and the sky keeps its color while the ground loses its own, because the stars do not depend on the power (RN136). The player sees it at the start of the way, when Kípi counts the windows and at the end of the dark crossing (product decision, 2026-12-30).
+11. **The ruin:** a giant broken ring of the Second Flame, small on the horizon, between two lines of dunes. It is **far away and out of reach**, because a ruin right in the village looked like too much of a coincidence. The player sees it when Kípi counts the windows. Nobody speaks about it and it has no glint. What it was is not decided (P-36).
+12. **The old house:** near the start of the way, a dune covers a house and only its roof and the dead tip of its column are out. Nobody speaks about it. It shows without words that the dust already took houses from the village, and it is not one of the 24 windows (product decision, 2026-12-30).
+13. **The little creatures of the dust:** round, as big as a pot, in the color of the dust, with large eyes, a small smile and a crest that bends with the wind. They live in the ground and put only half of the body out. They look at Rember, hide in a puff of dust when he is close and come back when he leaves. They have no glint and are not a discovery: they are there so that the place is alive and friendly. In the blackout only two of them stay, close to the end of the way, looking at the candle (product decision, 2026-12-30). Nobody speaks about them, and their name is not decided (P-37).
 
 | Item | What it is for | Origin and material | Size, in tiles | What makes it different |
 | --- | --- | --- | --- | --- |
@@ -196,8 +199,11 @@ Product decision, 2026-12-29. The ground, the houses, the sky and the ruin chang
 | Clay flutes | Sound with the wind, and warn that the dust is coming | Common people, clay | 3 × 3 | Open mouths cut on the diagonal, turned to the wind |
 | Windbreak | Keeps the dust away from the pots | Common people, hardened dust | 3 × 4 | A curved wall, open to the right |
 | Clothes line | To dry the cloths of the house | Common people, rope and cloth | 6 × 3 | The cloths have lines and lean to the right |
+| Cloths against the wind | To hold the dunes, so that they do not cover the houses | Common people, posts and old cloths | 7 or 8.5 × 2 | Tied to a post on each side, in rust, ochre, cream and plum, and always full of wind |
+| Drying yard | The pots dry here before they go to the fire | Common people, two slabs of hardened dust | 9.5 × 2 each | The slabs have a point turned to the wind, like the houses |
+| Old house | It was a home. The dune covered it | The same as the other houses | 9 × 6 out of the ground | No light, and its door is almost all under the dust |
 | Window, from outside | To give light to the home | Common people, hardened dust | 2 × 1 | Eight sides, in a row, away from the point |
-| Ruin | Unknown (P-36) | Second Flame, metal, worn and with dust on top | 33 × 17, more than any house | The only round shape of the village, and the only one that nobody uses |
+| Ruin | Unknown (P-36) | Second Flame, metal, worn | 7.5 × 5 on the screen, because it is far | The only round shape of the horizon, and the only one that nobody uses |
 | Tip of the column | The end of the power column | Second Flame, metal | 1.5 × 2 | Three slits (RN103) |
 
 #### Drawings
@@ -246,3 +252,4 @@ Approved drawings of Kípi: [`../assets/kipi/`](../assets/kipi/). She closes bec
 ## Pending
 
 - **P-36**: what the ruin of Poeira Baixa was.
+- **P-37**: what the little creatures of the dust are called.
