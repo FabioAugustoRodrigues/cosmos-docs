@@ -24,7 +24,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 | RF04 | **Travel:** the ship takes Rember to the chosen place. The prologue teaches the player to open the map and fly the ship. | 3 |
 | RF05 | **Clues:** certain scenes and items make a new place appear on the star map. | 3 |
 | RF06 | **The ship** is the center of the open world: star map, notebook and calls with Única. | 3 (map), 4 (calls) |
-| RF07 | **Walking:** Rember walks in eight directions, at the same speed in all of them, and is stopped by walls, furniture and people. The camera keeps Rember in the middle of the screen, also at the edges of the room (product decision, 2026-12-29). | 2 |
+| RF07 | **Walking:** Rember walks in eight directions, at the same speed in all of them, and is stopped by walls, furniture and people. The camera keeps Rember in the middle of the screen, also at the edges of the room (product decision, 2026-12-29). He answers to the key at once, reaches his speed and stops in a moment without sliding, and the camera follows him a few pixels behind (product decision, 2026-12-30). | 2 |
 
 ## Rules
 

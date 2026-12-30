@@ -51,6 +51,7 @@ Visual references: [`../assets/README.md`](../assets/README.md).
 | RN136 | Without light, there is no color. In a blackout, the room turns gray, and a flame gives the color back only around itself (product decision, 2026-12-29). |
 | RN137 | The music of a place is slow, with few notes and some silence before it repeats, so that the place is also heard. It comes in and goes out little by little as Rember walks, gets weaker while someone speaks, and uses the notes of the glints and goals, so that each discovery sounds like part of it (product decision, 2026-12-30). |
 | RN138 | Each place has its own instruments, and hides a small part of the main theme in its music. Nobody talks about it (product decision, 2026-12-30). |
+| RN139 | **Every action of the player gets an answer at once**, seen or heard, small and quiet: a step, a key, a box that opens. The screen never shakes or flashes, and there are no points or showers of particles. Rember is heard when he walks, with one sound on dust and another inside a house. Kípi floats and makes none (product decision, 2026-12-30). |
 
 ### Music of Poeira Baixa
 
