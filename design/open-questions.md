@@ -8,7 +8,7 @@ When a question is answered:
 2. Delete the question from this file.
 3. Commit with the origin in the message, for example: `docs(design): apply answer to P-11 (product decision, 2027-01-10)`.
 
-IDs are never reused. A new question takes the next free number: **P-34**. The goal is an empty file.
+IDs are never reused. A new question takes the next free number: **P-36**. The goal is an empty file.
 
 Open points of the story alone (names, eras, geography) are in Notion: [Pendências da Lore](https://app.notion.com/p/42f2052a266d81049bb7e1ac9b88c0ff).
 
@@ -71,6 +71,9 @@ In the order they are needed.
 - **P-04: Where does Próxi say the word from the notebook, and which word?** It depends on which two destinations were finished.
   Proposal: in a call or visit to the ship, using a word from the last finished destination.
   Affects: [`progression.md`](progression.md) RN12. Blocks: the open world.
+- **P-35: When does Rember find out what the chess knight is, and how?** It is the only thing in his office with a blank label, and it comes from Earth.
+  Proposal: the prologue gives only a first clue, and the answer comes long after it.
+  Affects: [`items.md`](items.md) RF44. Blocks: the first clue, in scenes 2 to 6.
 - **P-06: What is the complete list of items?** The target is 20 to 30, and only the 10 relics are defined. It must also say whether the chess piece of Rember's house can be collected or only examined.
   Affects: [`items.md`](items.md). Blocks: the open world.
 - **P-07: What does a word learned early in an optional place do?** The hermit's notes give one or two words ahead of time, but optional places give no translation key.

@@ -2,8 +2,8 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.10
-**Date:** 2026-12-29
+**Spec version:** 1.11
+**Date:** 2026-12-30
 **Status:** Confirmed
 
 ---
@@ -148,7 +148,13 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 | Warm plate | To cook | Second Flame plate on a bench of hardened dust | 2.5 wide | No fire: the column heats it |
 | Candle | Light during a blackout | Common people, wax | Less than 1 | The warmest light of the house. In a blackout, the only thing that gives color back (RN90, RN136) |
 | Radio | Official news | The Empire, reused and mended | 1.5 × 1.5 | Analog, with rounded corners |
-| Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth |
+| Library | To keep what Rember studies | Hardened dust, with niches | 3.5 × 3 | A low block that grows out of the wall, with books, rolls of cloth and clay plates |
+| Work table | To clean what he finds | Hardened dust, a cloth and tools | 3.5 × 2.5 | On it, a piece of metal of the Second Flame, half clean and half inside the dust |
+| Mended pot | Rember's hobby: to rebuild broken pots | Common people, clay | 1.5 × 1.5 | The last piece is from another pot, and does not fit |
+| Labels | To say what each thing is and where it came from | Rember, by hand | Less than 1 | Only what he studied has one |
+| Chess knight | A relic ([`items.md`](items.md)) | Earth | Less than 1 | The only thing in the house that looks like Earth, and the only one with a **blank label** |
+
+The **office** is around the window and the bench: the library, the work table, the niches and the bench. It shows who Rember is without anyone saying it: an archaeologist who knows what everything there is, except the knight (product decision, 2026-12-30).
 
 #### The village outside
 

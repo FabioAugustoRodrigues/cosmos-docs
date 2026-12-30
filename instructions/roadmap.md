@@ -7,7 +7,7 @@ This roadmap covers **only the MVP**, the playable prologue. There are no phases
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 14/15 |
+| 2 | In the dark | Scene 1 playable | in progress | 15/16 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -56,6 +56,7 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.13 [frontend] The colors of scene 1:** the village, the house, the people and the portraits in color, and a blackout that takes the color away (RN90 to RN93, RN136). *Depends on 2.11.* *Verify:* the product owner approves the colors inside the game.
 - [x] **2.14 [frontend] A calmer village:** fewer objects, Rember always in the middle of the screen, and a walk before the village (RF07, RF96). *Depends on 2.13.* *Verify:* start the game, walk to the village and always find Rember at once.
 - [ ] **2.15 [frontend] A village that calls the player:** glints on what was not seen yet and the reward for seeing it, the first secret, the way along the square, a first conversation that starts alone and an objective without a box, after a tester went straight home (RF145, RN113, RN126, RN127, RN150 to RN152). *Depends on 2.14.* *Verify:* someone new plays in silence and finds at least 4 of the 8 discoveries of the village.
+- [x] **2.16 [frontend] Rember's office:** the library, the work table, the mended pot and the labels, with the knight as the only thing he cannot name (RF52, RN101, RN106). *Depends on 2.15.* *Verify:* look at each thing alone and with Kípi, and the product owner approves the office inside the game.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 

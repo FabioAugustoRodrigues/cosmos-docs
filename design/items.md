@@ -2,8 +2,8 @@
 
 **Product:** Cosmos
 **Section:** Mechanics › Items and relics
-**Spec version:** 1.1
-**Date:** 2026-12-28
+**Spec version:** 1.2
+**Date:** 2026-12-30
 **Status:** Draft, with pending decisions (see *Pending*)
 
 ---
@@ -40,7 +40,7 @@ The approved descriptions are in Notion ([Estrutura da História](https://app.no
 
 | # | Relic | ID | Where | What it changes |
 | --- | --- | --- | --- | --- |
-| 1 | Chess piece, a knight | `item_chess_knight` | Poeira Baixa, in Rember's house | Nothing defined |
+| 1 | Chess piece, a knight | `item_chess_knight` | Poeira Baixa, in Rember's house | The mystery that belongs to Rember: he does not know what it is, and finds out much later (pending: P-35) |
 | 2 | Music box | `item_music_box` | Feira dos Cascos | Plays the melody of the song. Showing it to someone hurts (under review: P-28) |
 | 3 | Vinyl record | `item_vinyl_record` | Feira dos Cascos | Nothing defined |
 | 4 | Toy globe | `item_toy_globe` | Pedra do Eremita | On Earth, Rember recognizes the continents |
