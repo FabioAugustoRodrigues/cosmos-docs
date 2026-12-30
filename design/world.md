@@ -20,7 +20,7 @@ What happens in each place is told in Notion ([Estrutura da História](https://a
 | --- | --- | --- |
 | RF01 | Each place is made of rooms, and the player walks from one room to another through doors and passages. | 2 |
 | RF02 | Rooms are maps made in Tiled. Special points (characters, objects, doors) are marked on the map and point to the content by ID. | 2 |
-| RF03 | **Star map:** opened in the ship, shows the places Rember knows and lets the player choose where to go. The menu shows the same map, only to look at ([`objectives.md`](objectives.md), RF144). | 3 |
+| RF03 | **Star map:** opened in the ship, shows the places Rember knows and lets the player choose where to go. Later, the menu also shows it, only to look at ([`objectives.md`](objectives.md), RF144). | 3 |
 | RF04 | **Travel:** the ship takes Rember to the chosen place. The prologue teaches the player to open the map and fly the ship. | 3 |
 | RF05 | **Clues:** certain scenes and items make a new place appear on the star map. | 3 |
 | RF06 | **The ship** is the center of the open world: star map, notebook and calls with Única. | 3 (map), 4 (calls) |

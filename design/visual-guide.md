@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.12
+**Spec version:** 1.13
 **Date:** 2026-12-30
 **Status:** Confirmed
 
@@ -207,6 +207,25 @@ Product decision, 2026-12-29. The ground, the houses and the sky changed on 2026
 | Window, from outside | To give light to the home | Common people, hardened dust | 2 × 1 | Eight sides, in a row, away from the point |
 | Ruin | Unknown (P-36) | Second Flame, metal, worn | 7.5 × 5 on the screen, because it is far | The only round shape of the horizon, and the only one that nobody uses |
 | Tip of the column | The end of the power column | Second Flame, metal | 1.5 × 2 | Three slits (RN103) |
+
+#### The map of the village
+
+Sheet of the map that Rember draws ([`objectives.md`](objectives.md), RF144, RN155 to RN159). The map of any other place follows it.
+
+| Part | How it is |
+| --- | --- |
+| What it is | A loose sheet of paper, folded twice, with worn edges. Not the notebook, which opens only later |
+| Who made it | Rember, by hand, while he walks |
+| Lines | Dark brown ink, 1 pixel, a little irregular. Far things and the path are lighter and broken |
+| Houses | The same shape as in the village: the point to the wind, the tip of the column, a round door. Lit windows are warm, and those of the dark house are dark |
+| Living things | The little creatures, each with two eyes. No person is drawn, because people move |
+| Edge of what is drawn | The lines end in dots, as if the hand had stopped |
+| Rember | A small figure with his colors and a rust ring on the ground. Inside his house, he is at its door |
+| Discoveries | A rust star of 7 pixels |
+| Goal | The ivory star with a dark outline, larger than the others. It opens and closes slowly |
+| Letters | The small font, in ink. Only the names of RN156 |
+
+*Never:* the north or a compass, numbers, a scale, a legend, a mark on what was not found.
 
 #### Drawings
 

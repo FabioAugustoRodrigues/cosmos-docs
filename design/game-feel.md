@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › How the game answers the player
-**Spec version:** 1.1
+**Spec version:** 1.2
 **Date:** 2026-12-30
 **Status:** Confirmed
 
@@ -44,6 +44,8 @@ Product decision, 2026-12-30.
 | Comes close to the guide rope or to the flutes | The rope moves, and the flutes give a note |
 | Comes close to a cloth or to a creature of the dust | The cloth shakes, and the creature hides |
 | Gets a new objective | Its name appears large with two notes, and its star flies to the corner |
+| Enters a new part of a place | A quiet pencil: Rember draws it on his map |
+| Opens the map | What is new draws itself from left to right in less than half a second, with the pencil. Nobody waits for it |
 | Opens the menu or changes the tab | A short movement and short notes |
 
 ## Checklist

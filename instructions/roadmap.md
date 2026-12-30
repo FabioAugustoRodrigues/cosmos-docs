@@ -7,7 +7,7 @@ This roadmap covers **only the MVP**, the playable prologue. There are no phases
 | Phase | Goal | Ends with | Status | Progress |
 | --- | --- | --- | --- | --- |
 | 1 | Foundation | The project running and the checks green | done | 5/5 |
-| 2 | In the dark | Scene 1 playable | in progress | 21/23 |
+| 2 | In the dark | Scene 1 playable | in progress | 22/23 |
 | 3 | The capsule | Scenes 1 to 4 playable | to do | 0/6 |
 | 4 | The first translation | The whole prologue playable | to do | 0/5 |
 | 5 | The MVP online | Other people playing | to do | 0/5 |
@@ -63,7 +63,7 @@ Goal: scene 1, in Rember's house, playable from start to end.
 - [x] **2.20 [frontend] A friendlier village, with distance and life:** one open floor with space between things, far dunes on the horizon with the ruin out of reach, the old house under a dune, cloths against the wind, the yard where pots dry, and the little creatures of the dust (RF96, RN106, RN131, RN136; pending: P-36, P-37). *Depends on 2.19.* *Verify:* walk home without anything in the way, see the creatures hide and come back, find the 8 discoveries, and cross the dark village to where the game started.
 - [x] **2.21 [frontend] How the game answers the player**, in three steps that the product owner plays one by one: walking; talking and examining; the things of the world and the menu (RF07, RN132, RN139). *Depends on 2.20.* *Verify:* the product owner plays after each step and approves how it feels and sounds.
 - [x] **2.22 [frontend] An objective that is clear:** its name appears large and then goes to the corner, and a star at the edge of the screen shows the way when it is new or when the player is lost (RF140, RF146, RN150, RN153, RN154). *Depends on 2.12, 2.21.* *Verify:* start the game and know at once what to do and to which side to go, then stay far from the goal and see the star come back.
-- [ ] **2.23 [frontend] Map of the village**, as a tab of the menu and with the key M: Rember draws each area as he walks, and the star shows the goal, after its sheet is approved (RF144, RF146, RN106, RN122, RN148). *Depends on 2.22.* *Verify:* walk through the village, open the map and see only the places visited, where Rember is and where the goal is.
+- [x] **2.23 [frontend] Map of the village**, as a tab of the menu and with the key M: Rember draws each area as he walks, and the star shows the goal, after its sheet is approved (RF144, RF146, RN106, RN122, RN148). *Depends on 2.22.* *Verify:* walk through the village, open the map and see only the places visited, where Rember is and where the goal is.
 
 **Ready when:** someone who has never seen the game plays scene 1 without help.
 

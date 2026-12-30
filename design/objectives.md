@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Mechanics › Objectives, discoveries and the game menu
-**Spec version:** 1.2
+**Spec version:** 1.3
 **Date:** 2026-12-30
 **Status:** Confirmed
 
@@ -22,7 +22,7 @@ Curiosity is still what moves the game: an objective gives a direction and never
 | RF141 | **Objective completed:** the star of the sign lights up, together with the reward of RF58, and the next objective appears. | 2 |
 | RF142 | **Game menu:** opened with Esc, it stops the game and shows the current objective and the completed ones. The arrows to the sides change the tab. | 2 |
 | RF143 | **Discoveries:** a tab of the menu counts the optional things the player looked at in each place, such as 5 of 7. | 2 |
-| RF144 | **Map in the menu:** a tab shows the places Rember knows. | 3 |
+| RF144 | **Map of the place:** a tab of the menu, also opened and closed with the key M, shows the sheet where Rember draws the place while he walks, where he is and the goal. With the ship (3.1), it also shows the places he knows. | 2 (place), 3 (places) |
 | RF145 | **Keeping a discovery:** when the player sees something new, its glint turns into sparks that fly to who is with Rember or, when he is alone, to him. Each one has a higher note than the one before. With the last glint of a place, a light spreads over the floor and the companion is happy for a moment. | 2 |
 | RF146 | **The way to the goal:** when the goal is outside the screen, a star with an arrow at the edge shows the direction, only when the player needs it (RN154). | 2 |
 
@@ -45,6 +45,11 @@ Curiosity is still what moves the game: an objective gives a direction and never
 | RN152 | The world gives the sign of a secret: something is dark, silent or out of place. Kípi looks at it when she is near, but this is only an extra help, because she stays in Poeira Baixa (RN128 of [`scenes.md`](scenes.md)) (product decision, 2026-12-29). |
 | RN153 | A new objective appears large, at the top and in the middle, for 2.5 seconds, with two short notes. Then its star flies to the corner, where the small sign stays. The player can walk all the time. A conversation in the middle only pauses it (product decision, 2026-12-30). |
 | RN154 | The star at the edge shows for 6 seconds when the objective is new or when Rember enters another room. After that it goes away, so that the player explores. It comes back, and the sign gets clear, after 20 seconds without getting closer to the goal, and goes away again when he is on the way. Talking to someone or looking at something starts this time again. It never shows a line to follow, never shows while the goal is on the screen, and never shows the way to what has to be searched for (RN122) (product decision, 2026-12-30). |
+| RN155 | The map starts empty. Each part appears when Rember walks through it, and is saved. Why it starts empty is never explained in the game: the wind changes the ground, so he draws it again. An empty part is only paper, with no sign of what is there (product decision, 2026-12-30). |
+| RN156 | On the map there are only three names: *minha casa*, *praça* and *secagem*. The dark house, the old house and the ruin have none. The far dunes and the ruin are drawn only after Kípi counts the windows (product decision, 2026-12-30). |
+| RN157 | Each discovery already made has a rust star on the map. The map never says what is missing, and never shows a secret, not even one already found (product decision, 2026-12-30). |
+| RN158 | The goal has the ivory star on the map, also over an empty part, without a line to follow. What has to be searched for has none (RN122). When the map closes, the star at the edge of the screen shows again for 4 seconds (product decision, 2026-12-30). |
+| RN159 | There is no small map on the screen while the player walks, so that the eyes stay on the world (product decision, 2026-12-30). |
 
 ## Screens
 
