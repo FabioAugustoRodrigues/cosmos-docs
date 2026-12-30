@@ -105,6 +105,7 @@ Each system has its own specification in `design/`.
 | Telemetry | Game events and dashboards | [`design/telemetry.md`](design/telemetry.md) | No |
 | Collective memory | Statistics of all players | [`design/collective-memory.md`](design/collective-memory.md) | No |
 | Art and sound | Visual and sound rules | [`design/art-and-sound.md`](design/art-and-sound.md) | Yes |
+| Game feel | How the game answers each action of the player | [`design/game-feel.md`](design/game-feel.md) | Yes |
 | Visual guide | Shapes, materials and objects of each place | [`design/visual-guide.md`](design/visual-guide.md) | The prologue places |
 
 ### Rule identifiers
@@ -135,8 +136,9 @@ Each system has its own range of `RF` and `RN`:
 | Art and sound | 90 to 99, 130 to 139 |
 | Visual guide | 100 to 109 |
 | Objectives | 140 to 159 |
+| Game feel | 160 to 169 |
 
-A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 160. A removed ID is never reused.
+A new system, or a system that runs out of numbers, takes the next free block of ten, starting at 170. A removed ID is never reused.
 
 ---
 

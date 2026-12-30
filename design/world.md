@@ -2,8 +2,8 @@
 
 **Product:** Cosmos
 **Section:** World › Places, star map, travel and maps
-**Spec version:** 1.5
-**Date:** 2026-12-29
+**Spec version:** 1.6
+**Date:** 2026-12-30
 **Status:** Confirmed
 
 ---

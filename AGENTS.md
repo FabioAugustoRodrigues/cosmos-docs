@@ -15,7 +15,8 @@ Read [`project.md`](project.md) first and follow [`instructions/workflow.md`](in
 5. **Assume nothing.** What is not decided becomes a rule marked `(pending: P-NN)` with the proposed default, and a question in [`design/open-questions.md`](design/open-questions.md).
 6. **Header up to date.** When a rule changes, raise the minor version and the date of the specification ([`instructions/workflow.md`](instructions/workflow.md), *Specification header*).
 7. **No drawing without its sheet.** Before making or changing any image, map or visual object, read and follow [`design/visual-guide.md`](design/visual-guide.md) (RN106, RN107).
-8. **Relative paths** between repositories (`../cosmos-frontend/...`), never absolute.
+8. **Everything the player does gets an answer.** Before planning or building anything that the player sees, hears or touches, read and follow [`design/game-feel.md`](design/game-feel.md), including its checklist (RN139).
+9. **Relative paths** between repositories (`../cosmos-frontend/...`), never absolute.
 
 ## Language
 
@@ -37,6 +38,7 @@ Read [`project.md`](project.md) first and follow [`instructions/workflow.md`](in
 | Vision, scope, architecture, glossary | [`project.md`](project.md) |
 | A rule of a system | `design/<system>.md` (list in [`README.md`](README.md#specifications)) |
 | Any image, map or visual object | [`design/visual-guide.md`](design/visual-guide.md) and [`design/art-and-sound.md`](design/art-and-sound.md) |
+| Anything the player does, sees move or hears: rooms, objects, people, menus, scenes | [`design/game-feel.md`](design/game-feel.md) |
 | Something undecided | [`design/open-questions.md`](design/open-questions.md) |
 | Phase, item, progress | [`instructions/roadmap.md`](instructions/roadmap.md) |
 | An idea for later | [`instructions/backlog.md`](instructions/backlog.md) |

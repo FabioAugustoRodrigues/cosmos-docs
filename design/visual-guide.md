@@ -2,7 +2,7 @@
 
 **Product:** Cosmos
 **Section:** Presentation › Shapes, materials, objects and people
-**Spec version:** 1.11
+**Spec version:** 1.12
 **Date:** 2026-12-30
 **Status:** Confirmed
 
@@ -105,6 +105,7 @@ How to build it is in `cosmos-frontend`, in `docs/maps.md`, section *Life*.
 - [ ] Watching the room for half a minute without touching anything, it looks alive, and nothing distracts from the goal (RF96, RN132)
 - [ ] Nothing that should move is painted still (RN134)
 - [ ] The eyes find Rember at once. Each loose object has a reason to be there, and none only fills a space
+- [ ] What Rember can touch or pass close to answers him, following the checklist of [`game-feel.md`](game-feel.md) (RN139)
 - [ ] Nothing from the *Never* line is there
 
 ## Sheets
@@ -174,7 +175,7 @@ Product decision, 2026-12-29. The ground, the houses and the sky changed on 2026
 | Light | The tips of the columns beat slowly |
 | Machines | The columns, and the hot plate of the square, with steam from the pot |
 | People | Everyone is busy, and goes home little by little. Whoever stands without working turns to Rember when he passes. The wheel of the door rolls to let them in. Now and then, a shadow passes behind a window |
-| What answers | A pot knocks and shakes on its base when Rember touches it, the guide rope moves when he comes close, and the clay flutes give a note when he passes ([`art-and-sound.md`](art-and-sound.md), RN139) |
+| What answers | A pot knocks and shakes on its base when Rember touches it, the guide rope moves when he comes close, and the clay flutes give a note when he passes ([`game-feel.md`](game-feel.md)) |
 | Creatures | The little ones of the dust look at whoever passes, and hide when someone is close |
 | Sound | The wind, the cloths that flap and the clay flutes |
 | Change | The street starts full and is almost empty when Rember gets home, so that the blackout weighs more. In a blackout, every tip and every window goes out together. The wind and the cloths continue |

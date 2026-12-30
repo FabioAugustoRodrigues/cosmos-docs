@@ -57,7 +57,7 @@ Every task follows the same steps. Talk in Portuguese, in simple language, with 
 A task is normally **one numbered item** of the roadmap (such as `2.3`) and ends in **one commit** in the repository of the item. Never mix two items in one task unless the product owner asks.
 
 1. **Request.** The product owner says what is needed.
-2. **Plan.** Before editing anything, the developer explains what will change, in which files, which rules are involved and what the product owner will be able to see. Every assumption that needs a decision becomes a rule marked `(pending: P-NN)` and a question in [`../design/open-questions.md`](../design/open-questions.md).
+2. **Plan.** Before editing anything, the developer explains what will change, in which files, which rules are involved and what the product owner will be able to see. When the player can see, hear or touch it, the plan also says how it answers ([`../design/game-feel.md`](../design/game-feel.md)). Every assumption that needs a decision becomes a rule marked `(pending: P-NN)` and a question in [`../design/open-questions.md`](../design/open-questions.md).
 3. **Approval.** The product owner approves or adjusts. Nothing is edited before that.
 4. **Construction.** Code and an automated test for each rule touched.
 5. **Checks.** Run the checks listed in the `AGENTS.md` of the repository. Report failures as they are, with the output. A task with a failing check is not done.
